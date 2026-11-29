@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11565,
+        "contributions": 11568,
         "repositories": {
             "PrestaShop": 4732,
             "PrestaShop-modules": 31,
@@ -40,7 +40,7 @@
             "statssales": 17,
             "statssearch": 10,
             "statsstock": 9,
-            "blockwishlist": 280,
+            "blockwishlist": 281,
             "productcomments": 58,
             "pscleaner": 13,
             "autoupgrade": 116,
@@ -115,7 +115,7 @@
             "php-dev-tools": 4,
             "QANightlyResults": 421,
             "LocalizationFiles": 9,
-            "presthubot": 555,
+            "presthubot": 557,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
@@ -188,7 +188,7 @@
                 }
             },
             "modules": {
-                "total": 2040,
+                "total": 2041,
                 "repositories": {
                     "PrestaShop-modules": 31,
                     "dashactivity": 20,
@@ -216,7 +216,7 @@
                     "statssales": 17,
                     "statssearch": 10,
                     "statsstock": 9,
-                    "blockwishlist": 280,
+                    "blockwishlist": 281,
                     "productcomments": 58,
                     "pscleaner": 13,
                     "autoupgrade": 116,
@@ -272,7 +272,7 @@
                 }
             },
             "tools": {
-                "total": 1526,
+                "total": 1528,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 48,
@@ -282,7 +282,7 @@
                     "mjml-theme-converter": 1,
                     "nightly-board": 50,
                     "PrestaShop-webservice-lib": 4,
-                    "presthubot": 555,
+                    "presthubot": 557,
                     "prestonbot": 10,
                     "QANightlyResults": 421,
                     "TopContributors": 164,
@@ -52241,5 +52241,5 @@
             }
         }
     },
-    "updatedAt": "2026-11-28 06:09:20"
+    "updatedAt": "2026-11-29 06:09:31"
 }

@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11565,
+        "contributions": 11568,
         "repositories": {
             "PrestaShop": 1217,
             "PrestaShop-modules": 2,
@@ -1369,9 +1369,9 @@
                 "2024": 160
             }
         },
-        "reviews": 7444,
+        "reviews": 7449,
         "reviewsByYear": {
-            "2026": 933,
+            "2026": 938,
             "2025": 801,
             "2024": 703,
             "2023": 509,
@@ -8267,9 +8267,9 @@
                 "2026": 2
             }
         },
-        "reviews": 3703,
+        "reviews": 3705,
         "reviewsByYear": {
-            "2026": 536,
+            "2026": 538,
             "2025": 428,
             "2024": 421,
             "2023": 1040,
@@ -15842,9 +15842,9 @@
                 "2025": 9
             }
         },
-        "reviews": 664,
+        "reviews": 669,
         "reviewsByYear": {
-            "2026": 370,
+            "2026": 375,
             "2025": 293,
             "2023": 1
         },
@@ -15858,9 +15858,9 @@
             "2020": 1,
             "2019": 5
         },
-        "pullRequestsOpened": 376,
+        "pullRequestsOpened": 377,
         "pullRequestsOpenedByYear": {
-            "2026": 175,
+            "2026": 176,
             "2025": 137,
             "2024": 35,
             "2023": 23,
@@ -36315,18 +36315,18 @@
                 "2023": 1
             }
         },
-        "reviews": 288,
+        "reviews": 289,
         "reviewsByYear": {
-            "2026": 288
+            "2026": 289
         },
         "issuesOpened": 5,
         "issuesOpenedByYear": {
             "2026": 3,
             "2023": 2
         },
-        "pullRequestsOpened": 108,
+        "pullRequestsOpened": 109,
         "pullRequestsOpenedByYear": {
-            "2026": 104,
+            "2026": 105,
             "2023": 4
         }
     },
@@ -104320,5 +104320,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-11-28T06:27:29+00:00"
+    "updatedAt": "2026-11-29T06:28:32+00:00"
 }
