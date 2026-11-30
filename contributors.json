@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11568,
+        "contributions": 11569,
         "repositories": {
             "PrestaShop": 4732,
             "PrestaShop-modules": 31,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 7,
-            "test-scenarios": 1128,
+            "test-scenarios": 1129,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -162,7 +162,7 @@
                 }
             },
             "documentation": {
-                "total": 1364,
+                "total": 1365,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -171,7 +171,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1128,
+                    "test-scenarios": 1129,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -583,9 +583,9 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5538,
+        "contributions": 5554,
         "repositories": {
-            "PrestaShop": 1857,
+            "PrestaShop": 1873,
             "PrestaShop-modules": 349,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 1,
@@ -690,9 +690,9 @@
         },
         "categories": {
             "core": {
-                "total": 1939,
+                "total": 1955,
                 "repositories": {
-                    "PrestaShop": 1857,
+                    "PrestaShop": 1873,
                     "prestashop-ui-kit": 6,
                     "TranslationToolsBundle": 5,
                     "eslint-config": 1,
@@ -2308,9 +2308,9 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2533,
+        "contributions": 2534,
         "repositories": {
-            "PrestaShop": 1148,
+            "PrestaShop": 1149,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 13,
             "dashgoals": 3,
@@ -2396,9 +2396,9 @@
         },
         "categories": {
             "core": {
-                "total": 1155,
+                "total": 1156,
                 "repositories": {
-                    "PrestaShop": 1148,
+                    "PrestaShop": 1149,
                     "prestashop-ui-kit": 3,
                     "LocalizationFiles": 2,
                     "circuit-breaker": 2
@@ -52241,5 +52241,5 @@
             }
         }
     },
-    "updatedAt": "2026-11-29 06:09:31"
+    "updatedAt": "2026-11-30 06:18:00"
 }

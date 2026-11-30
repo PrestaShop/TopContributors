@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11568,
+        "contributions": 11569,
         "repositories": {
             "PrestaShop": 1217,
             "PrestaShop-modules": 2,
@@ -3623,9 +3623,9 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5538,
+        "contributions": 5554,
         "repositories": {
-            "PrestaShop": 411,
+            "PrestaShop": 412,
             "PrestaShop-modules": 14,
             "dashproducts": 2,
             "graphnvd3": 3,
@@ -3706,9 +3706,9 @@
         },
         "categories": {
             "core": {
-                "total": 447,
+                "total": 448,
                 "byYear": {
-                    "2026": 16,
+                    "2026": 17,
                     "2025": 7,
                     "2024": 3,
                     "2022": 3,
@@ -3721,7 +3721,7 @@
                     "2015": 3
                 },
                 "repositories": {
-                    "PrestaShop": 411,
+                    "PrestaShop": 412,
                     "prestashop-ui-kit": 4,
                     "TranslationToolsBundle": 3,
                     "eslint-config": 1,
@@ -3729,7 +3729,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 15,
+                        "2026": 16,
                         "2025": 6,
                         "2022": 2,
                         "2021": 1,
@@ -4240,9 +4240,9 @@
                 }
             }
         },
-        "mergedPullRequests": 1249,
+        "mergedPullRequests": 1250,
         "mergedPullRequestsByYear": {
-            "2026": 128,
+            "2026": 129,
             "2025": 201,
             "2024": 69,
             "2023": 2,
@@ -4258,7 +4258,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 15,
+                "2026": 16,
                 "2025": 6,
                 "2022": 2,
                 "2021": 1,
@@ -4635,7 +4635,7 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2533,
+        "contributions": 2534,
         "repositories": {
             "PrestaShop": 412,
             "dashactivity": 4,
@@ -5608,9 +5608,9 @@
                 "2025": 1
             }
         },
-        "reviews": 1522,
+        "reviews": 1528,
         "reviewsByYear": {
-            "2026": 396,
+            "2026": 402,
             "2025": 337,
             "2024": 310,
             "2023": 331,
@@ -14350,9 +14350,9 @@
                 "2026": 6
             }
         },
-        "reviews": 2413,
+        "reviews": 2414,
         "reviewsByYear": {
-            "2026": 509,
+            "2026": 510,
             "2025": 581,
             "2024": 482,
             "2023": 653,
@@ -14366,9 +14366,9 @@
             "2023": 2,
             "2022": 9
         },
-        "pullRequestsOpened": 377,
+        "pullRequestsOpened": 378,
         "pullRequestsOpenedByYear": {
-            "2026": 118,
+            "2026": 119,
             "2025": 85,
             "2024": 76,
             "2023": 65,
@@ -15842,15 +15842,15 @@
                 "2025": 9
             }
         },
-        "reviews": 669,
+        "reviews": 672,
         "reviewsByYear": {
-            "2026": 375,
+            "2026": 378,
             "2025": 293,
             "2023": 1
         },
-        "issuesOpened": 103,
+        "issuesOpened": 104,
         "issuesOpenedByYear": {
-            "2026": 48,
+            "2026": 49,
             "2025": 28,
             "2024": 10,
             "2023": 9,
@@ -15858,9 +15858,9 @@
             "2020": 1,
             "2019": 5
         },
-        "pullRequestsOpened": 377,
+        "pullRequestsOpened": 378,
         "pullRequestsOpenedByYear": {
-            "2026": 176,
+            "2026": 177,
             "2025": 137,
             "2024": 35,
             "2023": 23,
@@ -36315,18 +36315,18 @@
                 "2023": 1
             }
         },
-        "reviews": 289,
+        "reviews": 294,
         "reviewsByYear": {
-            "2026": 289
+            "2026": 294
         },
         "issuesOpened": 5,
         "issuesOpenedByYear": {
             "2026": 3,
             "2023": 2
         },
-        "pullRequestsOpened": 109,
+        "pullRequestsOpened": 111,
         "pullRequestsOpenedByYear": {
-            "2026": 105,
+            "2026": 107,
             "2023": 4
         }
     },
@@ -104320,5 +104320,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-11-29T06:28:32+00:00"
+    "updatedAt": "2026-11-30T06:37:35+00:00"
 }

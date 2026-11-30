@@ -1027,9 +1027,9 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19000,
+            "merged_pull_requests": 19001,
             "merged_pull_requests_by_version": {
-                "9.3": 53,
+                "9.3": 54,
                 "9.2": 293,
                 "9.1": 301,
                 "9.0": 1322,
@@ -1048,7 +1048,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1421,
+                "2026": 1422,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1064,9 +1064,9 @@
                 "2013": 24
             },
             "pull_requests_percent": 64.18,
-            "contributions": 91756,
+            "contributions": 91772,
             "contributions_by_version": {
-                "9.3": 728,
+                "9.3": 744,
                 "9.2": 1899,
                 "9.1": 3253,
                 "9.0": 6183,
@@ -1085,7 +1085,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 7774,
+                "2026": 7790,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1103,7 +1103,7 @@
             "contributions_percent": 71.34,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
-                "PrestaShop": 9764,
+                "PrestaShop": 9765,
                 "PrestaShop-modules": 30,
                 "PrestaShop-webservice-lib": 8,
                 "PrestaShop-norm-validator": 1,
@@ -1280,7 +1280,7 @@
                     "2013": 1
                 },
                 "PrestaShop": {
-                    "2026": 481,
+                    "2026": 482,
                     "2025": 486,
                     "2024": 625,
                     "2023": 914,
