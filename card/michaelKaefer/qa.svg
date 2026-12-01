@@ -17,7 +17,7 @@
   <rect x="0" y="0" width="560" height="3" fill="#7b4fac"/>
 
   <defs><clipPath id="clip-avatar"><rect x="20" y="22" width="56" height="56" rx="28"/></clipPath></defs>
-  <image x="20" y="22" width="56" height="56" clip-path="url(#clip-avatar)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAwUlEQVR42u3csQmAMBRFUSNpbMRaa0d0TsEl7AxmgOgYX+HcEd7hky5p3vanU1i9CQAAEAAAAgBAAAAIAAABACAAAAQAgAAAEAAAAgBAAAAIAAABACAAAAQAgAAAEAAAAgBAAAAIAAABACAAvygv42WFwNJ5rP4LiryAaahW8AYAEAAAAgBAAAAIAAABACAAAAQAgAAAEAAAAgBAAAAIAAABACAAAAQAgAAAEAAAAgBAAAAIAAABACAA3y+Xu1khsBfe/Ar/f8LF1wAAAABJRU5ErkJggg==" preserveAspectRatio="xMidYMid slice"/>
+  <image x="20" y="22" width="56" height="56" clip-path="url(#clip-avatar)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAABF0lEQVR4nOzcsa0CMQyAYUA3A1MwICMwIFNQZQQqN0hIQbGEffflNale8SlufsDbGOPkfD+XuAACBAgQIECA9ga0xeXzvJ73uE6d6+0R16nT5f8bMSO2NmKAAAECBAgQIECAAAECBAhQOaBz1udiXfqOF5T8ggABAgQIECBAgAABAgQIECBA3YDSvh9U7S+rHxkxI7Y2YnqQHqQH6UF6kB6kB+lBepAepAfpQXqQHtSnB1XrNV5Q0RekB+lBepAepAfpQXqQHqQH6UF6kB6kB+lBepAeNNmDfv0917/6kREzYmsjZn+Q/UH2B9kfZH+Q/UH2B9kfZH+Q/UH2B9kfZH+Q/UH73R/kBR30BQECBAgQIEB9gd4DAL7bIqWG9cfsAAAAAElFTkSuQmCC" preserveAspectRatio="xMidYMid slice"/>
   <rect x="20" y="22" width="56" height="56" rx="28" fill="none" stroke="#3f3f3d"/>
 
   <text x="90" y="44" class="name">michaelKaefer</text>

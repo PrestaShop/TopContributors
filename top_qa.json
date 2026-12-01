@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-11-30T07:16:01+00:00",
+    "updatedAt": "2026-12-01T07:13:00+00:00",
     "items": [
         {
             "rank": 1,
@@ -7,20 +7,20 @@
             "name": "AureRita",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/100699445?v=4",
             "html_url": "https:\/\/github.com\/AureRita",
-            "count": 344,
+            "count": 341,
             "countByYear": {
-                "2026": 51,
-                "2025": 101,
+                "2026": 49,
+                "2025": 100,
                 "2024": 142,
                 "2023": 29,
                 "2022": 21
             },
             "qa": 0,
             "qaByYear": [],
-            "qa_community": 344,
+            "qa_community": 341,
             "qaCommunityByYear": {
-                "2026": 51,
-                "2025": 101,
+                "2026": 49,
+                "2025": 100,
                 "2024": 142,
                 "2023": 29,
                 "2022": 21
@@ -53,18 +53,18 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 290,
+            "count": 291,
             "countByYear": {
-                "2026": 52,
-                "2025": 103,
+                "2026": 51,
+                "2025": 105,
                 "2024": 127,
                 "2023": 2,
                 "2022": 6
             },
-            "qa": 284,
+            "qa": 285,
             "qaByYear": {
-                "2026": 46,
-                "2025": 103,
+                "2026": 45,
+                "2025": 105,
                 "2024": 127,
                 "2023": 2,
                 "2022": 6
@@ -101,46 +101,46 @@
         },
         {
             "rank": 5,
-            "login": "paulnoelcholot",
-            "name": "Camille",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/112863083?v=4",
-            "html_url": "https:\/\/github.com\/paulnoelcholot",
-            "count": 208,
-            "countByYear": {
-                "2026": 36,
-                "2025": 105,
-                "2024": 13,
-                "2023": 44,
-                "2022": 10
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 208,
-            "qaCommunityByYear": {
-                "2026": 36,
-                "2025": 105,
-                "2024": 13,
-                "2023": 44,
-                "2022": 10
-            }
-        },
-        {
-            "rank": 6,
             "login": "SiraDIOP",
             "name": "SiraDIOP",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/177132156?v=4",
             "html_url": "https:\/\/github.com\/SiraDIOP",
-            "count": 199,
+            "count": 203,
             "countByYear": {
-                "2026": 75,
-                "2025": 124
+                "2026": 76,
+                "2025": 127
             },
             "qa": 0,
             "qaByYear": [],
-            "qa_community": 199,
+            "qa_community": 203,
             "qaCommunityByYear": {
-                "2026": 75,
-                "2025": 124
+                "2026": 76,
+                "2025": 127
+            }
+        },
+        {
+            "rank": 6,
+            "login": "paulnoelcholot",
+            "name": "Camille",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/112863083?v=4",
+            "html_url": "https:\/\/github.com\/paulnoelcholot",
+            "count": 201,
+            "countByYear": {
+                "2026": 33,
+                "2025": 101,
+                "2024": 13,
+                "2023": 44,
+                "2022": 10
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 201,
+            "qaCommunityByYear": {
+                "2026": 33,
+                "2025": 101,
+                "2024": 13,
+                "2023": 44,
+                "2022": 10
             }
         },
         {
@@ -149,17 +149,17 @@
             "name": "ingridusta",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/109083351?v=4",
             "html_url": "https:\/\/github.com\/ingridusta",
-            "count": 171,
+            "count": 169,
             "countByYear": {
-                "2026": 121,
-                "2025": 50
+                "2026": 120,
+                "2025": 49
             },
             "qa": 0,
             "qaByYear": [],
-            "qa_community": 171,
+            "qa_community": 169,
             "qaCommunityByYear": {
-                "2026": 121,
-                "2025": 50
+                "2026": 120,
+                "2025": 49
             }
         },
         {
@@ -191,15 +191,15 @@
             "html_url": "https:\/\/github.com\/kpodemski",
             "count": 101,
             "countByYear": {
-                "2026": 89,
-                "2025": 7,
+                "2026": 90,
+                "2025": 6,
                 "2024": 2,
                 "2022": 3
             },
             "qa": 61,
             "qaByYear": {
-                "2026": 49,
-                "2025": 7,
+                "2026": 50,
+                "2025": 6,
                 "2024": 2,
                 "2022": 3
             },
@@ -214,15 +214,15 @@
             "name": "Blivet Thibault",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110676325?v=4",
             "html_url": "https:\/\/github.com\/tblivet",
-            "count": 92,
+            "count": 93,
             "countByYear": {
-                "2026": 76,
+                "2026": 77,
                 "2025": 8,
                 "2024": 8
             },
-            "qa": 91,
+            "qa": 92,
             "qaByYear": {
-                "2026": 75,
+                "2026": 76,
                 "2025": 8,
                 "2024": 8
             },
@@ -285,15 +285,15 @@
             "html_url": "https:\/\/github.com\/nicosomb",
             "count": 69,
             "countByYear": {
-                "2026": 28,
-                "2025": 29,
+                "2026": 29,
+                "2025": 28,
                 "2024": 6,
                 "2023": 6
             },
             "qa": 69,
             "qaByYear": {
-                "2026": 28,
-                "2025": 29,
+                "2026": 29,
+                "2025": 28,
                 "2024": 6,
                 "2023": 6
             },
@@ -344,23 +344,6 @@
         },
         {
             "rank": 16,
-            "login": "alicjacichocka-bitbag",
-            "name": "alicjacichocka-bitbag",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/229692836?v=4",
-            "html_url": "https:\/\/github.com\/alicjacichocka-bitbag",
-            "count": 47,
-            "countByYear": {
-                "2026": 47
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 47,
-            "qaCommunityByYear": {
-                "2026": 47
-            }
-        },
-        {
-            "rank": 17,
             "login": "MhiriFaten",
             "name": "Faten Mhiri",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/111756615?v=4",
@@ -379,7 +362,7 @@
             }
         },
         {
-            "rank": 18,
+            "rank": 17,
             "login": "Robin-Fischer-PS",
             "name": "Robin-Fischer-PS",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/55688534?v=4",
@@ -408,7 +391,51 @@
             }
         },
         {
+            "rank": 18,
+            "login": "alicjacichocka-bitbag",
+            "name": "alicjacichocka-bitbag",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/229692836?v=4",
+            "html_url": "https:\/\/github.com\/alicjacichocka-bitbag",
+            "count": 44,
+            "countByYear": {
+                "2026": 44
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 44,
+            "qaCommunityByYear": {
+                "2026": 44
+            }
+        },
+        {
             "rank": 19,
+            "login": "jolelievre",
+            "name": "Jonathan Lelievre",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13801017?v=4",
+            "html_url": "https:\/\/github.com\/jolelievre",
+            "count": 38,
+            "countByYear": {
+                "2026": 18,
+                "2025": 15,
+                "2024": 2,
+                "2023": 1,
+                "2022": 1,
+                "2021": 1
+            },
+            "qa": 38,
+            "qaByYear": {
+                "2026": 18,
+                "2025": 15,
+                "2024": 2,
+                "2023": 1,
+                "2022": 1,
+                "2021": 1
+            },
+            "qa_community": 0,
+            "qaCommunityByYear": []
+        },
+        {
+            "rank": 20,
             "login": "HanaRebaiQA",
             "name": "Hana REBAI",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/92912932?v=4",
@@ -429,7 +456,7 @@
             }
         },
         {
-            "rank": 20,
+            "rank": 21,
             "login": "sLorenzini",
             "name": "Sarah Cavrot",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2854834?v=4",
@@ -446,7 +473,7 @@
             }
         },
         {
-            "rank": 21,
+            "rank": 22,
             "login": "ga-devfront",
             "name": "Guyomar Alexis",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/52718717?v=4",
@@ -462,33 +489,6 @@
                 "2026": 1,
                 "2025": 19,
                 "2024": 17
-            },
-            "qa_community": 0,
-            "qaCommunityByYear": []
-        },
-        {
-            "rank": 22,
-            "login": "jolelievre",
-            "name": "Jonathan Lelievre",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13801017?v=4",
-            "html_url": "https:\/\/github.com\/jolelievre",
-            "count": 37,
-            "countByYear": {
-                "2026": 18,
-                "2025": 14,
-                "2024": 2,
-                "2023": 1,
-                "2022": 1,
-                "2021": 1
-            },
-            "qa": 37,
-            "qaByYear": {
-                "2026": 18,
-                "2025": 14,
-                "2024": 2,
-                "2023": 1,
-                "2022": 1,
-                "2021": 1
             },
             "qa_community": 0,
             "qaCommunityByYear": []
@@ -558,20 +558,20 @@
             "name": "Daniel Hlaváček",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 26,
+            "count": 25,
             "countByYear": {
                 "2026": 5,
-                "2025": 6,
+                "2025": 5,
                 "2024": 1,
                 "2023": 13,
                 "2022": 1
             },
             "qa": 0,
             "qaByYear": [],
-            "qa_community": 26,
+            "qa_community": 25,
             "qaCommunityByYear": {
                 "2026": 5,
-                "2025": 6,
+                "2025": 5,
                 "2024": 1,
                 "2023": 13,
                 "2022": 1
@@ -629,46 +629,23 @@
         },
         {
             "rank": 29,
-            "login": "boherm",
-            "name": "Boris Hermans",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/18699562?v=4",
-            "html_url": "https:\/\/github.com\/boherm",
-            "count": 19,
-            "countByYear": {
-                "2026": 3,
-                "2025": 9,
-                "2024": 4,
-                "2023": 3
-            },
-            "qa": 19,
-            "qaByYear": {
-                "2026": 3,
-                "2025": 9,
-                "2024": 4,
-                "2023": 3
-            },
-            "qa_community": 0,
-            "qaCommunityByYear": []
-        },
-        {
-            "rank": 30,
             "login": "Touxten",
             "name": "Thomas Roux",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/156076965?v=4",
             "html_url": "https:\/\/github.com\/Touxten",
-            "count": 19,
+            "count": 21,
             "countByYear": {
-                "2026": 19
+                "2026": 21
             },
             "qa": 0,
             "qaByYear": [],
-            "qa_community": 19,
+            "qa_community": 21,
             "qaCommunityByYear": {
-                "2026": 19
+                "2026": 21
             }
         },
         {
-            "rank": 31,
+            "rank": 30,
             "login": "sallemiines",
             "name": "ines sallemi",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31663369?v=4",
@@ -685,6 +662,29 @@
                 "2023": 15,
                 "2022": 4
             }
+        },
+        {
+            "rank": 31,
+            "login": "boherm",
+            "name": "Boris Hermans",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/18699562?v=4",
+            "html_url": "https:\/\/github.com\/boherm",
+            "count": 18,
+            "countByYear": {
+                "2026": 3,
+                "2025": 8,
+                "2024": 4,
+                "2023": 3
+            },
+            "qa": 18,
+            "qaByYear": {
+                "2026": 3,
+                "2025": 8,
+                "2024": 4,
+                "2023": 3
+            },
+            "qa_community": 0,
+            "qaCommunityByYear": []
         },
         {
             "rank": 32,
@@ -954,6 +954,25 @@
         },
         {
             "rank": 46,
+            "login": "SharakPL",
+            "name": "Tom Zajac",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/5007456?v=4",
+            "html_url": "https:\/\/github.com\/SharakPL",
+            "count": 3,
+            "countByYear": {
+                "2026": 2,
+                "2023": 1
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 3,
+            "qaCommunityByYear": {
+                "2026": 2,
+                "2023": 1
+            }
+        },
+        {
+            "rank": 47,
             "login": "aDamelincourt",
             "name": "aDamelincourt",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/79843007?v=4",
@@ -970,7 +989,7 @@
             }
         },
         {
-            "rank": 47,
+            "rank": 48,
             "login": "jacekrzeznikbb",
             "name": "jacekrzeznikbb",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/138771238?v=4",
@@ -987,7 +1006,7 @@
             }
         },
         {
-            "rank": 48,
+            "rank": 49,
             "login": "MatShir",
             "name": "Mateus",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/43613217?v=4",
@@ -1004,25 +1023,6 @@
             },
             "qa_community": 0,
             "qaCommunityByYear": []
-        },
-        {
-            "rank": 49,
-            "login": "SharakPL",
-            "name": "Tom Zajac",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/5007456?v=4",
-            "html_url": "https:\/\/github.com\/SharakPL",
-            "count": 2,
-            "countByYear": {
-                "2026": 1,
-                "2023": 1
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 2,
-            "qaCommunityByYear": {
-                "2026": 1,
-                "2023": 1
-            }
         },
         {
             "rank": 50,
