@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11591,
+        "contributions": 11594,
         "repositories": {
             "PrestaShop": 4752,
             "PrestaShop-modules": 31,
@@ -115,12 +115,12 @@
             "php-dev-tools": 4,
             "QANightlyResults": 421,
             "LocalizationFiles": 9,
-            "presthubot": 557,
+            "presthubot": 558,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 7,
-            "test-scenarios": 1130,
+            "test-scenarios": 1131,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -137,7 +137,7 @@
             "ps_fixturescreator": 11,
             "ws-client": 25,
             "ps_apiresources": 17,
-            "ui-testing-library": 1385
+            "ui-testing-library": 1386
         },
         "categories": {
             "core": {
@@ -162,7 +162,7 @@
                 }
             },
             "documentation": {
-                "total": 1366,
+                "total": 1367,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -171,7 +171,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1130,
+                    "test-scenarios": 1131,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -272,7 +272,7 @@
                 }
             },
             "tools": {
-                "total": 1528,
+                "total": 1529,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 48,
@@ -282,7 +282,7 @@
                     "mjml-theme-converter": 1,
                     "nightly-board": 50,
                     "PrestaShop-webservice-lib": 4,
-                    "presthubot": 557,
+                    "presthubot": 558,
                     "prestonbot": 10,
                     "QANightlyResults": 421,
                     "TopContributors": 164,
@@ -292,9 +292,9 @@
                 }
             },
             "tests": {
-                "total": 1498,
+                "total": 1499,
                 "repositories": {
-                    "ui-testing-library": 1385,
+                    "ui-testing-library": 1386,
                     "ga.tests.ui.pr": 113
                 }
             },
@@ -583,7 +583,7 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5554,
+        "contributions": 5555,
         "repositories": {
             "PrestaShop": 1873,
             "PrestaShop-modules": 349,
@@ -617,7 +617,7 @@
             "productcomments": 14,
             "pscleaner": 3,
             "themeinstallator": 3,
-            "autoupgrade": 1638,
+            "autoupgrade": 1639,
             "gsitemap": 6,
             "prestafraud": 1,
             "prestashop.github.io": 17,
@@ -724,7 +724,7 @@
                 }
             },
             "modules": {
-                "total": 2567,
+                "total": 2568,
                 "repositories": {
                     "PrestaShop-modules": 349,
                     "dashactivity": 1,
@@ -755,7 +755,7 @@
                     "blockwishlist": 38,
                     "productcomments": 14,
                     "pscleaner": 3,
-                    "autoupgrade": 1638,
+                    "autoupgrade": 1639,
                     "gsitemap": 6,
                     "prestafraud": 1,
                     "contactform": 1,
@@ -1681,7 +1681,7 @@
         "location": "Bydgoszcz, Poland",
         "bio": "VP Technology & Community at @PrestaShop, working across technology, product, and the open-source ecosystem",
         "email_domain": "",
-        "contributions": 3940,
+        "contributions": 3948,
         "repositories": {
             "PrestaShop": 945,
             "PrestaShop-modules": 4,
@@ -1715,7 +1715,7 @@
             "productcomments": 24,
             "autoupgrade": 46,
             "gsitemap": 8,
-            "prestashop.github.io": 993,
+            "prestashop.github.io": 995,
             "StarterTheme": 3,
             "contactform": 10,
             "paymentexample": 7,
@@ -1734,7 +1734,7 @@
             "ps_mainmenu": 2,
             "ps_customersignin": 4,
             "ps_categorytree": 5,
-            "docs": 676,
+            "docs": 682,
             "ps_wirepayment": 3,
             "ps_shoppingcart": 4,
             "ps_currencyselector": 7,
@@ -1815,10 +1815,10 @@
                 }
             },
             "documentation": {
-                "total": 1072,
+                "total": 1078,
                 "repositories": {
                     "paymentexample": 7,
-                    "docs": 676,
+                    "docs": 682,
                     "user-documentation-en": 1,
                     "ADR": 7,
                     "example-modules": 125,
@@ -1939,9 +1939,9 @@
                 }
             },
             "blog": {
-                "total": 993,
+                "total": 995,
                 "repositories": {
-                    "prestashop.github.io": 993
+                    "prestashop.github.io": 995
                 }
             },
             "others": {
@@ -2308,9 +2308,9 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2539,
+        "contributions": 2541,
         "repositories": {
-            "PrestaShop": 1154,
+            "PrestaShop": 1156,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 13,
             "dashgoals": 3,
@@ -2396,9 +2396,9 @@
         },
         "categories": {
             "core": {
-                "total": 1161,
+                "total": 1163,
                 "repositories": {
-                    "PrestaShop": 1154,
+                    "PrestaShop": 1156,
                     "prestashop-ui-kit": 3,
                     "LocalizationFiles": 2,
                     "circuit-breaker": 2
@@ -6824,9 +6824,9 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 577,
+        "contributions": 579,
         "repositories": {
-            "PrestaShop": 395,
+            "PrestaShop": 397,
             "dashactivity": 2,
             "statsforecast": 1,
             "statsstock": 1,
@@ -6852,9 +6852,9 @@
         },
         "categories": {
             "core": {
-                "total": 397,
+                "total": 399,
                 "repositories": {
-                    "PrestaShop": 395,
+                    "PrestaShop": 397,
                     "LocalizationFiles": 2
                 }
             },
@@ -7254,7 +7254,7 @@
         "location": "Toulouse \/ France",
         "bio": "e-commerce, dev, founder of Creabilis Agency",
         "email_domain": "",
-        "contributions": 477,
+        "contributions": 478,
         "repositories": {
             "PrestaShop": 239,
             "PrestaShop-webservice-lib": 1,
@@ -7268,7 +7268,7 @@
             "statssales": 2,
             "blockwishlist": 5,
             "productcomments": 7,
-            "autoupgrade": 9,
+            "autoupgrade": 10,
             "gsitemap": 2,
             "contactform": 4,
             "ps_socialfollow": 1,
@@ -7333,7 +7333,7 @@
                 }
             },
             "modules": {
-                "total": 138,
+                "total": 139,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -7345,7 +7345,7 @@
                     "statssales": 2,
                     "blockwishlist": 5,
                     "productcomments": 7,
-                    "autoupgrade": 9,
+                    "autoupgrade": 10,
                     "gsitemap": 2,
                     "contactform": 4,
                     "ps_socialfollow": 1,
@@ -11006,11 +11006,12 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 141,
+        "contributions": 143,
         "repositories": {
-            "PrestaShop": 70,
+            "PrestaShop": 71,
             "productcomments": 1,
             "prestashop-ui-kit": 1,
+            "ps_linklist": 1,
             "ps_emailsubscription": 2,
             "docs": 2,
             "ps_wirepayment": 1,
@@ -11024,9 +11025,9 @@
         },
         "categories": {
             "core": {
-                "total": 71,
+                "total": 72,
                 "repositories": {
-                    "PrestaShop": 70,
+                    "PrestaShop": 71,
                     "prestashop-ui-kit": 1
                 }
             },
@@ -11048,9 +11049,10 @@
                 }
             },
             "modules": {
-                "total": 24,
+                "total": 25,
                 "repositories": {
                     "productcomments": 1,
+                    "ps_linklist": 1,
                     "ps_emailsubscription": 2,
                     "ps_wirepayment": 1,
                     "ps_facetedsearch": 9,
@@ -14018,6 +14020,71 @@
             }
         }
     },
+    "LameuleFR": {
+        "login": "LameuleFR",
+        "id": 57117669,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
+        "html_url": "https:\/\/github.com\/LameuleFR",
+        "name": "Benjamin Bendaoui",
+        "company": null,
+        "blog": "",
+        "location": "France",
+        "bio": null,
+        "email_domain": "",
+        "contributions": 58,
+        "repositories": {
+            "PrestaShop": 40,
+            "dashtrends": 1,
+            "ps_linklist": 4,
+            "ps_mainmenu": 6,
+            "ps_facetedsearch": 7
+        },
+        "categories": {
+            "core": {
+                "total": 40,
+                "repositories": {
+                    "PrestaShop": 40
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 18,
+                "repositories": {
+                    "dashtrends": 1,
+                    "ps_linklist": 4,
+                    "ps_mainmenu": 6,
+                    "ps_facetedsearch": 7
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "marsaldev": {
         "login": "marsaldev",
         "id": 48283112,
@@ -14137,71 +14204,6 @@
                 "repositories": {
                     "ps_shoppingcart": 1,
                     "ps_apiresources": 17
-                }
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "LameuleFR": {
-        "login": "LameuleFR",
-        "id": 57117669,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
-        "html_url": "https:\/\/github.com\/LameuleFR",
-        "name": "Benjamin Bendaoui",
-        "company": null,
-        "blog": "",
-        "location": "France",
-        "bio": null,
-        "email_domain": "",
-        "contributions": 57,
-        "repositories": {
-            "PrestaShop": 40,
-            "dashtrends": 1,
-            "ps_linklist": 3,
-            "ps_mainmenu": 6,
-            "ps_facetedsearch": 7
-        },
-        "categories": {
-            "core": {
-                "total": 40,
-                "repositories": {
-                    "PrestaShop": 40
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 17,
-                "repositories": {
-                    "dashtrends": 1,
-                    "ps_linklist": 3,
-                    "ps_mainmenu": 6,
-                    "ps_facetedsearch": 7
                 }
             },
             "tools": {
@@ -19357,9 +19359,9 @@
         "html_url": "https:\/\/github.com\/jorgevrgs",
         "name": "Jorge Vargas",
         "company": null,
-        "blog": "",
+        "blog": "https:\/\/linkedin.com\/in\/jevargaslarrota",
         "location": "Colombia",
-        "bio": "Node.js & JavaScript Developer. Google Associate Certified Engineer. AWS Cloud Developer Associate.",
+        "bio": "Senior backend engineer: Node.js + TypeScript on AWS and Google Cloud (both certified). Coding with Claude Code, Cursor, and Devin daily.",
         "email_domain": "gmail.com",
         "contributions": 21,
         "repositories": {
@@ -41437,15 +41439,15 @@
             }
         }
     },
-    "alcjavier": {
-        "login": "alcjavier",
-        "id": 245185422,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/245185422?v=4",
-        "html_url": "https:\/\/github.com\/alcjavier",
-        "name": null,
+    "jsuzineau": {
+        "login": "jsuzineau",
+        "id": 13764261,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13764261?v=4",
+        "html_url": "https:\/\/github.com\/jsuzineau",
+        "name": "Jean SUZINEAU",
         "company": null,
         "blog": "",
-        "location": null,
+        "location": "Toulouse, France",
         "bio": null,
         "email_domain": "",
         "contributions": 1,
@@ -41493,15 +41495,15 @@
             }
         }
     },
-    "jsuzineau": {
-        "login": "jsuzineau",
-        "id": 13764261,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13764261?v=4",
-        "html_url": "https:\/\/github.com\/jsuzineau",
-        "name": "Jean SUZINEAU",
+    "alcjavier": {
+        "login": "alcjavier",
+        "id": 245185422,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/245185422?v=4",
+        "html_url": "https:\/\/github.com\/alcjavier",
+        "name": null,
         "company": null,
         "blog": "",
-        "location": "Toulouse, France",
+        "location": null,
         "bio": null,
         "email_domain": "",
         "contributions": 1,
@@ -52245,5 +52247,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-01 06:12:34"
+    "updatedAt": "2026-12-02 06:12:33"
 }
