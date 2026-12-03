@@ -5,10 +5,10 @@
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7478,
+        "merged_pull_requests": 7480,
         "merged_pull_requests_by_version": {
             "9.3": 28,
-            "9.2": 81,
+            "9.2": 82,
             "9.1": 31,
             "9.0": 117,
             "8.2": 10,
@@ -26,7 +26,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 292,
+            "2026": 294,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -43,10 +43,10 @@
             "2012": 32
         },
         "pull_requests_percent": 25.24,
-        "contributions": 27863,
+        "contributions": 27866,
         "contributions_by_version": {
             "9.3": 41,
-            "9.2": 186,
+            "9.2": 188,
             "9.1": 55,
             "9.0": 864,
             "8.2": 17,
@@ -64,7 +64,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 676,
+            "2026": 679,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -82,7 +82,7 @@
         },
         "contributions_percent": 21.64,
         "repositories": {
-            "PrestaShop": 4939,
+            "PrestaShop": 4940,
             "PrestaShop-modules": 257,
             "PrestaShop-webservice-lib": 33,
             "PrestaShop-norm-validator": 2,
@@ -139,7 +139,7 @@
             "ps_customersignin": 7,
             "ps_categorytree": 11,
             "ps_legalcompliance": 28,
-            "docs": 589,
+            "docs": 590,
             "docker-ci": 1,
             "PSFunctionalTests": 33,
             "azure-template-basic": 1,
@@ -220,7 +220,7 @@
         },
         "repositories_by_year": {
             "PrestaShop": {
-                "2026": 128,
+                "2026": 129,
                 "2025": 35,
                 "2024": 44,
                 "2023": 155,
@@ -619,7 +619,7 @@
                 "2016": 12
             },
             "docs": {
-                "2026": 25,
+                "2026": 26,
                 "2025": 23,
                 "2024": 27,
                 "2023": 39,
@@ -1028,10 +1028,10 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19012,
+            "merged_pull_requests": 19021,
             "merged_pull_requests_by_version": {
-                "9.3": 55,
-                "9.2": 298,
+                "9.3": 57,
+                "9.2": 302,
                 "9.1": 301,
                 "9.0": 1322,
                 "8.2": 50,
@@ -1049,7 +1049,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1433,
+                "2026": 1442,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1064,11 +1064,11 @@
                 "2014": 391,
                 "2013": 24
             },
-            "pull_requests_percent": 64.17,
-            "contributions": 91850,
+            "pull_requests_percent": 64.18,
+            "contributions": 91897,
             "contributions_by_version": {
-                "9.3": 805,
-                "9.2": 1910,
+                "9.3": 841,
+                "9.2": 1917,
                 "9.1": 3253,
                 "9.0": 6183,
                 "8.2": 105,
@@ -1086,7 +1086,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 7868,
+                "2026": 7915,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1101,10 +1101,10 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 71.35,
+            "contributions_percent": 71.36,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
-                "PrestaShop": 9771,
+                "PrestaShop": 9777,
                 "PrestaShop-modules": 30,
                 "PrestaShop-webservice-lib": 8,
                 "PrestaShop-norm-validator": 1,
@@ -1137,7 +1137,7 @@
                 "productcomments": 88,
                 "pscleaner": 13,
                 "themeinstallator": 1,
-                "autoupgrade": 929,
+                "autoupgrade": 930,
                 "gsitemap": 36,
                 "prestafraud": 3,
                 "pssupport": 2,
@@ -1163,7 +1163,7 @@
                 "ps_customersignin": 25,
                 "ps_categorytree": 30,
                 "ps_legalcompliance": 22,
-                "docs": 828,
+                "docs": 829,
                 "InstallUnpacker": 4,
                 "docker-ci": 20,
                 "PSFunctionalTests": 12,
@@ -1222,7 +1222,7 @@
                 "circuit-breaker": 41,
                 "composer-script-handler": 6,
                 "example_module_mailtheme": 3,
-                "ADR": 22,
+                "ADR": 23,
                 "eslint-config": 10,
                 "nightly-board": 66,
                 "open-source": 177,
@@ -1281,7 +1281,7 @@
                     "2013": 1
                 },
                 "PrestaShop": {
-                    "2026": 488,
+                    "2026": 494,
                     "2025": 486,
                     "2024": 625,
                     "2023": 914,
@@ -1552,7 +1552,7 @@
                     "2014": 1
                 },
                 "autoupgrade": {
-                    "2026": 134,
+                    "2026": 135,
                     "2025": 236,
                     "2024": 255,
                     "2023": 40,
@@ -1788,7 +1788,7 @@
                     "2016": 10
                 },
                 "docs": {
-                    "2026": 37,
+                    "2026": 38,
                     "2025": 63,
                     "2024": 61,
                     "2023": 82,
@@ -2211,7 +2211,7 @@
                     "2019": 3
                 },
                 "ADR": {
-                    "2026": 1,
+                    "2026": 2,
                     "2025": 2,
                     "2024": 4,
                     "2023": 3,
@@ -2501,13 +2501,13 @@
             "github_url": null,
             "contributors": [
                 "gRoussac",
+                "jolelievre",
                 "M0rgan01",
-                "cnavarro-prestashop",
                 "mattgoud",
+                "cnavarro-prestashop",
                 "matthieu-rolland",
                 "Quetzacoalt91",
                 "nicosomb",
-                "jolelievre",
                 "tblivet",
                 "Progi1984",
                 "kpodemski",
@@ -4240,7 +4240,7 @@
             "rank": 4,
             "rank_contributions": 4,
             "rank_pull_requests": 4,
-            "merged_pull_requests": 247,
+            "merged_pull_requests": 248,
             "merged_pull_requests_by_version": {
                 "9.3": 2,
                 "9.2": 6,
@@ -4255,7 +4255,7 @@
                 "1.7.5": 1
             },
             "merged_pull_requests_by_year": {
-                "2026": 35,
+                "2026": 36,
                 "2025": 16,
                 "2024": 15,
                 "2023": 21,
@@ -4265,8 +4265,8 @@
                 "2019": 10,
                 "2018": 3
             },
-            "pull_requests_percent": 0.83,
-            "contributions": 564,
+            "pull_requests_percent": 0.84,
+            "contributions": 566,
             "contributions_by_version": {
                 "9.3": 13,
                 "9.2": 19,
@@ -4281,7 +4281,7 @@
                 "1.7.5": 1
             },
             "contributions_by_year": {
-                "2026": 93,
+                "2026": 95,
                 "2025": 23,
                 "2024": 29,
                 "2023": 37,
@@ -4300,7 +4300,7 @@
                 "statscatalog": 1,
                 "statssales": 1,
                 "productcomments": 5,
-                "autoupgrade": 8,
+                "autoupgrade": 9,
                 "ps_sharebuttons": 1,
                 "ps_socialfollow": 1,
                 "ps_customtext": 1,
@@ -4365,7 +4365,7 @@
                     "2021": 1
                 },
                 "autoupgrade": {
-                    "2026": 2,
+                    "2026": 3,
                     "2025": 1,
                     "2024": 1,
                     "2022": 2,
