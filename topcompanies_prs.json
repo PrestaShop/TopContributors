@@ -1,15 +1,15 @@
 {
-    "updatedAt": "2026-12-03T06:37:34+00:00",
+    "updatedAt": "2026-12-04T06:30:41+00:00",
     "community": {
         "name": "Open Source Community",
         "slug": "open-source-community",
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7480,
+        "merged_pull_requests": 7483,
         "merged_pull_requests_by_version": {
-            "9.3": 28,
-            "9.2": 82,
+            "9.3": 29,
+            "9.2": 83,
             "9.1": 31,
             "9.0": 117,
             "8.2": 10,
@@ -27,7 +27,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 294,
+            "2026": 297,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -44,10 +44,10 @@
             "2012": 32
         },
         "pull_requests_percent": 25.24,
-        "contributions": 27866,
+        "contributions": 27869,
         "contributions_by_version": {
-            "9.3": 41,
-            "9.2": 188,
+            "9.3": 42,
+            "9.2": 189,
             "9.1": 55,
             "9.0": 864,
             "8.2": 17,
@@ -65,7 +65,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 679,
+            "2026": 682,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -81,9 +81,9 @@
             "2013": 1031,
             "2012": 56
         },
-        "contributions_percent": 21.64,
+        "contributions_percent": 21.63,
         "repositories": {
-            "PrestaShop": 4940,
+            "PrestaShop": 4942,
             "PrestaShop-modules": 257,
             "PrestaShop-webservice-lib": 33,
             "PrestaShop-norm-validator": 2,
@@ -118,7 +118,7 @@
             "autoupgrade": 85,
             "gsitemap": 21,
             "prestafraud": 6,
-            "prestashop.github.io": 95,
+            "prestashop.github.io": 96,
             "docker": 19,
             "prestashop-icon-font": 1,
             "StarterTheme": 49,
@@ -221,7 +221,7 @@
         },
         "repositories_by_year": {
             "PrestaShop": {
-                "2026": 129,
+                "2026": 131,
                 "2025": 35,
                 "2024": 44,
                 "2023": 155,
@@ -448,7 +448,7 @@
                 "2015": 6
             },
             "prestashop.github.io": {
-                "2026": 14,
+                "2026": 15,
                 "2025": 2,
                 "2023": 2,
                 "2022": 13,
@@ -1029,10 +1029,10 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19021,
+            "merged_pull_requests": 19026,
             "merged_pull_requests_by_version": {
                 "9.3": 57,
-                "9.2": 302,
+                "9.2": 307,
                 "9.1": 301,
                 "9.0": 1322,
                 "8.2": 50,
@@ -1050,7 +1050,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1442,
+                "2026": 1447,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1065,11 +1065,11 @@
                 "2014": 391,
                 "2013": 24
             },
-            "pull_requests_percent": 64.18,
-            "contributions": 91897,
+            "pull_requests_percent": 64.17,
+            "contributions": 91908,
             "contributions_by_version": {
                 "9.3": 841,
-                "9.2": 1917,
+                "9.2": 1928,
                 "9.1": 3253,
                 "9.0": 6183,
                 "8.2": 105,
@@ -1087,7 +1087,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 7915,
+                "2026": 7926,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1102,10 +1102,10 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 71.36,
+            "contributions_percent": 71.35,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
-                "PrestaShop": 9777,
+                "PrestaShop": 9782,
                 "PrestaShop-modules": 30,
                 "PrestaShop-webservice-lib": 8,
                 "PrestaShop-norm-validator": 1,
@@ -1282,7 +1282,7 @@
                     "2013": 1
                 },
                 "PrestaShop": {
-                    "2026": 494,
+                    "2026": 499,
                     "2025": 486,
                     "2024": 625,
                     "2023": 914,
@@ -2502,13 +2502,13 @@
             "github_url": null,
             "contributors": [
                 "gRoussac",
-                "jolelievre",
                 "M0rgan01",
+                "jolelievre",
                 "mattgoud",
                 "cnavarro-prestashop",
+                "nicosomb",
                 "matthieu-rolland",
                 "Quetzacoalt91",
-                "nicosomb",
                 "tblivet",
                 "Progi1984",
                 "kpodemski",
@@ -5630,7 +5630,7 @@
                 "2019": 76,
                 "2013": 1
             },
-            "contributions_percent": 0.13,
+            "contributions_percent": 0.12,
             "repositories": {
                 "PrestaShop": 34,
                 "blockwishlist": 5,
@@ -6487,7 +6487,7 @@
             "name": "PrestaWorks",
             "slug": "prestaworks",
             "rank": 18,
-            "rank_contributions": 20,
+            "rank_contributions": 21,
             "rank_pull_requests": 18,
             "merged_pull_requests": 19,
             "merged_pull_requests_by_version": {
@@ -6594,7 +6594,7 @@
             "name": "Agence Off",
             "slug": "agence-off",
             "rank": 20,
-            "rank_contributions": 21,
+            "rank_contributions": 22,
             "rank_pull_requests": 20,
             "merged_pull_requests": 8,
             "merged_pull_requests_by_version": {
@@ -6967,10 +6967,58 @@
             "employees": []
         },
         {
+            "name": "Waynet",
+            "slug": "waynet",
+            "rank": 23,
+            "rank_contributions": 19,
+            "rank_pull_requests": 23,
+            "merged_pull_requests": 4,
+            "merged_pull_requests_by_version": {
+                "9.3": 2,
+                "8.1": 1
+            },
+            "merged_pull_requests_by_year": {
+                "2026": 2,
+                "2023": 2
+            },
+            "pull_requests_percent": 0.01,
+            "contributions": 36,
+            "contributions_by_version": {
+                "9.3": 33,
+                "8.1": 1
+            },
+            "contributions_by_year": {
+                "2026": 33,
+                "2023": 3
+            },
+            "contributions_percent": 0.03,
+            "repositories": {
+                "PrestaShop": 3,
+                "example-modules": 1
+            },
+            "repositories_by_year": {
+                "PrestaShop": {
+                    "2026": 2,
+                    "2023": 1
+                },
+                "example-modules": {
+                    "2023": 1
+                }
+            },
+            "avatar_url": "",
+            "html_url": "https:\/\/www.waynet.io",
+            "github_url": null,
+            "contributors": [
+                "mkaleta-waynet",
+                "Oksydan"
+            ],
+            "employees": []
+        },
+        {
             "name": "Web Premiere",
             "slug": "web-premiere",
             "rank": 23,
-            "rank_contributions": 19,
+            "rank_contributions": 20,
             "rank_pull_requests": 23,
             "merged_pull_requests": 4,
             "merged_pull_requests_by_version": {
@@ -7280,54 +7328,6 @@
             "employees": []
         },
         {
-            "name": "Waynet",
-            "slug": "waynet",
-            "rank": 24,
-            "rank_contributions": 22,
-            "rank_pull_requests": 24,
-            "merged_pull_requests": 3,
-            "merged_pull_requests_by_version": {
-                "9.3": 1,
-                "8.1": 1
-            },
-            "merged_pull_requests_by_year": {
-                "2026": 1,
-                "2023": 2
-            },
-            "pull_requests_percent": 0.01,
-            "contributions": 18,
-            "contributions_by_version": {
-                "9.3": 15,
-                "8.1": 1
-            },
-            "contributions_by_year": {
-                "2026": 15,
-                "2023": 3
-            },
-            "contributions_percent": 0.01,
-            "repositories": {
-                "PrestaShop": 2,
-                "example-modules": 1
-            },
-            "repositories_by_year": {
-                "PrestaShop": {
-                    "2026": 1,
-                    "2023": 1
-                },
-                "example-modules": {
-                    "2023": 1
-                }
-            },
-            "avatar_url": "",
-            "html_url": "https:\/\/www.waynet.io",
-            "github_url": null,
-            "contributors": [
-                "mkaleta-waynet",
-                "Oksydan"
-            ],
-            "employees": []
-        },
-        {
             "name": "Arkonsoft",
             "slug": "arkonsoft",
             "rank": 25,
@@ -7449,7 +7449,7 @@
             "name": "Coquille Consulting",
             "slug": "coquille-consulting",
             "rank": 25,
-            "rank_contributions": 19,
+            "rank_contributions": 20,
             "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
