@@ -13,10 +13,10 @@ importers:
         version: 1.9.0(@typescript-eslint/utils@8.46.1(eslint@9.37.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(@vue/compiler-sfc@3.5.45)(eslint@9.37.0(jiti@2.7.0)(supports-color@10.2.2))(magicast@0.5.5)(supports-color@10.2.2)(typescript@5.9.3)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0))
       '@nuxt/image':
         specifier: ^1.11.0
-        version: 1.11.0(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))(magicast@0.5.5)
+        version: 1.11.0(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))
       '@nuxt/test-utils':
         specifier: ^3.19.2
-        version: 3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(magicast@0.5.5)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))
+        version: 3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))
       '@prestashopcorp/puik-components':
         specifier: ^2.7.0
         version: 2.7.0(vue@3.5.22(typescript@5.9.3))
@@ -2763,8 +2763,8 @@ packages:
     resolution: {integrity: sha512-ixNtAJndqh173VQ4KodSdJEI6nuioBWI0V1ITNKhZZsO0pEMoDxz539T4FTTbSZ/xIOSuDnzxLVRqBVSvPNE2g==}
     engines: {node: '>=18.0'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crossws@0.3.5:
@@ -6703,7 +6703,7 @@ snapshots:
       '@nuxt/devtools-kit': 2.6.5(magicast@0.5.5)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0))
       '@nuxt/eslint-config': 1.9.0(@typescript-eslint/utils@8.46.1(eslint@9.37.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(@vue/compiler-sfc@3.5.45)(eslint@9.37.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       '@nuxt/eslint-plugin': 1.9.0(eslint@9.37.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
-      '@nuxt/kit': 4.1.3(magicast@0.5.5)
+      '@nuxt/kit': 4.1.3
       chokidar: 4.0.3
       eslint: 9.37.0(jiti@2.7.0)(supports-color@10.2.2)
       eslint-flat-config-utils: 2.1.4
@@ -6725,9 +6725,9 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@nuxt/image@1.11.0(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))(magicast@0.5.5)':
+  '@nuxt/image@1.11.0(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))':
     dependencies:
-      '@nuxt/kit': 3.19.3(magicast@0.5.5)
+      '@nuxt/kit': 3.19.3
       consola: 3.4.2
       defu: 6.1.7
       h3: 1.15.11
@@ -6764,9 +6764,9 @@ snapshots:
       - react-native-b4a
       - uploadthing
 
-  '@nuxt/kit@3.19.3(magicast@0.5.5)':
+  '@nuxt/kit@3.19.3':
     dependencies:
-      c12: 3.3.0(magicast@0.5.5)
+      c12: 3.3.0
       consola: 3.4.2
       defu: 6.1.7
       destr: 2.0.5
@@ -6818,9 +6818,9 @@ snapshots:
     transitivePeerDependencies:
       - magicast
 
-  '@nuxt/kit@4.1.3(magicast@0.5.5)':
+  '@nuxt/kit@4.1.3':
     dependencies:
-      c12: 3.3.0(magicast@0.5.5)
+      c12: 3.3.0
       consola: 3.4.2
       defu: 6.1.7
       destr: 2.0.5
@@ -7018,10 +7018,10 @@ snapshots:
       rc9: 3.0.1
       std-env: 4.2.0
 
-  '@nuxt/test-utils@3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(magicast@0.5.5)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))':
+  '@nuxt/test-utils@3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))':
     dependencies:
-      '@nuxt/kit': 3.19.3(magicast@0.5.5)
-      c12: 3.3.0(magicast@0.5.5)
+      '@nuxt/kit': 3.19.3
+      c12: 3.3.0
       consola: 3.4.2
       defu: 6.1.7
       destr: 2.0.5
@@ -8539,7 +8539,7 @@ snapshots:
       esbuild: 0.25.11
       load-tsconfig: 0.2.5
 
-  c12@3.3.0(magicast@0.5.5):
+  c12@3.3.0:
     dependencies:
       chokidar: 4.0.3
       confbox: 0.2.2
@@ -8553,8 +8553,6 @@ snapshots:
       perfect-debounce: 2.1.0
       pkg-types: 2.3.1
       rc9: 2.1.2
-    optionalDependencies:
-      magicast: 0.5.5
 
   c12@3.3.4(magicast@0.5.5):
     dependencies:
@@ -8740,7 +8738,7 @@ snapshots:
 
   croner@10.0.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -9152,7 +9150,7 @@ snapshots:
       '@types/json-schema': 7.0.15
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@10.2.2)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
@@ -9215,7 +9213,7 @@ snapshots:
 
   execa@8.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 8.0.1
       human-signals: 5.0.0
       is-stream: 3.0.0
@@ -9320,7 +9318,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   fraction.js@4.3.7: {}
@@ -11709,7 +11707,7 @@ snapshots:
 
   vitest-environment-nuxt@1.0.1:
     dependencies:
-      '@nuxt/test-utils': 3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(magicast@0.5.5)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))
+      '@nuxt/test-utils': 3.19.2(@vue/test-utils@2.4.6)(happy-dom@21.0.4)(typescript@5.9.3)(vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))
 
   vitest@4.1.11(@types/node@25.5.0)(happy-dom@21.0.4)(vite@8.3.8(@types/node@25.5.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)):
     dependencies:
