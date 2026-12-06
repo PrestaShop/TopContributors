@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11617,
+        "contributions": 11633,
         "repositories": {
             "PrestaShop": 4754,
             "PrestaShop-modules": 31,
@@ -40,7 +40,7 @@
             "statssales": 17,
             "statssearch": 10,
             "statsstock": 9,
-            "blockwishlist": 281,
+            "blockwishlist": 284,
             "productcomments": 58,
             "pscleaner": 13,
             "autoupgrade": 116,
@@ -52,7 +52,7 @@
             "blockreassurance": 167,
             "ps_sharebuttons": 16,
             "ps_socialfollow": 12,
-            "ps_linklist": 48,
+            "ps_linklist": 49,
             "ps_customtext": 21,
             "ps_contactinfo": 14,
             "ps_emailsubscription": 36,
@@ -92,9 +92,9 @@
             "ps_carriercomparison": 3,
             "ps_viewedproduct": 15,
             "ps_feeder": 1,
-            "traces": 248,
+            "traces": 249,
             "core-weekly-generator": 6,
-            "TopContributors": 168,
+            "TopContributors": 175,
             "TranslationFiles": 3,
             "ps_livetranslation": 13,
             "ps_googleanalytics": 20,
@@ -113,14 +113,14 @@
             "open-source": 38,
             "mjml-theme-converter": 1,
             "php-dev-tools": 4,
-            "QANightlyResults": 431,
+            "QANightlyResults": 432,
             "LocalizationFiles": 9,
             "presthubot": 558,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 7,
-            "test-scenarios": 1134,
+            "test-scenarios": 1135,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -135,7 +135,7 @@
             "functional-documentation": 2,
             "keycloak_connector_demo": 19,
             "ps_fixturescreator": 11,
-            "kanbanbot": 2,
+            "kanbanbot": 4,
             "ws-client": 25,
             "ps_apiresources": 17,
             "ui-testing-library": 1388
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1370,
+                "total": 1371,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1134,
+                    "test-scenarios": 1135,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -189,7 +189,7 @@
                 }
             },
             "modules": {
-                "total": 2041,
+                "total": 2045,
                 "repositories": {
                     "PrestaShop-modules": 31,
                     "dashactivity": 20,
@@ -217,7 +217,7 @@
                     "statssales": 17,
                     "statssearch": 10,
                     "statsstock": 9,
-                    "blockwishlist": 281,
+                    "blockwishlist": 284,
                     "productcomments": 58,
                     "pscleaner": 13,
                     "autoupgrade": 116,
@@ -226,7 +226,7 @@
                     "blockreassurance": 167,
                     "ps_sharebuttons": 16,
                     "ps_socialfollow": 12,
-                    "ps_linklist": 48,
+                    "ps_linklist": 49,
                     "ps_customtext": 21,
                     "ps_contactinfo": 14,
                     "ps_emailsubscription": 36,
@@ -273,7 +273,7 @@
                 }
             },
             "tools": {
-                "total": 1545,
+                "total": 1556,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 48,
@@ -285,11 +285,11 @@
                     "PrestaShop-webservice-lib": 4,
                     "presthubot": 558,
                     "prestonbot": 10,
-                    "QANightlyResults": 431,
-                    "TopContributors": 168,
+                    "QANightlyResults": 432,
+                    "TopContributors": 175,
                     "TopTranslators": 1,
-                    "traces": 248,
-                    "kanbanbot": 2,
+                    "traces": 249,
+                    "kanbanbot": 4,
                     "ps-project-metrics": 4
                 }
             },
@@ -13772,6 +13772,71 @@
             }
         }
     },
+    "LameuleFR": {
+        "login": "LameuleFR",
+        "id": 57117669,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
+        "html_url": "https:\/\/github.com\/LameuleFR",
+        "name": "Benjamin Bendaoui",
+        "company": null,
+        "blog": "",
+        "location": "France",
+        "bio": null,
+        "email_domain": "",
+        "contributions": 61,
+        "repositories": {
+            "PrestaShop": 42,
+            "dashtrends": 1,
+            "ps_linklist": 5,
+            "ps_mainmenu": 6,
+            "ps_facetedsearch": 7
+        },
+        "categories": {
+            "core": {
+                "total": 42,
+                "repositories": {
+                    "PrestaShop": 42
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 19,
+                "repositories": {
+                    "dashtrends": 1,
+                    "ps_linklist": 5,
+                    "ps_mainmenu": 6,
+                    "ps_facetedsearch": 7
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "fchellypresta": {
         "login": "fchellypresta",
         "id": 4863505,
@@ -13809,71 +13874,6 @@
             "modules": {
                 "total": 0,
                 "repositories": []
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "LameuleFR": {
-        "login": "LameuleFR",
-        "id": 57117669,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
-        "html_url": "https:\/\/github.com\/LameuleFR",
-        "name": "Benjamin Bendaoui",
-        "company": null,
-        "blog": "",
-        "location": "France",
-        "bio": null,
-        "email_domain": "",
-        "contributions": 60,
-        "repositories": {
-            "PrestaShop": 42,
-            "dashtrends": 1,
-            "ps_linklist": 4,
-            "ps_mainmenu": 6,
-            "ps_facetedsearch": 7
-        },
-        "categories": {
-            "core": {
-                "total": 42,
-                "repositories": {
-                    "PrestaShop": 42
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 18,
-                "repositories": {
-                    "dashtrends": 1,
-                    "ps_linklist": 4,
-                    "ps_mainmenu": 6,
-                    "ps_facetedsearch": 7
-                }
             },
             "tools": {
                 "total": 0,
@@ -19064,7 +19064,7 @@
         "id": 97121186,
         "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/97121186?v=4",
         "html_url": "https:\/\/github.com\/SachaFARINEL",
-        "name": "Soledis - Sacha FARINEL",
+        "name": "Sacha FARINEL",
         "company": null,
         "blog": "",
         "location": "Vannes, FRANCE",
@@ -52193,5 +52193,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-05 06:09:27"
+    "updatedAt": "2026-12-06 06:09:40"
 }

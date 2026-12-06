@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-05T06:53:20+00:00",
+    "updatedAt": "2026-12-06T06:53:29+00:00",
     "items": [
         {
             "rank": 1,
@@ -7,9 +7,9 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 7479,
+            "count": 7496,
             "countByYear": {
-                "2026": 968,
+                "2026": 985,
                 "2025": 801,
                 "2024": 703,
                 "2023": 509,
@@ -59,9 +59,9 @@
             "name": "Krystian Podemski",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2137763?v=4",
             "html_url": "https:\/\/github.com\/kpodemski",
-            "count": 3715,
+            "count": 3716,
             "countByYear": {
-                "2026": 548,
+                "2026": 549,
                 "2025": 428,
                 "2024": 421,
                 "2023": 1040,
@@ -197,9 +197,9 @@
             "name": "Daniel Hlav\u00e1\u010dek",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 1538,
+            "count": 1539,
             "countByYear": {
-                "2026": 412,
+                "2026": 413,
                 "2025": 337,
                 "2024": 310,
                 "2023": 331,
@@ -324,9 +324,9 @@
             "name": "Paolo Cunti @codencode",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
             "html_url": "https:\/\/github.com\/Codencode",
-            "count": 693,
+            "count": 696,
             "countByYear": {
-                "2026": 399,
+                "2026": 402,
                 "2025": 293,
                 "2023": 1
             }

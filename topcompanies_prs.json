@@ -1,12 +1,12 @@
 {
-    "updatedAt": "2026-12-05T06:31:01+00:00",
+    "updatedAt": "2026-12-06T06:29:43+00:00",
     "community": {
         "name": "Open Source Community",
         "slug": "open-source-community",
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7485,
+        "merged_pull_requests": 7486,
         "merged_pull_requests_by_version": {
             "9.3": 30,
             "9.2": 84,
@@ -27,7 +27,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 299,
+            "2026": 300,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -44,7 +44,7 @@
             "2012": 32
         },
         "pull_requests_percent": 25.24,
-        "contributions": 27871,
+        "contributions": 27872,
         "contributions_by_version": {
             "9.3": 43,
             "9.2": 190,
@@ -65,7 +65,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 684,
+            "2026": 685,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -129,7 +129,7 @@
             "blockreassurance": 29,
             "ps_sharebuttons": 10,
             "ps_socialfollow": 5,
-            "ps_linklist": 25,
+            "ps_linklist": 26,
             "ps_customtext": 10,
             "ps_contactinfo": 7,
             "ps_emailsubscription": 24,
@@ -527,7 +527,7 @@
                 "2017": 1
             },
             "ps_linklist": {
-                "2026": 2,
+                "2026": 3,
                 "2025": 1,
                 "2024": 1,
                 "2023": 4,
