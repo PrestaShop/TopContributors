@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-06T06:53:29+00:00",
+    "updatedAt": "2026-12-08T06:57:09+00:00",
     "items": [
         {
             "rank": 1,
@@ -7,9 +7,9 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 7496,
+            "count": 7501,
             "countByYear": {
-                "2026": 985,
+                "2026": 990,
                 "2025": 801,
                 "2024": 703,
                 "2023": 509,
@@ -59,9 +59,9 @@
             "name": "Krystian Podemski",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2137763?v=4",
             "html_url": "https:\/\/github.com\/kpodemski",
-            "count": 3716,
+            "count": 3717,
             "countByYear": {
-                "2026": 549,
+                "2026": 550,
                 "2025": 428,
                 "2024": 421,
                 "2023": 1040,
@@ -80,9 +80,9 @@
             "name": "Jonathan Lelievre",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13801017?v=4",
             "html_url": "https:\/\/github.com\/jolelievre",
-            "count": 3467,
+            "count": 3481,
             "countByYear": {
-                "2026": 732,
+                "2026": 746,
                 "2025": 326,
                 "2024": 363,
                 "2023": 459,
@@ -132,9 +132,9 @@
             "name": "Nicolas L\u0153uillet",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/121870?v=4",
             "html_url": "https:\/\/github.com\/nicosomb",
-            "count": 2430,
+            "count": 2431,
             "countByYear": {
-                "2026": 526,
+                "2026": 527,
                 "2025": 581,
                 "2024": 482,
                 "2023": 653,
@@ -147,9 +147,9 @@
             "name": "Thomas N",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6768917?v=4",
             "html_url": "https:\/\/github.com\/Quetzacoalt91",
-            "count": 2396,
+            "count": 2405,
             "countByYear": {
-                "2026": 445,
+                "2026": 454,
                 "2025": 399,
                 "2024": 263,
                 "2023": 1,
@@ -197,9 +197,9 @@
             "name": "Daniel Hlav\u00e1\u010dek",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 1539,
+            "count": 1541,
             "countByYear": {
-                "2026": 413,
+                "2026": 415,
                 "2025": 337,
                 "2024": 310,
                 "2023": 331,
@@ -310,9 +310,9 @@
             "name": "Morgan Pichat",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/36233446?v=4",
             "html_url": "https:\/\/github.com\/M0rgan01",
-            "count": 702,
+            "count": 705,
             "countByYear": {
-                "2026": 99,
+                "2026": 102,
                 "2025": 104,
                 "2024": 234,
                 "2023": 265
@@ -324,9 +324,9 @@
             "name": "Paolo Cunti @codencode",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
             "html_url": "https:\/\/github.com\/Codencode",
-            "count": 696,
+            "count": 703,
             "countByYear": {
-                "2026": 402,
+                "2026": 409,
                 "2025": 293,
                 "2023": 1
             }
@@ -412,9 +412,9 @@
             "name": "Matthias Goudjil",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/99822883?v=4",
             "html_url": "https:\/\/github.com\/mattgoud",
-            "count": 535,
+            "count": 540,
             "countByYear": {
-                "2026": 466,
+                "2026": 471,
                 "2025": 60,
                 "2024": 9
             }
@@ -454,9 +454,9 @@
             "name": "Thomas Roux",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/156076965?v=4",
             "html_url": "https:\/\/github.com\/Touxten",
-            "count": 443,
+            "count": 444,
             "countByYear": {
-                "2026": 266,
+                "2026": 267,
                 "2025": 160,
                 "2024": 17
             }
@@ -547,6 +547,17 @@
         },
         {
             "rank": 36,
+            "login": "LameuleFR",
+            "name": "Benjamin Bendaoui",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
+            "html_url": "https:\/\/github.com\/LameuleFR",
+            "count": 315,
+            "countByYear": {
+                "2026": 315
+            }
+        },
+        {
+            "rank": 37,
             "login": "Julievrz",
             "name": "Julie Varisellaz",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/70583503?v=4",
@@ -561,25 +572,14 @@
             }
         },
         {
-            "rank": 37,
-            "login": "LameuleFR",
-            "name": "Benjamin Bendaoui",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
-            "html_url": "https:\/\/github.com\/LameuleFR",
-            "count": 305,
-            "countByYear": {
-                "2026": 305
-            }
-        },
-        {
             "rank": 38,
             "login": "tblivet",
             "name": "Blivet Thibault",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110676325?v=4",
             "html_url": "https:\/\/github.com\/tblivet",
-            "count": 266,
+            "count": 267,
             "countByYear": {
-                "2026": 128,
+                "2026": 129,
                 "2025": 106,
                 "2024": 27,
                 "2023": 5
@@ -591,9 +591,9 @@
             "name": "Cyril Navarro",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/127135637?v=4",
             "html_url": "https:\/\/github.com\/cnavarro-prestashop",
-            "count": 262,
+            "count": 265,
             "countByYear": {
-                "2026": 255,
+                "2026": 258,
                 "2025": 7
             }
         },
@@ -1151,6 +1151,18 @@
         },
         {
             "rank": 82,
+            "login": "coderabbitai",
+            "name": "coderabbitai",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
+            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
+            "count": 44,
+            "countByYear": {
+                "2026": 41,
+                "2025": 3
+            }
+        },
+        {
+            "rank": 83,
             "login": "leemyongpakvn",
             "name": "Leemy Pakvn",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/3759923?v=4",
@@ -1162,7 +1174,7 @@
             }
         },
         {
-            "rank": 83,
+            "rank": 84,
             "login": "toutantic",
             "name": "Aur\u00e9lien Pelletier",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/720961?v=4",
@@ -1176,7 +1188,7 @@
             }
         },
         {
-            "rank": 84,
+            "rank": 85,
             "login": "Amoifr",
             "name": "Pascal CESCON",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31698966?v=4",
@@ -1187,7 +1199,7 @@
             }
         },
         {
-            "rank": 85,
+            "rank": 86,
             "login": "Junebyun",
             "name": "Junebyun",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/64894223?v=4",
@@ -1198,7 +1210,7 @@
             }
         },
         {
-            "rank": 86,
+            "rank": 87,
             "login": "Poulinhoo",
             "name": "Maxime Poulain",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/22856724?v=4",
@@ -1210,7 +1222,7 @@
             }
         },
         {
-            "rank": 87,
+            "rank": 88,
             "login": "rblaurin",
             "name": "Rodrigo Laurindo",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/19739263?v=4",
@@ -1222,7 +1234,7 @@
             }
         },
         {
-            "rank": 88,
+            "rank": 89,
             "login": "xBorderie",
             "name": "Xavier",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2833749?v=4",
@@ -1234,7 +1246,7 @@
             }
         },
         {
-            "rank": 89,
+            "rank": 90,
             "login": "arouiadib",
             "name": "Adib Aroui",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/23559010?v=4",
@@ -1248,7 +1260,7 @@
             }
         },
         {
-            "rank": 90,
+            "rank": 91,
             "login": "rokaszygmantas",
             "name": "Rokas Zygmantas",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6286794?v=4",
@@ -1261,7 +1273,7 @@
             }
         },
         {
-            "rank": 91,
+            "rank": 92,
             "login": "Venatum",
             "name": "Vincent Le Quec",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/35234721?v=4",
@@ -1274,7 +1286,7 @@
             }
         },
         {
-            "rank": 92,
+            "rank": 93,
             "login": "cdesiles",
             "name": "Cl\u00e9ment D\u00e9siles",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1536672?v=4",
@@ -1284,18 +1296,6 @@
                 "2025": 7,
                 "2024": 12,
                 "2023": 10
-            }
-        },
-        {
-            "rank": 93,
-            "login": "coderabbitai",
-            "name": "coderabbitai",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
-            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
-            "count": 29,
-            "countByYear": {
-                "2026": 26,
-                "2025": 3
             }
         },
         {
@@ -1535,6 +1535,18 @@
         },
         {
             "rank": 113,
+            "login": "ChillCode",
+            "name": "Chillcode",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
+            "html_url": "https:\/\/github.com\/ChillCode",
+            "count": 10,
+            "countByYear": {
+                "2026": 7,
+                "2025": 3
+            }
+        },
+        {
+            "rank": 114,
             "login": "Eolia",
             "name": "Eolia",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/10416885?v=4",
@@ -1548,7 +1560,7 @@
             }
         },
         {
-            "rank": 114,
+            "rank": 115,
             "login": "alexandrebru83",
             "name": "Alexandre BRU",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/92941405?v=4",
@@ -1560,7 +1572,7 @@
             }
         },
         {
-            "rank": 115,
+            "rank": 116,
             "login": "hadjedjvincent",
             "name": "Vincent HADJEDJ",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/3198580?v=4",
@@ -1569,18 +1581,6 @@
             "countByYear": {
                 "2026": 9,
                 "2020": 1
-            }
-        },
-        {
-            "rank": 116,
-            "login": "ChillCode",
-            "name": "Chillcode",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
-            "html_url": "https:\/\/github.com\/ChillCode",
-            "count": 9,
-            "countByYear": {
-                "2026": 6,
-                "2025": 3
             }
         },
         {
@@ -1801,6 +1801,17 @@
         },
         {
             "rank": 134,
+            "login": "Jeremie-Kiwik",
+            "name": "J\u00e9r\u00e9mie LEGRAND",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/129875339?v=4",
+            "html_url": "https:\/\/github.com\/Jeremie-Kiwik",
+            "count": 6,
+            "countByYear": {
+                "2026": 6
+            }
+        },
+        {
+            "rank": 135,
             "login": "axel-paillaud",
             "name": "Axel Paillaud",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/85078268?v=4",
@@ -1811,7 +1822,7 @@
             }
         },
         {
-            "rank": 135,
+            "rank": 136,
             "login": "boo-code",
             "name": "Audrius",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/65190196?v=4",
@@ -1822,7 +1833,7 @@
             }
         },
         {
-            "rank": 136,
+            "rank": 137,
             "login": "elodie-bil3",
             "name": "Elodie Billiot",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/125287819?v=4",
@@ -1833,7 +1844,7 @@
             }
         },
         {
-            "rank": 137,
+            "rank": 138,
             "login": "intraordinaire",
             "name": "Vincent Garcia",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1721887?v=4",
@@ -1845,7 +1856,7 @@
             }
         },
         {
-            "rank": 138,
+            "rank": 139,
             "login": "rdy4ever",
             "name": "Horia Rudan",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/12268701?v=4",
@@ -1858,7 +1869,7 @@
             }
         },
         {
-            "rank": 139,
+            "rank": 140,
             "login": "HartLarsson",
             "name": "HartLarsson",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/16102074?v=4",
@@ -1870,7 +1881,7 @@
             }
         },
         {
-            "rank": 140,
+            "rank": 141,
             "login": "JMorinPS",
             "name": "Joseph Morin",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/109518167?v=4",
@@ -1880,17 +1891,6 @@
                 "2025": 1,
                 "2024": 2,
                 "2023": 2
-            }
-        },
-        {
-            "rank": 141,
-            "login": "Jeremie-Kiwik",
-            "name": "J\u00e9r\u00e9mie LEGRAND",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/129875339?v=4",
-            "html_url": "https:\/\/github.com\/Jeremie-Kiwik",
-            "count": 5,
-            "countByYear": {
-                "2026": 5
             }
         },
         {

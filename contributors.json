@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11633,
+        "contributions": 11639,
         "repositories": {
-            "PrestaShop": 4754,
+            "PrestaShop": 4755,
             "PrestaShop-modules": 31,
             "PrestaShop-webservice-lib": 4,
             "dashactivity": 20,
@@ -40,7 +40,7 @@
             "statssales": 17,
             "statssearch": 10,
             "statsstock": 9,
-            "blockwishlist": 284,
+            "blockwishlist": 285,
             "productcomments": 58,
             "pscleaner": 13,
             "autoupgrade": 116,
@@ -113,14 +113,14 @@
             "open-source": 38,
             "mjml-theme-converter": 1,
             "php-dev-tools": 4,
-            "QANightlyResults": 432,
+            "QANightlyResults": 434,
             "LocalizationFiles": 9,
             "presthubot": 558,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 7,
-            "test-scenarios": 1135,
+            "test-scenarios": 1137,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -142,9 +142,9 @@
         },
         "categories": {
             "core": {
-                "total": 4857,
+                "total": 4858,
                 "repositories": {
-                    "PrestaShop": 4754,
+                    "PrestaShop": 4755,
                     "prestashop-ui-kit": 50,
                     "TranslationToolsBundle": 9,
                     "LocalizationFiles": 9,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1371,
+                "total": 1373,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1135,
+                    "test-scenarios": 1137,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -189,7 +189,7 @@
                 }
             },
             "modules": {
-                "total": 2045,
+                "total": 2046,
                 "repositories": {
                     "PrestaShop-modules": 31,
                     "dashactivity": 20,
@@ -217,7 +217,7 @@
                     "statssales": 17,
                     "statssearch": 10,
                     "statsstock": 9,
-                    "blockwishlist": 284,
+                    "blockwishlist": 285,
                     "productcomments": 58,
                     "pscleaner": 13,
                     "autoupgrade": 116,
@@ -273,7 +273,7 @@
                 }
             },
             "tools": {
-                "total": 1556,
+                "total": 1558,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 48,
@@ -285,7 +285,7 @@
                     "PrestaShop-webservice-lib": 4,
                     "presthubot": 558,
                     "prestonbot": 10,
-                    "QANightlyResults": 432,
+                    "QANightlyResults": 434,
                     "TopContributors": 175,
                     "TopTranslators": 1,
                     "traces": 249,
@@ -326,7 +326,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8348,
+        "contributions": 8349,
         "repositories": {
             "PrestaShop": 6443,
             "dashactivity": 4,
@@ -342,7 +342,7 @@
             "statscarrier": 1,
             "statspersonalinfos": 1,
             "statssearch": 5,
-            "blockwishlist": 11,
+            "blockwishlist": 12,
             "productcomments": 87,
             "autoupgrade": 66,
             "gsitemap": 4,
@@ -466,7 +466,7 @@
                 }
             },
             "modules": {
-                "total": 891,
+                "total": 892,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -481,7 +481,7 @@
                     "statscarrier": 1,
                     "statspersonalinfos": 1,
                     "statssearch": 5,
-                    "blockwishlist": 11,
+                    "blockwishlist": 12,
                     "productcomments": 87,
                     "autoupgrade": 66,
                     "gsitemap": 4,
@@ -585,7 +585,7 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5560,
+        "contributions": 5561,
         "repositories": {
             "PrestaShop": 1873,
             "PrestaShop-modules": 349,
@@ -619,7 +619,7 @@
             "productcomments": 14,
             "pscleaner": 3,
             "themeinstallator": 3,
-            "autoupgrade": 1644,
+            "autoupgrade": 1645,
             "gsitemap": 6,
             "prestafraud": 1,
             "prestashop.github.io": 17,
@@ -726,7 +726,7 @@
                 }
             },
             "modules": {
-                "total": 2573,
+                "total": 2574,
                 "repositories": {
                     "PrestaShop-modules": 349,
                     "dashactivity": 1,
@@ -757,7 +757,7 @@
                     "blockwishlist": 38,
                     "productcomments": 14,
                     "pscleaner": 3,
-                    "autoupgrade": 1644,
+                    "autoupgrade": 1645,
                     "gsitemap": 6,
                     "prestafraud": 1,
                     "contactform": 1,
@@ -2310,9 +2310,9 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2546,
+        "contributions": 2547,
         "repositories": {
-            "PrestaShop": 1161,
+            "PrestaShop": 1162,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 13,
             "dashgoals": 3,
@@ -2398,9 +2398,9 @@
         },
         "categories": {
             "core": {
-                "total": 1168,
+                "total": 1169,
                 "repositories": {
-                    "PrestaShop": 1161,
+                    "PrestaShop": 1162,
                     "prestashop-ui-kit": 3,
                     "LocalizationFiles": 2,
                     "circuit-breaker": 2
@@ -6059,7 +6059,7 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 696,
+        "contributions": 697,
         "repositories": {
             "PrestaShop": 351,
             "dashactivity": 1,
@@ -6073,7 +6073,7 @@
             "statssearch": 10,
             "blockwishlist": 2,
             "productcomments": 1,
-            "autoupgrade": 7,
+            "autoupgrade": 8,
             "gsitemap": 1,
             "docker": 4,
             "contactform": 1,
@@ -6145,7 +6145,7 @@
                 }
             },
             "modules": {
-                "total": 190,
+                "total": 191,
                 "repositories": {
                     "dashactivity": 1,
                     "dashgoals": 1,
@@ -6158,7 +6158,7 @@
                     "statssearch": 10,
                     "blockwishlist": 2,
                     "productcomments": 1,
-                    "autoupgrade": 7,
+                    "autoupgrade": 8,
                     "gsitemap": 1,
                     "contactform": 1,
                     "blockreassurance": 10,
@@ -18481,7 +18481,7 @@
         "company": null,
         "blog": "https:\/\/www.juangiordana.com.ar\/",
         "location": "Rosario, Santa Fe, Argentina",
-        "bio": "of course there's typos",
+        "bio": "Software Developer",
         "email_domain": "gmail.com",
         "contributions": 26,
         "repositories": {
@@ -52193,5 +52193,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-06 06:09:40"
+    "updatedAt": "2026-12-08 06:10:08"
 }
