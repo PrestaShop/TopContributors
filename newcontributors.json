@@ -1,4 +1,12 @@
 {
+    "pbalcerzak": {
+        "login": "pbalcerzak",
+        "name": null,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
+        "html_url": "https:\/\/github.com\/pbalcerzak",
+        "contributions": 19,
+        "firstContributionAt": "2026-12-08T18:45:11Z"
+    },
     "oleksandrmaslov": {
         "login": "oleksandrmaslov",
         "name": "Oleksandr Maslov",
@@ -70,13 +78,5 @@
         "html_url": "https:\/\/github.com\/abdullacm",
         "contributions": 1,
         "firstContributionAt": "2026-08-28T22:52:03Z"
-    },
-    "nsirjent": {
-        "login": "nsirjent",
-        "name": null,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/228010495?v=4",
-        "html_url": "https:\/\/github.com\/nsirjent",
-        "contributions": 1,
-        "firstContributionAt": "2026-07-11T16:55:49Z"
     }
 }

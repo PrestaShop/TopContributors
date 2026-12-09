@@ -5,10 +5,10 @@
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7488,
+        "merged_pull_requests": 7494,
         "merged_pull_requests_by_version": {
-            "9.3": 30,
-            "9.2": 85,
+            "9.3": 31,
+            "9.2": 86,
             "9.1": 31,
             "9.0": 117,
             "8.2": 10,
@@ -26,7 +26,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 302,
+            "2026": 308,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -42,11 +42,11 @@
             "2013": 525,
             "2012": 32
         },
-        "pull_requests_percent": 25.24,
-        "contributions": 27874,
+        "pull_requests_percent": 25.23,
+        "contributions": 27899,
         "contributions_by_version": {
-            "9.3": 43,
-            "9.2": 191,
+            "9.3": 62,
+            "9.2": 192,
             "9.1": 55,
             "9.0": 864,
             "8.2": 17,
@@ -64,7 +64,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 687,
+            "2026": 712,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -80,9 +80,9 @@
             "2013": 1031,
             "2012": 56
         },
-        "contributions_percent": 21.63,
+        "contributions_percent": 21.61,
         "repositories": {
-            "PrestaShop": 4945,
+            "PrestaShop": 4947,
             "PrestaShop-modules": 257,
             "PrestaShop-webservice-lib": 33,
             "PrestaShop-norm-validator": 2,
@@ -114,7 +114,7 @@
             "blockwishlist": 33,
             "productcomments": 50,
             "pscleaner": 19,
-            "autoupgrade": 86,
+            "autoupgrade": 87,
             "gsitemap": 21,
             "prestafraud": 6,
             "prestashop.github.io": 96,
@@ -202,7 +202,7 @@
             "ps_qualityassurance": 3,
             ".github": 1,
             "user-documentation-en": 2,
-            "hummingbird": 184,
+            "hummingbird": 187,
             "ps-docs-theme": 1,
             "contextual-help-api": 2,
             "devdocs-site": 5,
@@ -220,7 +220,7 @@
         },
         "repositories_by_year": {
             "PrestaShop": {
-                "2026": 134,
+                "2026": 136,
                 "2025": 35,
                 "2024": 44,
                 "2023": 155,
@@ -419,7 +419,7 @@
                 "2014": 1
             },
             "autoupgrade": {
-                "2026": 3,
+                "2026": 4,
                 "2025": 6,
                 "2024": 6,
                 "2023": 17,
@@ -952,7 +952,7 @@
                 "2021": 1
             },
             "hummingbird": {
-                "2026": 28,
+                "2026": 31,
                 "2025": 6,
                 "2024": 19,
                 "2023": 27,
@@ -1028,10 +1028,10 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19035,
+            "merged_pull_requests": 19056,
             "merged_pull_requests_by_version": {
-                "9.3": 57,
-                "9.2": 313,
+                "9.3": 58,
+                "9.2": 315,
                 "9.1": 301,
                 "9.0": 1322,
                 "8.2": 50,
@@ -1049,7 +1049,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1456,
+                "2026": 1477,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1065,10 +1065,10 @@
                 "2013": 24
             },
             "pull_requests_percent": 64.16,
-            "contributions": 91934,
+            "contributions": 92163,
             "contributions_by_version": {
-                "9.3": 841,
-                "9.2": 1948,
+                "9.3": 912,
+                "9.2": 1950,
                 "9.1": 3253,
                 "9.0": 6183,
                 "8.2": 105,
@@ -1086,7 +1086,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 7952,
+                "2026": 8181,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1101,10 +1101,10 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 71.34,
+            "contributions_percent": 71.37,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
-                "PrestaShop": 9788,
+                "PrestaShop": 9791,
                 "PrestaShop-modules": 30,
                 "PrestaShop-webservice-lib": 8,
                 "PrestaShop-norm-validator": 1,
@@ -1133,11 +1133,11 @@
                 "statssales": 24,
                 "statssearch": 20,
                 "statsstock": 15,
-                "blockwishlist": 159,
+                "blockwishlist": 162,
                 "productcomments": 88,
                 "pscleaner": 13,
                 "themeinstallator": 1,
-                "autoupgrade": 931,
+                "autoupgrade": 932,
                 "gsitemap": 36,
                 "prestafraud": 3,
                 "pssupport": 2,
@@ -1151,11 +1151,11 @@
                 "pstagger": 1,
                 "blockreassurance": 70,
                 "ps_sharebuttons": 27,
-                "ps_socialfollow": 26,
+                "ps_socialfollow": 28,
                 "ps_linklist": 111,
                 "ps_customtext": 28,
-                "ps_contactinfo": 34,
-                "ps_emailsubscription": 53,
+                "ps_contactinfo": 39,
+                "ps_emailsubscription": 55,
                 "ps_banner": 35,
                 "ps_featuredproducts": 22,
                 "ps_imageslider": 34,
@@ -1204,7 +1204,7 @@
                 "TopContributors": 97,
                 "TranslationFiles": 24,
                 "ps_livetranslation": 6,
-                "ps_googleanalytics": 42,
+                "ps_googleanalytics": 43,
                 "firebaseauthenticator": 4,
                 "decimal": 17,
                 "docker-templates": 10,
@@ -1249,7 +1249,7 @@
                 "user-documentation-en": 1,
                 "DocToolsBundle": 3,
                 "ps-org-theme": 10,
-                "hummingbird": 310,
+                "hummingbird": 311,
                 "ps-docs-theme": 66,
                 "contextual-help-api": 9,
                 "devdocs-site": 35,
@@ -1263,13 +1263,13 @@
                 "autoload": 5,
                 "keycloak_connector_demo": 13,
                 "ps_fixturescreator": 17,
-                "kanbanbot": 67,
+                "kanbanbot": 68,
                 "webservice-postman-examples": 6,
                 "zip-archives": 10,
                 "bootstrap-compatibility-layer": 10,
                 "prestashop-flashlight": 128,
                 "ws-client": 5,
-                "ps_apiresources": 137,
+                "ps_apiresources": 139,
                 "ui-testing-library": 552,
                 "SeamlessUpgradeToolbox": 28,
                 "Prestashop-BO-themes-package": 3,
@@ -1281,7 +1281,7 @@
                     "2013": 1
                 },
                 "PrestaShop": {
-                    "2026": 505,
+                    "2026": 508,
                     "2025": 486,
                     "2024": 625,
                     "2023": 914,
@@ -1520,7 +1520,7 @@
                     "2020": 7
                 },
                 "blockwishlist": {
-                    "2026": 10,
+                    "2026": 13,
                     "2025": 3,
                     "2024": 25,
                     "2023": 8,
@@ -1552,7 +1552,7 @@
                     "2014": 1
                 },
                 "autoupgrade": {
-                    "2026": 136,
+                    "2026": 137,
                     "2025": 236,
                     "2024": 255,
                     "2023": 40,
@@ -1672,7 +1672,7 @@
                     "2016": 5
                 },
                 "ps_socialfollow": {
-                    "2026": 5,
+                    "2026": 7,
                     "2025": 3,
                     "2023": 2,
                     "2022": 2,
@@ -1703,7 +1703,7 @@
                     "2016": 5
                 },
                 "ps_contactinfo": {
-                    "2026": 3,
+                    "2026": 8,
                     "2025": 2,
                     "2023": 3,
                     "2022": 5,
@@ -1712,7 +1712,7 @@
                     "2016": 5
                 },
                 "ps_emailsubscription": {
-                    "2026": 7,
+                    "2026": 9,
                     "2025": 1,
                     "2023": 2,
                     "2022": 2,
@@ -2104,7 +2104,7 @@
                     "2017": 1
                 },
                 "ps_googleanalytics": {
-                    "2026": 6,
+                    "2026": 7,
                     "2024": 4,
                     "2023": 7,
                     "2022": 9,
@@ -2361,7 +2361,7 @@
                     "2022": 5
                 },
                 "hummingbird": {
-                    "2026": 83,
+                    "2026": 84,
                     "2025": 80,
                     "2024": 28,
                     "2023": 24,
@@ -2444,7 +2444,7 @@
                     "2023": 3
                 },
                 "kanbanbot": {
-                    "2026": 9,
+                    "2026": 10,
                     "2025": 8,
                     "2024": 30,
                     "2023": 20
@@ -2472,7 +2472,7 @@
                     "2023": 2
                 },
                 "ps_apiresources": {
-                    "2026": 70,
+                    "2026": 72,
                     "2025": 30,
                     "2024": 31,
                     "2023": 6
@@ -2501,11 +2501,11 @@
             "github_url": null,
             "contributors": [
                 "gRoussac",
-                "jolelievre",
                 "mattgoud",
+                "jolelievre",
                 "M0rgan01",
-                "Quetzacoalt91",
                 "cnavarro-prestashop",
+                "Quetzacoalt91",
                 "nicosomb",
                 "matthieu-rolland",
                 "tblivet",
@@ -3313,10 +3313,10 @@
             "rank": 2,
             "rank_contributions": 2,
             "rank_pull_requests": 2,
-            "merged_pull_requests": 981,
+            "merged_pull_requests": 983,
             "merged_pull_requests_by_version": {
                 "9.3": 1,
-                "9.2": 27,
+                "9.2": 28,
                 "9.1": 15,
                 "9.0": 176,
                 "8.2": 9,
@@ -3326,7 +3326,7 @@
                 "1.7.7": 5
             },
             "merged_pull_requests_by_year": {
-                "2026": 93,
+                "2026": 95,
                 "2025": 142,
                 "2024": 192,
                 "2023": 394,
@@ -3336,10 +3336,10 @@
                 "2019": 3
             },
             "pull_requests_percent": 3.31,
-            "contributions": 4828,
+            "contributions": 4830,
             "contributions_by_version": {
                 "9.3": 1,
-                "9.2": 45,
+                "9.2": 46,
                 "9.1": 23,
                 "9.0": 353,
                 "8.2": 13,
@@ -3349,7 +3349,7 @@
                 "1.7.7": 6
             },
             "contributions_by_year": {
-                "2026": 237,
+                "2026": 239,
                 "2025": 529,
                 "2024": 634,
                 "2023": 2269,
@@ -3358,9 +3358,9 @@
                 "2020": 35,
                 "2019": 4
             },
-            "contributions_percent": 3.75,
+            "contributions_percent": 3.74,
             "repositories": {
-                "PrestaShop": 409,
+                "PrestaShop": 410,
                 "dashactivity": 4,
                 "dashgoals": 4,
                 "dashproducts": 7,
@@ -3439,11 +3439,11 @@
                 "ga.tests.ui.pr": 1,
                 "classic-theme": 14,
                 "ps-monitor-module-releases": 5,
-                "ui-testing-library": 1
+                "ui-testing-library": 2
             },
             "repositories_by_year": {
                 "PrestaShop": {
-                    "2026": 52,
+                    "2026": 53,
                     "2025": 55,
                     "2024": 96,
                     "2023": 128,
@@ -3783,6 +3783,7 @@
                     "2023": 5
                 },
                 "ui-testing-library": {
+                    "2026": 1,
                     "2025": 1
                 }
             },
@@ -3811,7 +3812,7 @@
             "rank": 3,
             "rank_contributions": 3,
             "rank_pull_requests": 3,
-            "merged_pull_requests": 503,
+            "merged_pull_requests": 504,
             "merged_pull_requests_by_version": {
                 "9.3": 3,
                 "9.2": 8,
@@ -3825,7 +3826,7 @@
                 "1.6.1": 1
             },
             "merged_pull_requests_by_year": {
-                "2026": 73,
+                "2026": 74,
                 "2025": 56,
                 "2024": 28,
                 "2023": 17,
@@ -3841,7 +3842,7 @@
                 "2012": 13
             },
             "pull_requests_percent": 1.7,
-            "contributions": 807,
+            "contributions": 821,
             "contributions_by_version": {
                 "9.3": 5,
                 "9.2": 29,
@@ -3855,7 +3856,7 @@
                 "1.6.1": 1
             },
             "contributions_by_year": {
-                "2026": 224,
+                "2026": 238,
                 "2025": 79,
                 "2024": 31,
                 "2023": 25,
@@ -3870,7 +3871,7 @@
                 "2013": 65,
                 "2012": 24
             },
-            "contributions_percent": 0.63,
+            "contributions_percent": 0.64,
             "repositories": {
                 "PrestaShop": 235,
                 "PrestaShop-modules": 4,
@@ -3942,7 +3943,7 @@
                 "ps-monitor-module-releases": 1,
                 "kanbanbot": 1,
                 "prestashop-flashlight": 1,
-                "ps_apiresources": 11,
+                "ps_apiresources": 12,
                 "ui-testing-library": 5,
                 "SeamlessUpgradeToolbox": 1
             },
@@ -4208,7 +4209,7 @@
                     "2026": 1
                 },
                 "ps_apiresources": {
-                    "2026": 10,
+                    "2026": 11,
                     "2025": 1
                 },
                 "ui-testing-library": {
@@ -4267,7 +4268,7 @@
                 "2019": 10,
                 "2018": 3
             },
-            "pull_requests_percent": 0.84,
+            "pull_requests_percent": 0.83,
             "contributions": 566,
             "contributions_by_version": {
                 "9.3": 13,
@@ -4566,7 +4567,7 @@
                 "2013": 11,
                 "2012": 1
             },
-            "pull_requests_percent": 0.76,
+            "pull_requests_percent": 0.75,
             "contributions": 419,
             "contributions_by_version": {
                 "9.3": 1,
@@ -4602,7 +4603,7 @@
                 "2013": 11,
                 "2012": 1
             },
-            "contributions_percent": 0.33,
+            "contributions_percent": 0.32,
             "repositories": {
                 "PrestaShop": 146,
                 "PrestaShop-modules": 3,
@@ -4750,7 +4751,7 @@
             "rank": 6,
             "rank_contributions": 6,
             "rank_pull_requests": 5,
-            "merged_pull_requests": 237,
+            "merged_pull_requests": 238,
             "merged_pull_requests_by_version": {
                 "9.3": 3,
                 "9.2": 38,
@@ -4761,13 +4762,13 @@
                 "8.0": 1
             },
             "merged_pull_requests_by_year": {
-                "2026": 127,
+                "2026": 128,
                 "2025": 87,
                 "2024": 16,
                 "2023": 7
             },
             "pull_requests_percent": 0.8,
-            "contributions": 398,
+            "contributions": 399,
             "contributions_by_version": {
                 "9.3": 6,
                 "9.2": 67,
@@ -4778,7 +4779,7 @@
                 "8.0": 2
             },
             "contributions_by_year": {
-                "2026": 227,
+                "2026": 228,
                 "2025": 128,
                 "2024": 32,
                 "2023": 11
@@ -4796,7 +4797,7 @@
                 "traces": 2,
                 "ps_googleanalytics": 2,
                 "psgdpr": 1,
-                "hummingbird": 15,
+                "hummingbird": 16,
                 "classic-theme": 4,
                 "ps_apiresources": 10
             },
@@ -4842,7 +4843,7 @@
                     "2026": 1
                 },
                 "hummingbird": {
-                    "2026": 14,
+                    "2026": 15,
                     "2025": 1
                 },
                 "classic-theme": {
@@ -5892,16 +5893,16 @@
             "rank": 12,
             "rank_contributions": 12,
             "rank_pull_requests": 13,
-            "merged_pull_requests": 38,
+            "merged_pull_requests": 39,
             "merged_pull_requests_by_version": {
-                "9.2": 7,
+                "9.2": 8,
                 "9.1": 3,
                 "9.0": 1,
                 "1.7.2": 1,
                 "1.6.1": 3
             },
             "merged_pull_requests_by_year": {
-                "2026": 10,
+                "2026": 11,
                 "2025": 8,
                 "2024": 1,
                 "2017": 2,
@@ -5911,16 +5912,16 @@
                 "2013": 9
             },
             "pull_requests_percent": 0.13,
-            "contributions": 137,
+            "contributions": 138,
             "contributions_by_version": {
-                "9.2": 71,
+                "9.2": 72,
                 "9.1": 10,
                 "9.0": 2,
                 "1.7.2": 1,
                 "1.6.1": 3
             },
             "contributions_by_year": {
-                "2026": 90,
+                "2026": 91,
                 "2025": 21,
                 "2024": 2,
                 "2017": 2,
@@ -5931,7 +5932,7 @@
             },
             "contributions_percent": 0.11,
             "repositories": {
-                "PrestaShop": 30,
+                "PrestaShop": 31,
                 "productcomments": 1,
                 "autoupgrade": 1,
                 "traces": 1,
@@ -5940,7 +5941,7 @@
             },
             "repositories_by_year": {
                 "PrestaShop": {
-                    "2026": 7,
+                    "2026": 8,
                     "2025": 3,
                     "2024": 1,
                     "2017": 2,
@@ -6304,23 +6305,23 @@
             "slug": "mintfull-agency",
             "rank": 17,
             "rank_contributions": 17,
-            "rank_pull_requests": 18,
-            "merged_pull_requests": 20,
+            "rank_pull_requests": 17,
+            "merged_pull_requests": 21,
             "merged_pull_requests_by_version": {
                 "9.3": 2,
                 "9.2": 6
             },
             "merged_pull_requests_by_year": {
-                "2026": 20
+                "2026": 21
             },
             "pull_requests_percent": 0.07,
-            "contributions": 59,
+            "contributions": 60,
             "contributions_by_version": {
                 "9.3": 4,
                 "9.2": 7
             },
             "contributions_by_year": {
-                "2026": 59
+                "2026": 60
             },
             "contributions_percent": 0.05,
             "repositories": {
@@ -6331,7 +6332,7 @@
                 "TopContributors": 1,
                 "ADR": 1,
                 "test-scenarios": 1,
-                "hummingbird": 1,
+                "hummingbird": 2,
                 "ga.tests.ui.pr": 2,
                 "ui-testing-library": 3
             },
@@ -6358,7 +6359,7 @@
                     "2026": 1
                 },
                 "hummingbird": {
-                    "2026": 1
+                    "2026": 2
                 },
                 "ga.tests.ui.pr": {
                     "2026": 2
@@ -6493,7 +6494,7 @@
             "slug": "waynet",
             "rank": 19,
             "rank_contributions": 19,
-            "rank_pull_requests": 24,
+            "rank_pull_requests": 23,
             "merged_pull_requests": 4,
             "merged_pull_requests_by_version": {
                 "9.3": 2,
@@ -6541,7 +6542,7 @@
             "slug": "coquille-consulting",
             "rank": 20,
             "rank_contributions": 20,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -6583,7 +6584,7 @@
             "slug": "web-premiere",
             "rank": 20,
             "rank_contributions": 20,
-            "rank_pull_requests": 24,
+            "rank_pull_requests": 23,
             "merged_pull_requests": 4,
             "merged_pull_requests_by_version": {
                 "9.1": 2,
@@ -6628,7 +6629,7 @@
             "slug": "prestaworks",
             "rank": 21,
             "rank_contributions": 21,
-            "rank_pull_requests": 19,
+            "rank_pull_requests": 18,
             "merged_pull_requests": 19,
             "merged_pull_requests_by_version": {
                 "9.2": 2,
@@ -6689,7 +6690,7 @@
             "slug": "agence-off",
             "rank": 22,
             "rank_contributions": 22,
-            "rank_pull_requests": 21,
+            "rank_pull_requests": 20,
             "merged_pull_requests": 8,
             "merged_pull_requests_by_version": {
                 "9.3": 1,
@@ -6736,7 +6737,7 @@
             "slug": "agro-la",
             "rank": 23,
             "rank_contributions": 23,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -6774,7 +6775,7 @@
             "slug": "prestaplugins",
             "rank": 23,
             "rank_contributions": 23,
-            "rank_pull_requests": 21,
+            "rank_pull_requests": 20,
             "merged_pull_requests": 8,
             "merged_pull_requests_by_version": {
                 "9.2": 1,
@@ -6834,7 +6835,7 @@
             "slug": "societe-biblique-de-geneve",
             "rank": 24,
             "rank_contributions": 24,
-            "rank_pull_requests": 20,
+            "rank_pull_requests": 19,
             "merged_pull_requests": 9,
             "merged_pull_requests_by_version": {
                 "9.0": 6,
@@ -6880,7 +6881,7 @@
             "slug": "griiv",
             "rank": 25,
             "rank_contributions": 25,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.0": 2
@@ -6918,7 +6919,7 @@
             "slug": "axelweb",
             "rank": 26,
             "rank_contributions": 26,
-            "rank_pull_requests": 21,
+            "rank_pull_requests": 20,
             "merged_pull_requests": 8,
             "merged_pull_requests_by_version": {
                 "9.2": 1,
@@ -6962,7 +6963,7 @@
             "slug": "boring-investments",
             "rank": 27,
             "rank_contributions": 27,
-            "rank_pull_requests": 22,
+            "rank_pull_requests": 21,
             "merged_pull_requests": 6,
             "merged_pull_requests_by_version": {
                 "9.3": 2,
@@ -7004,7 +7005,7 @@
             "slug": "novius",
             "rank": 28,
             "rank_contributions": 28,
-            "rank_pull_requests": 23,
+            "rank_pull_requests": 22,
             "merged_pull_requests": 5,
             "merged_pull_requests_by_version": {
                 "9.3": 1,
@@ -7054,7 +7055,7 @@
             "slug": "com-onsoft",
             "rank": 29,
             "rank_contributions": 29,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "9.0": 1,
@@ -7094,7 +7095,7 @@
             "slug": "head-issue",
             "rank": 29,
             "rank_contributions": 29,
-            "rank_pull_requests": 24,
+            "rank_pull_requests": 23,
             "merged_pull_requests": 4,
             "merged_pull_requests_by_version": {
                 "9.0": 1,
@@ -7141,7 +7142,7 @@
             "slug": "bakhouche-akram",
             "rank": 30,
             "rank_contributions": 30,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -7175,7 +7176,7 @@
             "slug": "shoprunners",
             "rank": 30,
             "rank_contributions": 30,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -7213,7 +7214,7 @@
             "slug": "web-cooking-factory",
             "rank": 30,
             "rank_contributions": 30,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "9.0": 2
@@ -7251,7 +7252,7 @@
             "slug": "zm40",
             "rank": 30,
             "rank_contributions": 30,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -7285,7 +7286,7 @@
             "slug": "arkonsoft",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "8.2": 2
@@ -7323,7 +7324,7 @@
             "slug": "bm-services",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -7361,7 +7362,7 @@
             "slug": "code-olympus-studio",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "8.2": 1,
@@ -7401,7 +7402,7 @@
             "slug": "e-frogg",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 24,
+            "rank_pull_requests": 23,
             "merged_pull_requests": 4,
             "merged_pull_requests_by_version": {
                 "9.1": 2,
@@ -7441,7 +7442,7 @@
             "slug": "fintecture",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 23,
+            "rank_pull_requests": 22,
             "merged_pull_requests": 5,
             "merged_pull_requests_by_version": {
                 "9.0": 3
@@ -7487,7 +7488,7 @@
             "slug": "gurkcity",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.1": 1
@@ -7525,7 +7526,7 @@
             "slug": "web-helpers",
             "rank": 31,
             "rank_contributions": 31,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -7559,7 +7560,7 @@
             "slug": "web-area",
             "rank": 32,
             "rank_contributions": 32,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -7596,7 +7597,7 @@
             "slug": "habitium",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -7634,7 +7635,7 @@
             "slug": "hostinato",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.0": 1,
@@ -7683,7 +7684,7 @@
             "slug": "idnovate",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.0": 1,
@@ -7728,7 +7729,7 @@
             "slug": "mediacom87",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -7766,7 +7767,7 @@
             "slug": "metin-eren",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.1": 1
@@ -7812,7 +7813,7 @@
             "slug": "ohmyweb",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.2": 1,
@@ -7861,7 +7862,7 @@
             "slug": "profileo",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 25,
+            "rank_pull_requests": 24,
             "merged_pull_requests": 3,
             "merged_pull_requests_by_version": {
                 "9.0": 2,
@@ -7902,7 +7903,7 @@
             "slug": "vilkas",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "9.2": 1,
@@ -7946,7 +7947,7 @@
             "slug": "webimpacto-consulting",
             "rank": 33,
             "rank_contributions": 33,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "8.1": 2
@@ -7984,7 +7985,7 @@
             "slug": "daniel-hlavacek",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8022,7 +8023,7 @@
             "slug": "eflyshop",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8056,7 +8057,7 @@
             "slug": "giuseppe-tripiciano",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8094,7 +8095,7 @@
             "slug": "klemart-3d",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8132,7 +8133,7 @@
             "slug": "maodev",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "9.1": 1
@@ -8174,7 +8175,7 @@
             "slug": "new-orange",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8208,7 +8209,7 @@
             "slug": "sleed",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8252,7 +8253,7 @@
             "slug": "softizy",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 26,
+            "rank_pull_requests": 25,
             "merged_pull_requests": 2,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -8294,7 +8295,7 @@
             "slug": "ukoo",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8328,7 +8329,7 @@
             "slug": "vaisonet",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8366,7 +8367,7 @@
             "slug": "vendi-facile-online",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8404,7 +8405,7 @@
             "slug": "wam",
             "rank": 34,
             "rank_contributions": 34,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.2": 1
@@ -8442,7 +8443,7 @@
             "slug": "ad-dev",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8480,7 +8481,7 @@
             "slug": "adilis",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8518,7 +8519,7 @@
             "slug": "aerographe-discount",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -8556,7 +8557,7 @@
             "slug": "aliengen",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.2": 1
@@ -8594,7 +8595,7 @@
             "slug": "avalanche-media",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8632,7 +8633,7 @@
             "slug": "borja-garcia",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.2": 1
@@ -8670,7 +8671,7 @@
             "slug": "cubix-tech",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8708,7 +8709,7 @@
             "slug": "difadi",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8742,7 +8743,7 @@
             "slug": "ecm",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -8780,7 +8781,7 @@
             "slug": "enkore",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -8814,7 +8815,7 @@
             "slug": "greenmouse",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.3": 1
@@ -8852,7 +8853,7 @@
             "slug": "inform-all",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8890,7 +8891,7 @@
             "slug": "jose-carlos",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.1": 1
@@ -8928,7 +8929,7 @@
             "slug": "kijam-lopez",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -8966,7 +8967,7 @@
             "slug": "kosmo",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -9004,7 +9005,7 @@
             "slug": "le-vapoteur-discount",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.2": 1
@@ -9042,7 +9043,7 @@
             "slug": "lord-of-web",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -9080,7 +9081,7 @@
             "slug": "make-digital",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.2": 1
@@ -9118,7 +9119,7 @@
             "slug": "mariadb-foundation",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.0": 1
@@ -9156,7 +9157,7 @@
             "slug": "pululuk",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.1": 1
@@ -9194,7 +9195,7 @@
             "slug": "presteamshop",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -9228,7 +9229,7 @@
             "slug": "recart-sim",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "9.2": 1
@@ -9266,7 +9267,7 @@
             "slug": "ruben",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -9300,7 +9301,7 @@
             "slug": "tesla-cool-lab",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": [],
             "merged_pull_requests_by_year": {
@@ -9334,7 +9335,7 @@
             "slug": "thersane",
             "rank": 35,
             "rank_contributions": 35,
-            "rank_pull_requests": 27,
+            "rank_pull_requests": 26,
             "merged_pull_requests": 1,
             "merged_pull_requests_by_version": {
                 "8.2": 1
