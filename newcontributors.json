@@ -1,10 +1,18 @@
 {
+    "pawelk-convertis": {
+        "login": "pawelk-convertis",
+        "name": null,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/362268827?v=4",
+        "html_url": "https:\/\/github.com\/pawelk-convertis",
+        "contributions": 1,
+        "firstContributionAt": "2026-12-09T07:17:53Z"
+    },
     "pbalcerzak": {
         "login": "pbalcerzak",
         "name": null,
         "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
         "html_url": "https:\/\/github.com\/pbalcerzak",
-        "contributions": 19,
+        "contributions": 20,
         "firstContributionAt": "2026-12-08T18:45:11Z"
     },
     "oleksandrmaslov": {
@@ -70,13 +78,5 @@
         "html_url": "https:\/\/github.com\/NicoVmax",
         "contributions": 5,
         "firstContributionAt": "2026-09-03T18:29:20Z"
-    },
-    "abdullacm": {
-        "login": "abdullacm",
-        "name": "Abdulla Chozhimadathil",
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/5052597?v=4",
-        "html_url": "https:\/\/github.com\/abdullacm",
-        "contributions": 1,
-        "firstContributionAt": "2026-08-28T22:52:03Z"
     }
 }
