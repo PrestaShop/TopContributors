@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-12T06:29:17+00:00",
+    "updatedAt": "2026-12-13T06:28:06+00:00",
     "community": {
         "name": "Open Source Community",
         "slug": "open-source-community",
@@ -43,7 +43,7 @@
             "2013": 525,
             "2012": 32
         },
-        "pull_requests_percent": 25.16,
+        "pull_requests_percent": 25.14,
         "contributions": 27893,
         "contributions_by_version": {
             "9.3": 44,
@@ -81,7 +81,7 @@
             "2013": 1031,
             "2012": 56
         },
-        "contributions_percent": 21.5,
+        "contributions_percent": 21.49,
         "repositories": {
             "PrestaShop": 4951,
             "PrestaShop-modules": 257,
@@ -1029,7 +1029,7 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19091,
+            "merged_pull_requests": 19092,
             "merged_pull_requests_by_version": {
                 "9.3": 61,
                 "9.2": 323,
@@ -1050,7 +1050,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1512,
+                "2026": 1513,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1065,8 +1065,8 @@
                 "2014": 391,
                 "2013": 24
             },
-            "pull_requests_percent": 64.01,
-            "contributions": 92644,
+            "pull_requests_percent": 63.98,
+            "contributions": 92645,
             "contributions_by_version": {
                 "9.3": 945,
                 "9.2": 1966,
@@ -1087,7 +1087,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 8662,
+                "2026": 8663,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1102,7 +1102,7 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 71.4,
+            "contributions_percent": 71.39,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
                 "PrestaShop": 9802,
@@ -1233,7 +1233,7 @@
                 "performance-project": 2,
                 "jquery.live-polyfill": 5,
                 "LocalizationFiles": 11,
-                "presthubot": 61,
+                "presthubot": 62,
                 "stylelint-config": 3,
                 "example-modules": 90,
                 "vagrant": 3,
@@ -2283,7 +2283,7 @@
                     "2020": 4
                 },
                 "presthubot": {
-                    "2026": 6,
+                    "2026": 7,
                     "2025": 8,
                     "2024": 8,
                     "2023": 9,
@@ -3339,7 +3339,7 @@
                 "2020": 12,
                 "2019": 3
             },
-            "pull_requests_percent": 3.33,
+            "pull_requests_percent": 3.32,
             "contributions": 4886,
             "contributions_by_version": {
                 "9.3": 11,
@@ -3362,7 +3362,7 @@
                 "2020": 35,
                 "2019": 4
             },
-            "contributions_percent": 3.77,
+            "contributions_percent": 3.76,
             "repositories": {
                 "PrestaShop": 415,
                 "dashactivity": 4,
@@ -5242,11 +5242,276 @@
             ]
         },
         {
+            "name": "Mintfull Agency",
+            "slug": "mintfull-agency",
+            "rank": 9,
+            "rank_contributions": 12,
+            "rank_pull_requests": 9,
+            "merged_pull_requests": 96,
+            "merged_pull_requests_by_version": {
+                "9.3": 3,
+                "9.2": 10
+            },
+            "merged_pull_requests_by_year": {
+                "2026": 96
+            },
+            "pull_requests_percent": 0.32,
+            "contributions": 139,
+            "contributions_by_version": {
+                "9.3": 5,
+                "9.2": 11
+            },
+            "contributions_by_year": {
+                "2026": 139
+            },
+            "contributions_percent": 0.11,
+            "repositories": {
+                "PrestaShop": 13,
+                "statsbestcustomers": 1,
+                "statsbestmanufacturers": 1,
+                "statsbestsuppliers": 1,
+                "statsbestvouchers": 1,
+                "statscarrier": 2,
+                "statscatalog": 2,
+                "statscheckup": 2,
+                "statsdata": 2,
+                "statsforecast": 1,
+                "statsnewsletter": 1,
+                "statspersonalinfos": 2,
+                "statsproduct": 2,
+                "statsregistrations": 2,
+                "statssales": 2,
+                "statssearch": 1,
+                "statsstock": 2,
+                "blockwishlist": 3,
+                "docker": 2,
+                "blockreassurance": 1,
+                "ps_sharebuttons": 2,
+                "ps_socialfollow": 2,
+                "ps_linklist": 2,
+                "ps_customtext": 1,
+                "ps_contactinfo": 1,
+                "ps_emailsubscription": 2,
+                "ps_featuredproducts": 1,
+                "ps_imageslider": 1,
+                "ps_mainmenu": 2,
+                "ps_customersignin": 1,
+                "ps_wirepayment": 1,
+                "ps_shoppingcart": 1,
+                "ps_currencyselector": 1,
+                "ps_languageselector": 2,
+                "ps_facetedsearch": 2,
+                "ps_customeraccountlinks": 1,
+                "ps_searchbar": 1,
+                "ps_emailalerts": 1,
+                "ps_newproducts": 1,
+                "ps_specials": 1,
+                "ps_supplierlist": 1,
+                "ps_dataprivacy": 2,
+                "ps_cashondelivery": 1,
+                "ps_viewedproduct": 1,
+                "traces": 1,
+                "TopContributors": 1,
+                "ps_googleanalytics": 1,
+                "ps_themecusto": 1,
+                "psgdpr": 1,
+                "ps_faviconnotificationbo": 2,
+                "ADR": 1,
+                "QANightlyResults": 2,
+                "test-scenarios": 1,
+                "hummingbird": 2,
+                "ga.tests.ui.pr": 2,
+                "ui-testing-library": 3,
+                "ps_onepagecheckout": 2
+            },
+            "repositories_by_year": {
+                "PrestaShop": {
+                    "2026": 13
+                },
+                "statsbestcustomers": {
+                    "2026": 1
+                },
+                "statsbestmanufacturers": {
+                    "2026": 1
+                },
+                "statsbestsuppliers": {
+                    "2026": 1
+                },
+                "statsbestvouchers": {
+                    "2026": 1
+                },
+                "statscarrier": {
+                    "2026": 2
+                },
+                "statscatalog": {
+                    "2026": 2
+                },
+                "statscheckup": {
+                    "2026": 2
+                },
+                "statsdata": {
+                    "2026": 2
+                },
+                "statsforecast": {
+                    "2026": 1
+                },
+                "statsnewsletter": {
+                    "2026": 1
+                },
+                "statspersonalinfos": {
+                    "2026": 2
+                },
+                "statsproduct": {
+                    "2026": 2
+                },
+                "statsregistrations": {
+                    "2026": 2
+                },
+                "statssales": {
+                    "2026": 2
+                },
+                "statssearch": {
+                    "2026": 1
+                },
+                "statsstock": {
+                    "2026": 2
+                },
+                "blockwishlist": {
+                    "2026": 3
+                },
+                "docker": {
+                    "2026": 2
+                },
+                "blockreassurance": {
+                    "2026": 1
+                },
+                "ps_sharebuttons": {
+                    "2026": 2
+                },
+                "ps_socialfollow": {
+                    "2026": 2
+                },
+                "ps_linklist": {
+                    "2026": 2
+                },
+                "ps_customtext": {
+                    "2026": 1
+                },
+                "ps_contactinfo": {
+                    "2026": 1
+                },
+                "ps_emailsubscription": {
+                    "2026": 2
+                },
+                "ps_featuredproducts": {
+                    "2026": 1
+                },
+                "ps_imageslider": {
+                    "2026": 1
+                },
+                "ps_mainmenu": {
+                    "2026": 2
+                },
+                "ps_customersignin": {
+                    "2026": 1
+                },
+                "ps_wirepayment": {
+                    "2026": 1
+                },
+                "ps_shoppingcart": {
+                    "2026": 1
+                },
+                "ps_currencyselector": {
+                    "2026": 1
+                },
+                "ps_languageselector": {
+                    "2026": 2
+                },
+                "ps_facetedsearch": {
+                    "2026": 2
+                },
+                "ps_customeraccountlinks": {
+                    "2026": 1
+                },
+                "ps_searchbar": {
+                    "2026": 1
+                },
+                "ps_emailalerts": {
+                    "2026": 1
+                },
+                "ps_newproducts": {
+                    "2026": 1
+                },
+                "ps_specials": {
+                    "2026": 1
+                },
+                "ps_supplierlist": {
+                    "2026": 1
+                },
+                "ps_dataprivacy": {
+                    "2026": 2
+                },
+                "ps_cashondelivery": {
+                    "2026": 1
+                },
+                "ps_viewedproduct": {
+                    "2026": 1
+                },
+                "traces": {
+                    "2026": 1
+                },
+                "TopContributors": {
+                    "2026": 1
+                },
+                "ps_googleanalytics": {
+                    "2026": 1
+                },
+                "ps_themecusto": {
+                    "2026": 1
+                },
+                "psgdpr": {
+                    "2026": 1
+                },
+                "ps_faviconnotificationbo": {
+                    "2026": 2
+                },
+                "ADR": {
+                    "2026": 1
+                },
+                "QANightlyResults": {
+                    "2026": 2
+                },
+                "test-scenarios": {
+                    "2026": 1
+                },
+                "hummingbird": {
+                    "2026": 2
+                },
+                "ga.tests.ui.pr": {
+                    "2026": 2
+                },
+                "ui-testing-library": {
+                    "2026": 3
+                },
+                "ps_onepagecheckout": {
+                    "2026": 2
+                }
+            },
+            "avatar_url": "https:\/\/mintfull.agency\/app\/themes\/mintfull\/resources\/img\/icons\/icon-270.png",
+            "html_url": "https:\/\/mintfull.agency",
+            "github_url": null,
+            "contributors": [
+                "Progi1984",
+                "MaximeBen"
+            ],
+            "employees": []
+        },
+        {
             "name": "Okom3pom",
             "slug": "okom3pom",
-            "rank": 9,
+            "rank": 10,
             "rank_contributions": 8,
-            "rank_pull_requests": 9,
+            "rank_pull_requests": 10,
             "merged_pull_requests": 89,
             "merged_pull_requests_by_version": {
                 "9.3": 2,
@@ -5496,275 +5761,10 @@
             "employees": []
         },
         {
-            "name": "Mintfull Agency",
-            "slug": "mintfull-agency",
-            "rank": 10,
-            "rank_contributions": 14,
-            "rank_pull_requests": 10,
-            "merged_pull_requests": 80,
-            "merged_pull_requests_by_version": {
-                "9.3": 3,
-                "9.2": 10
-            },
-            "merged_pull_requests_by_year": {
-                "2026": 80
-            },
-            "pull_requests_percent": 0.27,
-            "contributions": 122,
-            "contributions_by_version": {
-                "9.3": 5,
-                "9.2": 11
-            },
-            "contributions_by_year": {
-                "2026": 122
-            },
-            "contributions_percent": 0.09,
-            "repositories": {
-                "PrestaShop": 13,
-                "statsbestcustomers": 1,
-                "statsbestmanufacturers": 1,
-                "statsbestsuppliers": 1,
-                "statsbestvouchers": 1,
-                "statscarrier": 1,
-                "statscatalog": 1,
-                "statscheckup": 1,
-                "statsdata": 1,
-                "statsforecast": 1,
-                "statsnewsletter": 1,
-                "statspersonalinfos": 1,
-                "statsproduct": 1,
-                "statsregistrations": 1,
-                "statssales": 1,
-                "statssearch": 1,
-                "statsstock": 1,
-                "blockwishlist": 3,
-                "docker": 2,
-                "blockreassurance": 1,
-                "ps_sharebuttons": 1,
-                "ps_socialfollow": 2,
-                "ps_linklist": 1,
-                "ps_customtext": 1,
-                "ps_contactinfo": 1,
-                "ps_emailsubscription": 2,
-                "ps_featuredproducts": 1,
-                "ps_imageslider": 1,
-                "ps_mainmenu": 1,
-                "ps_customersignin": 1,
-                "ps_wirepayment": 1,
-                "ps_shoppingcart": 1,
-                "ps_currencyselector": 1,
-                "ps_languageselector": 1,
-                "ps_facetedsearch": 2,
-                "ps_customeraccountlinks": 1,
-                "ps_searchbar": 1,
-                "ps_emailalerts": 1,
-                "ps_newproducts": 1,
-                "ps_specials": 1,
-                "ps_supplierlist": 1,
-                "ps_dataprivacy": 1,
-                "ps_cashondelivery": 1,
-                "ps_viewedproduct": 1,
-                "traces": 1,
-                "TopContributors": 1,
-                "ps_googleanalytics": 1,
-                "ps_themecusto": 1,
-                "psgdpr": 1,
-                "ps_faviconnotificationbo": 1,
-                "ADR": 1,
-                "QANightlyResults": 2,
-                "test-scenarios": 1,
-                "hummingbird": 2,
-                "ga.tests.ui.pr": 2,
-                "ui-testing-library": 3,
-                "ps_onepagecheckout": 1
-            },
-            "repositories_by_year": {
-                "PrestaShop": {
-                    "2026": 13
-                },
-                "statsbestcustomers": {
-                    "2026": 1
-                },
-                "statsbestmanufacturers": {
-                    "2026": 1
-                },
-                "statsbestsuppliers": {
-                    "2026": 1
-                },
-                "statsbestvouchers": {
-                    "2026": 1
-                },
-                "statscarrier": {
-                    "2026": 1
-                },
-                "statscatalog": {
-                    "2026": 1
-                },
-                "statscheckup": {
-                    "2026": 1
-                },
-                "statsdata": {
-                    "2026": 1
-                },
-                "statsforecast": {
-                    "2026": 1
-                },
-                "statsnewsletter": {
-                    "2026": 1
-                },
-                "statspersonalinfos": {
-                    "2026": 1
-                },
-                "statsproduct": {
-                    "2026": 1
-                },
-                "statsregistrations": {
-                    "2026": 1
-                },
-                "statssales": {
-                    "2026": 1
-                },
-                "statssearch": {
-                    "2026": 1
-                },
-                "statsstock": {
-                    "2026": 1
-                },
-                "blockwishlist": {
-                    "2026": 3
-                },
-                "docker": {
-                    "2026": 2
-                },
-                "blockreassurance": {
-                    "2026": 1
-                },
-                "ps_sharebuttons": {
-                    "2026": 1
-                },
-                "ps_socialfollow": {
-                    "2026": 2
-                },
-                "ps_linklist": {
-                    "2026": 1
-                },
-                "ps_customtext": {
-                    "2026": 1
-                },
-                "ps_contactinfo": {
-                    "2026": 1
-                },
-                "ps_emailsubscription": {
-                    "2026": 2
-                },
-                "ps_featuredproducts": {
-                    "2026": 1
-                },
-                "ps_imageslider": {
-                    "2026": 1
-                },
-                "ps_mainmenu": {
-                    "2026": 1
-                },
-                "ps_customersignin": {
-                    "2026": 1
-                },
-                "ps_wirepayment": {
-                    "2026": 1
-                },
-                "ps_shoppingcart": {
-                    "2026": 1
-                },
-                "ps_currencyselector": {
-                    "2026": 1
-                },
-                "ps_languageselector": {
-                    "2026": 1
-                },
-                "ps_facetedsearch": {
-                    "2026": 2
-                },
-                "ps_customeraccountlinks": {
-                    "2026": 1
-                },
-                "ps_searchbar": {
-                    "2026": 1
-                },
-                "ps_emailalerts": {
-                    "2026": 1
-                },
-                "ps_newproducts": {
-                    "2026": 1
-                },
-                "ps_specials": {
-                    "2026": 1
-                },
-                "ps_supplierlist": {
-                    "2026": 1
-                },
-                "ps_dataprivacy": {
-                    "2026": 1
-                },
-                "ps_cashondelivery": {
-                    "2026": 1
-                },
-                "ps_viewedproduct": {
-                    "2026": 1
-                },
-                "traces": {
-                    "2026": 1
-                },
-                "TopContributors": {
-                    "2026": 1
-                },
-                "ps_googleanalytics": {
-                    "2026": 1
-                },
-                "ps_themecusto": {
-                    "2026": 1
-                },
-                "psgdpr": {
-                    "2026": 1
-                },
-                "ps_faviconnotificationbo": {
-                    "2026": 1
-                },
-                "ADR": {
-                    "2026": 1
-                },
-                "QANightlyResults": {
-                    "2026": 2
-                },
-                "test-scenarios": {
-                    "2026": 1
-                },
-                "hummingbird": {
-                    "2026": 2
-                },
-                "ga.tests.ui.pr": {
-                    "2026": 2
-                },
-                "ui-testing-library": {
-                    "2026": 3
-                },
-                "ps_onepagecheckout": {
-                    "2026": 1
-                }
-            },
-            "avatar_url": "https:\/\/mintfull.agency\/app\/themes\/mintfull\/resources\/img\/icons\/icon-270.png",
-            "html_url": "https:\/\/mintfull.agency",
-            "github_url": null,
-            "contributors": [
-                "Progi1984",
-                "MaximeBen"
-            ],
-            "employees": []
-        },
-        {
             "name": "OpenServis",
             "slug": "openservis",
             "rank": 11,
-            "rank_contributions": 13,
+            "rank_contributions": 14,
             "rank_pull_requests": 11,
             "merged_pull_requests": 67,
             "merged_pull_requests_by_version": {
@@ -6262,7 +6262,7 @@
             "name": "Kiwik",
             "slug": "kiwik",
             "rank": 14,
-            "rank_contributions": 12,
+            "rank_contributions": 13,
             "rank_pull_requests": 14,
             "merged_pull_requests": 39,
             "merged_pull_requests_by_version": {

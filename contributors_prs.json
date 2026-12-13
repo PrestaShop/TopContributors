@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11737,
+        "contributions": 11778,
         "repositories": {
             "PrestaShop": 1223,
             "PrestaShop-modules": 2,
@@ -28,18 +28,18 @@
             "statsbestproducts": 1,
             "statsbestsuppliers": 2,
             "statsbestvouchers": 2,
-            "statscarrier": 1,
-            "statscatalog": 6,
-            "statscheckup": 2,
-            "statsdata": 2,
+            "statscarrier": 2,
+            "statscatalog": 7,
+            "statscheckup": 3,
+            "statsdata": 3,
             "statsforecast": 2,
             "statsnewsletter": 2,
-            "statspersonalinfos": 4,
-            "statsproduct": 2,
-            "statsregistrations": 2,
-            "statssales": 8,
+            "statspersonalinfos": 5,
+            "statsproduct": 3,
+            "statsregistrations": 3,
+            "statssales": 9,
             "statssearch": 3,
-            "statsstock": 2,
+            "statsstock": 3,
             "blockwishlist": 49,
             "productcomments": 23,
             "pscleaner": 4,
@@ -50,16 +50,16 @@
             "contactform": 8,
             "prestashop-ui-kit": 1,
             "blockreassurance": 40,
-            "ps_sharebuttons": 5,
+            "ps_sharebuttons": 6,
             "ps_socialfollow": 3,
-            "ps_linklist": 14,
+            "ps_linklist": 15,
             "ps_customtext": 6,
             "ps_contactinfo": 7,
             "ps_emailsubscription": 10,
             "ps_banner": 7,
             "ps_featuredproducts": 5,
             "ps_imageslider": 8,
-            "ps_mainmenu": 5,
+            "ps_mainmenu": 6,
             "ps_customersignin": 7,
             "ps_categorytree": 9,
             "docs": 25,
@@ -68,7 +68,7 @@
             "ps_wirepayment": 12,
             "ps_shoppingcart": 6,
             "ps_currencyselector": 7,
-            "ps_languageselector": 5,
+            "ps_languageselector": 6,
             "ps_facetedsearch": 10,
             "ps_customeraccountlinks": 8,
             "ps_searchbar": 9,
@@ -84,7 +84,7 @@
             "ps_specials": 3,
             "ps_supplierlist": 2,
             "ps_crossselling": 12,
-            "ps_dataprivacy": 7,
+            "ps_dataprivacy": 8,
             "ps_cashondelivery": 22,
             "ps_viewedproduct": 4,
             "traces": 49,
@@ -98,7 +98,7 @@
             "psgdpr": 9,
             "issuebot": 2,
             "ps_buybuttonlite": 1,
-            "ps_faviconnotificationbo": 2,
+            "ps_faviconnotificationbo": 3,
             "prestashop-specs": 8,
             "circuit-breaker": 2,
             "ADR": 1,
@@ -122,7 +122,7 @@
             "ws-client": 3,
             "ps_apiresources": 13,
             "ui-testing-library": 372,
-            "ps_onepagecheckout": 1
+            "ps_onepagecheckout": 2
         },
         "categories": {
             "core": {
@@ -276,9 +276,9 @@
                 }
             },
             "modules": {
-                "total": 585,
+                "total": 601,
                 "byYear": {
-                    "2026": 188,
+                    "2026": 204,
                     "2025": 20,
                     "2024": 39,
                     "2023": 29,
@@ -302,18 +302,18 @@
                     "statsbestproducts": 1,
                     "statsbestsuppliers": 2,
                     "statsbestvouchers": 2,
-                    "statscarrier": 1,
-                    "statscatalog": 6,
-                    "statscheckup": 2,
-                    "statsdata": 2,
+                    "statscarrier": 2,
+                    "statscatalog": 7,
+                    "statscheckup": 3,
+                    "statsdata": 3,
                     "statsforecast": 2,
                     "statsnewsletter": 2,
-                    "statspersonalinfos": 4,
-                    "statsproduct": 2,
-                    "statsregistrations": 2,
-                    "statssales": 8,
+                    "statspersonalinfos": 5,
+                    "statsproduct": 3,
+                    "statsregistrations": 3,
+                    "statssales": 9,
                     "statssearch": 3,
-                    "statsstock": 2,
+                    "statsstock": 3,
                     "blockwishlist": 49,
                     "productcomments": 23,
                     "pscleaner": 4,
@@ -321,22 +321,22 @@
                     "gsitemap": 14,
                     "contactform": 8,
                     "blockreassurance": 40,
-                    "ps_sharebuttons": 5,
+                    "ps_sharebuttons": 6,
                     "ps_socialfollow": 3,
-                    "ps_linklist": 14,
+                    "ps_linklist": 15,
                     "ps_customtext": 6,
                     "ps_contactinfo": 7,
                     "ps_emailsubscription": 10,
                     "ps_banner": 7,
                     "ps_featuredproducts": 5,
                     "ps_imageslider": 8,
-                    "ps_mainmenu": 5,
+                    "ps_mainmenu": 6,
                     "ps_customersignin": 7,
                     "ps_categorytree": 9,
                     "ps_wirepayment": 12,
                     "ps_shoppingcart": 6,
                     "ps_currencyselector": 7,
-                    "ps_languageselector": 5,
+                    "ps_languageselector": 6,
                     "ps_facetedsearch": 10,
                     "ps_customeraccountlinks": 8,
                     "ps_searchbar": 9,
@@ -349,7 +349,7 @@
                     "ps_specials": 3,
                     "ps_supplierlist": 2,
                     "ps_crossselling": 12,
-                    "ps_dataprivacy": 7,
+                    "ps_dataprivacy": 8,
                     "ps_cashondelivery": 22,
                     "ps_viewedproduct": 4,
                     "ps_livetranslation": 4,
@@ -357,12 +357,12 @@
                     "ps_themecusto": 11,
                     "psgdpr": 9,
                     "ps_buybuttonlite": 1,
-                    "ps_faviconnotificationbo": 2,
+                    "ps_faviconnotificationbo": 3,
                     "ps_qualityassurance": 1,
                     "ps_distributionapiclient": 1,
                     "ps_fixturescreator": 4,
                     "ps_apiresources": 13,
-                    "ps_onepagecheckout": 1
+                    "ps_onepagecheckout": 2
                 },
                 "repositoriesByYear": {
                     "PrestaShop-modules": {
@@ -428,20 +428,20 @@
                         "2022": 1
                     },
                     "statscarrier": {
-                        "2026": 1
+                        "2026": 2
                     },
                     "statscatalog": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1,
                         "2021": 2,
                         "2020": 2
                     },
                     "statscheckup": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "statsdata": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "statsforecast": {
@@ -453,20 +453,20 @@
                         "2022": 1
                     },
                     "statspersonalinfos": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1,
                         "2020": 2
                     },
                     "statsproduct": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "statsregistrations": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "statssales": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 3,
                         "2021": 4
                     },
@@ -475,7 +475,7 @@
                         "2022": 2
                     },
                     "statsstock": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "blockwishlist": {
@@ -524,7 +524,7 @@
                         "2019": 15
                     },
                     "ps_sharebuttons": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 3,
                         "2020": 1
                     },
@@ -533,7 +533,7 @@
                         "2022": 1
                     },
                     "ps_linklist": {
-                        "2026": 1,
+                        "2026": 2,
                         "2023": 4,
                         "2022": 3,
                         "2021": 1,
@@ -572,7 +572,7 @@
                         "2020": 2
                     },
                     "ps_mainmenu": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1,
                         "2021": 1,
                         "2020": 2
@@ -606,7 +606,7 @@
                         "2021": 1
                     },
                     "ps_languageselector": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1,
                         "2021": 1,
                         "2020": 2
@@ -678,7 +678,7 @@
                         "2020": 2
                     },
                     "ps_dataprivacy": {
-                        "2026": 2,
+                        "2026": 3,
                         "2022": 1,
                         "2021": 2,
                         "2020": 2
@@ -718,7 +718,7 @@
                         "2022": 1
                     },
                     "ps_faviconnotificationbo": {
-                        "2026": 1,
+                        "2026": 2,
                         "2022": 1
                     },
                     "ps_qualityassurance": {
@@ -736,7 +736,7 @@
                         "2024": 1
                     },
                     "ps_onepagecheckout": {
-                        "2026": 1
+                        "2026": 2
                     }
                 }
             },
@@ -905,9 +905,9 @@
                 }
             }
         },
-        "mergedPullRequests": 2584,
+        "mergedPullRequests": 2600,
         "mergedPullRequestsByYear": {
-            "2026": 395,
+            "2026": 411,
             "2025": 445,
             "2024": 479,
             "2023": 348,
@@ -993,20 +993,20 @@
                 "2022": 1
             },
             "statscarrier": {
-                "2026": 1
+                "2026": 2
             },
             "statscatalog": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1,
                 "2021": 2,
                 "2020": 2
             },
             "statscheckup": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "statsdata": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "statsforecast": {
@@ -1018,20 +1018,20 @@
                 "2022": 1
             },
             "statspersonalinfos": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1,
                 "2020": 2
             },
             "statsproduct": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "statsregistrations": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "statssales": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 3,
                 "2021": 4
             },
@@ -1040,7 +1040,7 @@
                 "2022": 2
             },
             "statsstock": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "blockwishlist": {
@@ -1105,7 +1105,7 @@
                 "2019": 15
             },
             "ps_sharebuttons": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 3,
                 "2020": 1
             },
@@ -1114,7 +1114,7 @@
                 "2022": 1
             },
             "ps_linklist": {
-                "2026": 1,
+                "2026": 2,
                 "2023": 4,
                 "2022": 3,
                 "2021": 1,
@@ -1153,7 +1153,7 @@
                 "2020": 2
             },
             "ps_mainmenu": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1,
                 "2021": 1,
                 "2020": 2
@@ -1200,7 +1200,7 @@
                 "2021": 1
             },
             "ps_languageselector": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1,
                 "2021": 1,
                 "2020": 2
@@ -1281,7 +1281,7 @@
                 "2020": 2
             },
             "ps_dataprivacy": {
-                "2026": 2,
+                "2026": 3,
                 "2022": 1,
                 "2021": 2,
                 "2020": 2
@@ -1350,7 +1350,7 @@
                 "2022": 1
             },
             "ps_faviconnotificationbo": {
-                "2026": 1,
+                "2026": 2,
                 "2022": 1
             },
             "prestashop-specs": {
@@ -1456,12 +1456,12 @@
                 "2024": 160
             },
             "ps_onepagecheckout": {
-                "2026": 1
+                "2026": 2
             }
         },
-        "reviews": 7527,
+        "reviews": 7550,
         "reviewsByYear": {
-            "2026": 1016,
+            "2026": 1039,
             "2025": 801,
             "2024": 703,
             "2023": 509,
@@ -2714,9 +2714,9 @@
                 "2026": 1
             }
         },
-        "reviews": 4436,
+        "reviews": 4437,
         "reviewsByYear": {
-            "2026": 15,
+            "2026": 16,
             "2025": 74,
             "2024": 212,
             "2023": 471,
@@ -15949,9 +15949,9 @@
                 "2025": 9
             }
         },
-        "reviews": 719,
+        "reviews": 720,
         "reviewsByYear": {
-            "2026": 425,
+            "2026": 426,
             "2025": 293,
             "2023": 1
         },
@@ -15965,9 +15965,9 @@
             "2020": 1,
             "2019": 5
         },
-        "pullRequestsOpened": 384,
+        "pullRequestsOpened": 385,
         "pullRequestsOpenedByYear": {
-            "2026": 183,
+            "2026": 184,
             "2025": 137,
             "2024": 35,
             "2023": 23,
@@ -16657,7 +16657,7 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 745,
+        "contributions": 746,
         "repositories": {
             "PrestaShop": 95,
             "dashactivity": 1,
@@ -16704,7 +16704,7 @@
             "psgdpr": 3,
             "ps_faviconnotificationbo": 2,
             "open-source": 2,
-            "presthubot": 1,
+            "presthubot": 2,
             "example-modules": 1,
             ".github": 6,
             "hummingbird": 7,
@@ -16964,16 +16964,16 @@
                 }
             },
             "tools": {
-                "total": 7,
+                "total": 8,
                 "byYear": {
-                    "2026": 3,
+                    "2026": 4,
                     "2025": 4
                 },
                 "repositories": {
                     "docker": 2,
                     "docker-internal-images": 1,
                     "TopContributors": 1,
-                    "presthubot": 1,
+                    "presthubot": 2,
                     "ps-monitor-module-releases": 2
                 },
                 "repositoriesByYear": {
@@ -16987,7 +16987,7 @@
                         "2025": 1
                     },
                     "presthubot": {
-                        "2026": 1
+                        "2026": 2
                     },
                     "ps-monitor-module-releases": {
                         "2026": 2
@@ -17043,9 +17043,9 @@
                 }
             }
         },
-        "mergedPullRequests": 237,
+        "mergedPullRequests": 238,
         "mergedPullRequestsByYear": {
-            "2026": 185,
+            "2026": 186,
             "2025": 40,
             "2024": 12
         },
@@ -17189,7 +17189,7 @@
                 "2025": 2
             },
             "presthubot": {
-                "2026": 1
+                "2026": 2
             },
             "example-modules": {
                 "2026": 1
@@ -32543,7 +32543,7 @@
         "location": "France",
         "bio": null,
         "email_domain": "",
-        "contributions": 116,
+        "contributions": 132,
         "repositories": {
             "PrestaShop": 25,
             "dashtrends": 1,
@@ -32663,9 +32663,9 @@
                 "2023": 1
             }
         },
-        "reviews": 380,
+        "reviews": 423,
         "reviewsByYear": {
-            "2026": 380
+            "2026": 423
         },
         "issuesOpened": 5,
         "issuesOpenedByYear": {
@@ -104812,5 +104812,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-12T06:29:17+00:00"
+    "updatedAt": "2026-12-13T06:28:06+00:00"
 }
