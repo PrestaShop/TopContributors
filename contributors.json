@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11778,
+        "contributions": 11823,
         "repositories": {
             "PrestaShop": 4770,
             "PrestaShop-modules": 31,
@@ -23,22 +23,22 @@
             "gridhtml": 19,
             "pagesnotfound": 12,
             "statsbestcategories": 10,
-            "statsbestcustomers": 21,
-            "statsbestmanufacturers": 11,
+            "statsbestcustomers": 23,
+            "statsbestmanufacturers": 15,
             "statsbestproducts": 12,
-            "statsbestsuppliers": 11,
+            "statsbestsuppliers": 13,
             "statsbestvouchers": 11,
             "statscarrier": 5,
-            "statscatalog": 16,
-            "statscheckup": 14,
-            "statsdata": 18,
+            "statscatalog": 19,
+            "statscheckup": 15,
+            "statsdata": 20,
             "statsforecast": 13,
-            "statsnewsletter": 10,
-            "statspersonalinfos": 16,
-            "statsproduct": 17,
-            "statsregistrations": 16,
-            "statssales": 20,
-            "statssearch": 11,
+            "statsnewsletter": 12,
+            "statspersonalinfos": 17,
+            "statsproduct": 18,
+            "statsregistrations": 18,
+            "statssales": 22,
+            "statssearch": 14,
             "statsstock": 14,
             "blockwishlist": 287,
             "productcomments": 58,
@@ -50,16 +50,16 @@
             "contactform": 19,
             "prestashop-ui-kit": 50,
             "blockreassurance": 169,
-            "ps_sharebuttons": 19,
-            "ps_socialfollow": 15,
-            "ps_linklist": 56,
+            "ps_sharebuttons": 22,
+            "ps_socialfollow": 17,
+            "ps_linklist": 62,
             "ps_customtext": 25,
             "ps_contactinfo": 17,
             "ps_emailsubscription": 40,
             "ps_banner": 17,
             "ps_featuredproducts": 22,
             "ps_imageslider": 31,
-            "ps_mainmenu": 25,
+            "ps_mainmenu": 26,
             "ps_customersignin": 18,
             "ps_categorytree": 18,
             "ps_legalcompliance": 2,
@@ -67,9 +67,9 @@
             "docker-ci": 4,
             "docker-internal-images": 1,
             "ps_wirepayment": 39,
-            "ps_shoppingcart": 31,
+            "ps_shoppingcart": 35,
             "ps_currencyselector": 17,
-            "ps_languageselector": 19,
+            "ps_languageselector": 20,
             "ps_facetedsearch": 38,
             "ps_customeraccountlinks": 18,
             "ps_searchbar": 26,
@@ -87,12 +87,12 @@
             "ps_supplierlist": 15,
             "ps_crossselling": 26,
             "ps_productinfo": 1,
-            "ps_dataprivacy": 19,
+            "ps_dataprivacy": 20,
             "ps_cashondelivery": 172,
             "ps_carriercomparison": 3,
             "ps_viewedproduct": 16,
             "ps_feeder": 1,
-            "traces": 252,
+            "traces": 253,
             "core-weekly-generator": 6,
             "TopContributors": 175,
             "TranslationFiles": 3,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1142,
+            "test-scenarios": 1143,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -164,7 +164,7 @@
                 }
             },
             "documentation": {
-                "total": 1378,
+                "total": 1379,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -173,7 +173,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1142,
+                    "test-scenarios": 1143,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -190,7 +190,7 @@
                 }
             },
             "modules": {
-                "total": 2149,
+                "total": 2192,
                 "repositories": {
                     "PrestaShop-modules": 31,
                     "dashactivity": 20,
@@ -201,22 +201,22 @@
                     "gridhtml": 19,
                     "pagesnotfound": 12,
                     "statsbestcategories": 10,
-                    "statsbestcustomers": 21,
-                    "statsbestmanufacturers": 11,
+                    "statsbestcustomers": 23,
+                    "statsbestmanufacturers": 15,
                     "statsbestproducts": 12,
-                    "statsbestsuppliers": 11,
+                    "statsbestsuppliers": 13,
                     "statsbestvouchers": 11,
                     "statscarrier": 5,
-                    "statscatalog": 16,
-                    "statscheckup": 14,
-                    "statsdata": 18,
+                    "statscatalog": 19,
+                    "statscheckup": 15,
+                    "statsdata": 20,
                     "statsforecast": 13,
-                    "statsnewsletter": 10,
-                    "statspersonalinfos": 16,
-                    "statsproduct": 17,
-                    "statsregistrations": 16,
-                    "statssales": 20,
-                    "statssearch": 11,
+                    "statsnewsletter": 12,
+                    "statspersonalinfos": 17,
+                    "statsproduct": 18,
+                    "statsregistrations": 18,
+                    "statssales": 22,
+                    "statssearch": 14,
                     "statsstock": 14,
                     "blockwishlist": 287,
                     "productcomments": 58,
@@ -225,23 +225,23 @@
                     "gsitemap": 34,
                     "contactform": 19,
                     "blockreassurance": 169,
-                    "ps_sharebuttons": 19,
-                    "ps_socialfollow": 15,
-                    "ps_linklist": 56,
+                    "ps_sharebuttons": 22,
+                    "ps_socialfollow": 17,
+                    "ps_linklist": 62,
                     "ps_customtext": 25,
                     "ps_contactinfo": 17,
                     "ps_emailsubscription": 40,
                     "ps_banner": 17,
                     "ps_featuredproducts": 22,
                     "ps_imageslider": 31,
-                    "ps_mainmenu": 25,
+                    "ps_mainmenu": 26,
                     "ps_customersignin": 18,
                     "ps_categorytree": 18,
                     "ps_legalcompliance": 2,
                     "ps_wirepayment": 39,
-                    "ps_shoppingcart": 31,
+                    "ps_shoppingcart": 35,
                     "ps_currencyselector": 17,
-                    "ps_languageselector": 19,
+                    "ps_languageselector": 20,
                     "ps_facetedsearch": 38,
                     "ps_customeraccountlinks": 18,
                     "ps_searchbar": 26,
@@ -256,7 +256,7 @@
                     "ps_supplierlist": 15,
                     "ps_crossselling": 26,
                     "ps_productinfo": 1,
-                    "ps_dataprivacy": 19,
+                    "ps_dataprivacy": 20,
                     "ps_cashondelivery": 172,
                     "ps_carriercomparison": 3,
                     "ps_viewedproduct": 16,
@@ -275,7 +275,7 @@
                 }
             },
             "tools": {
-                "total": 1571,
+                "total": 1572,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 51,
@@ -290,7 +290,7 @@
                     "QANightlyResults": 439,
                     "TopContributors": 175,
                     "TopTranslators": 1,
-                    "traces": 252,
+                    "traces": 253,
                     "kanbanbot": 4,
                     "ps-project-metrics": 4
                 }
@@ -13192,11 +13192,11 @@
         "id": 1273438,
         "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1273438?v=4",
         "html_url": "https:\/\/github.com\/fox-john",
-        "name": "Jonathan Renard",
+        "name": "Jonathan R.",
         "company": "@PrestaShopCorp ",
         "blog": "https:\/\/www.linkedin.com\/in\/john-renard\/",
-        "location": "Home office (at Montpellier, France)",
-        "bio": "Full-stack JS developer @PrestaShopCorp \u00b7 Built Throwback, relive your Instagram chats \ud83d\udc49 throwback.social",
+        "location": "Tarbes\/Auch, France",
+        "bio": "Full-stack JS developer @PrestaShopCorp \u00b7 Built Throwback \u2014 remember the web as it was.",
         "email_domain": "",
         "contributions": 81,
         "repositories": {
@@ -31978,6 +31978,62 @@
             }
         }
     },
+    "pawelk-convertis": {
+        "login": "pawelk-convertis",
+        "id": 362268827,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/362268827?v=4",
+        "html_url": "https:\/\/github.com\/pawelk-convertis",
+        "name": "Pawe\u0142 Kryst",
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "grefekt.pl",
+        "contributions": 3,
+        "repositories": {
+            "traces": 3
+        },
+        "categories": {
+            "core": {
+                "total": 0,
+                "repositories": []
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 0,
+                "repositories": []
+            },
+            "tools": {
+                "total": 3,
+                "repositories": {
+                    "traces": 3
+                }
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "TristanLDD": {
         "login": "TristanLDD",
         "id": 27484094,
@@ -36374,62 +36430,6 @@
                 "total": 2,
                 "repositories": {
                     "prestonbot": 2
-                }
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "pawelk-convertis": {
-        "login": "pawelk-convertis",
-        "id": 362268827,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/362268827?v=4",
-        "html_url": "https:\/\/github.com\/pawelk-convertis",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 2,
-        "repositories": {
-            "traces": 2
-        },
-        "categories": {
-            "core": {
-                "total": 0,
-                "repositories": []
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 0,
-                "repositories": []
-            },
-            "tools": {
-                "total": 2,
-                "repositories": {
-                    "traces": 2
                 }
             },
             "tests": {
@@ -52521,5 +52521,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-13 06:10:31"
+    "updatedAt": "2026-12-14 06:16:39"
 }
