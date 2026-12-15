@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-14T07:12:09+00:00",
+    "updatedAt": "2026-12-15T07:09:07+00:00",
     "items": [
         {
             "rank": 1,
@@ -53,9 +53,9 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 257,
+            "count": 258,
             "countByYear": {
-                "2026": 48,
+                "2026": 49,
                 "2025": 75,
                 "2024": 126,
                 "2023": 2,
@@ -69,9 +69,9 @@
                 "2023": 2,
                 "2022": 6
             },
-            "qa_community": 6,
+            "qa_community": 7,
             "qaCommunityByYear": {
-                "2026": 6
+                "2026": 7
             }
         },
         {
@@ -380,6 +380,27 @@
         },
         {
             "rank": 18,
+            "login": "ga-devfront",
+            "name": "Guyomar Alexis",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/52718717?v=4",
+            "html_url": "https:\/\/github.com\/ga-devfront",
+            "count": 43,
+            "countByYear": {
+                "2026": 5,
+                "2025": 21,
+                "2024": 17
+            },
+            "qa": 43,
+            "qaByYear": {
+                "2026": 5,
+                "2025": 21,
+                "2024": 17
+            },
+            "qa_community": 0,
+            "qaCommunityByYear": []
+        },
+        {
+            "rank": 19,
             "login": "Robin-Fischer-PS",
             "name": "Robin-Fischer-PS",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/55688534?v=4",
@@ -406,27 +427,6 @@
                 "2020": 8,
                 "2019": 10
             }
-        },
-        {
-            "rank": 19,
-            "login": "ga-devfront",
-            "name": "Guyomar Alexis",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/52718717?v=4",
-            "html_url": "https:\/\/github.com\/ga-devfront",
-            "count": 42,
-            "countByYear": {
-                "2026": 4,
-                "2025": 21,
-                "2024": 17
-            },
-            "qa": 42,
-            "qaByYear": {
-                "2026": 4,
-                "2025": 21,
-                "2024": 17
-            },
-            "qa_community": 0,
-            "qaCommunityByYear": []
         },
         {
             "rank": 20,
@@ -602,6 +602,23 @@
         },
         {
             "rank": 28,
+            "login": "Codencode",
+            "name": "Paolo Cunti @codencode",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
+            "html_url": "https:\/\/github.com\/Codencode",
+            "count": 24,
+            "countByYear": {
+                "2026": 24
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 24,
+            "qaCommunityByYear": {
+                "2026": 24
+            }
+        },
+        {
+            "rank": 29,
             "login": "Touxten",
             "name": "Thomas Roux",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/156076965?v=4",
@@ -620,7 +637,7 @@
             }
         },
         {
-            "rank": 29,
+            "rank": 30,
             "login": "M0rgan01",
             "name": "Morgan Pichat",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/36233446?v=4",
@@ -641,23 +658,6 @@
             },
             "qa_community": 0,
             "qaCommunityByYear": []
-        },
-        {
-            "rank": 30,
-            "login": "Codencode",
-            "name": "Paolo Cunti @codencode",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
-            "html_url": "https:\/\/github.com\/Codencode",
-            "count": 23,
-            "countByYear": {
-                "2026": 23
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 23,
-            "qaCommunityByYear": {
-                "2026": 23
-            }
         },
         {
             "rank": 31,
@@ -1007,6 +1007,23 @@
         },
         {
             "rank": 49,
+            "login": "jf-viguier",
+            "name": "Jean-François Viguier",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/16720275?v=4",
+            "html_url": "https:\/\/github.com\/jf-viguier",
+            "count": 3,
+            "countByYear": {
+                "2026": 3
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 3,
+            "qaCommunityByYear": {
+                "2026": 3
+            }
+        },
+        {
+            "rank": 50,
             "login": "MatShir",
             "name": "Mateus",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/43613217?v=4",
@@ -1025,7 +1042,7 @@
             "qaCommunityByYear": []
         },
         {
-            "rank": 50,
+            "rank": 51,
             "login": "LameuleFR",
             "name": "Benjamin Bendaoui",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
@@ -1042,28 +1059,11 @@
             }
         },
         {
-            "rank": 51,
+            "rank": 52,
             "login": "jacekrzeznikbb",
             "name": "jacekrzeznikbb",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/138771238?v=4",
             "html_url": "https:\/\/github.com\/jacekrzeznikbb",
-            "count": 2,
-            "countByYear": {
-                "2026": 2
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 2,
-            "qaCommunityByYear": {
-                "2026": 2
-            }
-        },
-        {
-            "rank": 52,
-            "login": "jf-viguier",
-            "name": "Jean-François Viguier",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/16720275?v=4",
-            "html_url": "https:\/\/github.com\/jf-viguier",
             "count": 2,
             "countByYear": {
                 "2026": 2
