@@ -1,4 +1,12 @@
 {
+    "mihailovs2000": {
+        "login": "mihailovs2000",
+        "name": null,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/61429162?v=4",
+        "html_url": "https:\/\/github.com\/mihailovs2000",
+        "contributions": 2,
+        "firstContributionAt": "2026-12-17T07:56:11Z"
+    },
     "pawelk-convertis": {
         "login": "pawelk-convertis",
         "name": "Pawe\u0142 Kryst",
@@ -70,13 +78,5 @@
         "html_url": "https:\/\/github.com\/rboadalabelgrup",
         "contributions": 1,
         "firstContributionAt": "2026-09-29T10:54:39Z"
-    },
-    "NicoVmax": {
-        "login": "NicoVmax",
-        "name": "Magicgarden",
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/133760054?v=4",
-        "html_url": "https:\/\/github.com\/NicoVmax",
-        "contributions": 5,
-        "firstContributionAt": "2026-09-03T18:29:20Z"
     }
 }
