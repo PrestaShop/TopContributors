@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-19T06:58:39+00:00",
+    "updatedAt": "2026-12-20T07:00:20+00:00",
     "items": [
         {
             "rank": 1,
@@ -600,6 +600,25 @@
         },
         {
             "rank": 28,
+            "login": "Touxten",
+            "name": "Thomas Roux",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/156076965?v=4",
+            "html_url": "https:\/\/github.com\/Touxten",
+            "count": 28,
+            "countByYear": {
+                "2026": 27,
+                "2025": 1
+            },
+            "qa": 0,
+            "qaByYear": [],
+            "qa_community": 28,
+            "qaCommunityByYear": {
+                "2026": 27,
+                "2025": 1
+            }
+        },
+        {
+            "rank": 29,
             "login": "boherm",
             "name": "Boris Hermans",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/18699562?v=4",
@@ -620,25 +639,6 @@
             },
             "qa_community": 0,
             "qaCommunityByYear": []
-        },
-        {
-            "rank": 29,
-            "login": "Touxten",
-            "name": "Thomas Roux",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/156076965?v=4",
-            "html_url": "https:\/\/github.com\/Touxten",
-            "count": 26,
-            "countByYear": {
-                "2026": 25,
-                "2025": 1
-            },
-            "qa": 0,
-            "qaByYear": [],
-            "qa_community": 26,
-            "qaCommunityByYear": {
-                "2026": 25,
-                "2025": 1
-            }
         },
         {
             "rank": 30,

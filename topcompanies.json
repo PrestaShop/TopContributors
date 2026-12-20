@@ -5,7 +5,7 @@
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7521,
+        "merged_pull_requests": 7522,
         "merged_pull_requests_by_version": {
             "9.3": 33,
             "9.2": 96,
@@ -26,7 +26,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 335,
+            "2026": 336,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -43,7 +43,7 @@
             "2012": 32
         },
         "pull_requests_percent": 25.09,
-        "contributions": 27919,
+        "contributions": 27920,
         "contributions_by_version": {
             "9.3": 46,
             "9.2": 205,
@@ -64,7 +64,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 732,
+            "2026": 733,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -173,7 +173,7 @@
             "ps_viewedproduct": 3,
             "ps_feeder": 1,
             "ps_reminder": 4,
-            "traces": 10,
+            "traces": 11,
             "TopContributors": 5,
             "TranslationFiles": 1,
             "ps_livetranslation": 1,
@@ -805,7 +805,7 @@
                 "2017": 1
             },
             "traces": {
-                "2026": 5,
+                "2026": 6,
                 "2025": 3,
                 "2022": 1,
                 "2017": 1
@@ -1028,10 +1028,10 @@
             "rank": 1,
             "rank_contributions": 1,
             "rank_pull_requests": 1,
-            "merged_pull_requests": 19126,
+            "merged_pull_requests": 19127,
             "merged_pull_requests_by_version": {
                 "9.3": 65,
-                "9.2": 329,
+                "9.2": 330,
                 "9.1": 301,
                 "9.0": 1322,
                 "8.2": 51,
@@ -1049,7 +1049,7 @@
                 "1.6.1": 358
             },
             "merged_pull_requests_by_year": {
-                "2026": 1547,
+                "2026": 1548,
                 "2025": 1585,
                 "2024": 1672,
                 "2023": 1791,
@@ -1065,10 +1065,10 @@
                 "2013": 24
             },
             "pull_requests_percent": 63.79,
-            "contributions": 92818,
+            "contributions": 92819,
             "contributions_by_version": {
                 "9.3": 1042,
-                "9.2": 1981,
+                "9.2": 1982,
                 "9.1": 3253,
                 "9.0": 6183,
                 "8.2": 106,
@@ -1086,7 +1086,7 @@
                 "1.6.1": 485
             },
             "contributions_by_year": {
-                "2026": 8836,
+                "2026": 8837,
                 "2025": 6778,
                 "2024": 7345,
                 "2023": 7982,
@@ -1104,7 +1104,7 @@
             "contributions_percent": 71.32,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
-                "PrestaShop": 9813,
+                "PrestaShop": 9814,
                 "PrestaShop-modules": 30,
                 "PrestaShop-webservice-lib": 8,
                 "PrestaShop-norm-validator": 1,
@@ -1282,7 +1282,7 @@
                     "2013": 1
                 },
                 "PrestaShop": {
-                    "2026": 530,
+                    "2026": 531,
                     "2025": 486,
                     "2024": 625,
                     "2023": 914,
@@ -2507,10 +2507,10 @@
             "github_url": null,
             "contributors": [
                 "gRoussac",
+                "cnavarro-prestashop",
                 "mattgoud",
                 "jolelievre",
                 "M0rgan01",
-                "cnavarro-prestashop",
                 "tblivet",
                 "Quetzacoalt91",
                 "nicosomb",
