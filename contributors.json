@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11953,
+        "contributions": 11954,
         "repositories": {
             "PrestaShop": 4788,
             "PrestaShop-modules": 31,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1149,
+            "test-scenarios": 1150,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -164,7 +164,7 @@
                 }
             },
             "documentation": {
-                "total": 1385,
+                "total": 1386,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -173,7 +173,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1149,
+                    "test-scenarios": 1150,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -52593,5 +52593,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-20 06:09:33"
+    "updatedAt": "2026-12-21 06:24:40"
 }

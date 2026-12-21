@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11953,
+        "contributions": 11954,
         "repositories": {
             "PrestaShop": 1226,
             "PrestaShop-modules": 2,
@@ -1459,9 +1459,9 @@
                 "2026": 3
             }
         },
-        "reviews": 7622,
+        "reviews": 7623,
         "reviewsByYear": {
-            "2026": 1111,
+            "2026": 1112,
             "2025": 801,
             "2024": 703,
             "2023": 509,
@@ -5736,9 +5736,9 @@
                 "2025": 1
             }
         },
-        "reviews": 1572,
+        "reviews": 1574,
         "reviewsByYear": {
-            "2026": 446,
+            "2026": 448,
             "2025": 337,
             "2024": 310,
             "2023": 331,
@@ -104987,5 +104987,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-20T06:27:29+00:00"
+    "updatedAt": "2026-12-21T06:42:25+00:00"
 }
