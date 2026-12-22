@@ -1,4 +1,12 @@
 {
+    "YanLieb": {
+        "login": "YanLieb",
+        "name": "Yannick Liebnau",
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/96905639?v=4",
+        "html_url": "https:\/\/github.com\/YanLieb",
+        "contributions": 8,
+        "firstContributionAt": "2026-12-18T13:25:15Z"
+    },
     "mihailovs2000": {
         "login": "mihailovs2000",
         "name": null,
@@ -70,13 +78,5 @@
         "html_url": "https:\/\/github.com\/mkaleta-waynet",
         "contributions": 36,
         "firstContributionAt": "2026-10-09T06:35:29Z"
-    },
-    "rboadalabelgrup": {
-        "login": "rboadalabelgrup",
-        "name": null,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/124156176?v=4",
-        "html_url": "https:\/\/github.com\/rboadalabelgrup",
-        "contributions": 1,
-        "firstContributionAt": "2026-09-29T10:54:39Z"
     }
 }

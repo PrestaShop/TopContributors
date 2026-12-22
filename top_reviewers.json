@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-21T07:03:17+00:00",
+    "updatedAt": "2026-12-22T06:53:27+00:00",
     "items": [
         {
             "rank": 1,
@@ -7,9 +7,9 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 7623,
+            "count": 7627,
             "countByYear": {
-                "2026": 1112,
+                "2026": 1116,
                 "2025": 801,
                 "2024": 703,
                 "2023": 509,
@@ -59,9 +59,9 @@
             "name": "Krystian Podemski",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2137763?v=4",
             "html_url": "https:\/\/github.com\/kpodemski",
-            "count": 3721,
+            "count": 3722,
             "countByYear": {
-                "2026": 554,
+                "2026": 555,
                 "2025": 428,
                 "2024": 421,
                 "2023": 1040,
@@ -80,9 +80,9 @@
             "name": "Jonathan Lelievre",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13801017?v=4",
             "html_url": "https:\/\/github.com\/jolelievre",
-            "count": 3531,
+            "count": 3534,
             "countByYear": {
-                "2026": 796,
+                "2026": 799,
                 "2025": 326,
                 "2024": 363,
                 "2023": 459,
@@ -337,9 +337,9 @@
             "name": "Matthias Goudjil",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/99822883?v=4",
             "html_url": "https:\/\/github.com\/mattgoud",
-            "count": 631,
+            "count": 636,
             "countByYear": {
-                "2026": 562,
+                "2026": 567,
                 "2025": 60,
                 "2024": 9
             }
@@ -577,9 +577,9 @@
             "name": "Cyril Navarro",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/127135637?v=4",
             "html_url": "https:\/\/github.com\/cnavarro-prestashop",
-            "count": 279,
+            "count": 288,
             "countByYear": {
-                "2026": 272,
+                "2026": 281,
                 "2025": 7
             }
         },
@@ -589,9 +589,9 @@
             "name": "Blivet Thibault",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110676325?v=4",
             "html_url": "https:\/\/github.com\/tblivet",
-            "count": 272,
+            "count": 273,
             "countByYear": {
-                "2026": 134,
+                "2026": 135,
                 "2025": 106,
                 "2024": 27,
                 "2023": 5

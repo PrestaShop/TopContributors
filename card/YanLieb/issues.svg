@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" role="img" aria-label="PrestaShop Top Contributor: Yannick Liebnau">
+  <title>PrestaShop Top Contributor — Yannick Liebnau</title>
+  <style>
+    .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .name { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffffff; }
+    .sub { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #bbbbbb; }
+    .tag { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #decde7; }
+    .val { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #decde7; }
+    .row-l { font: 400 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #dddddd; }
+    .row-l--hi { fill: #decde7; }
+    .row-v { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffffff; }
+    .row-v--hi { fill: #decde7; }
+    .legend { font: 400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #bbbbbb; }
+    .foot { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5e5e5e; }
+  </style>
+  <rect width="560" height="260" rx="10" fill="#1d1d1b" stroke="#3f3f3d"/>
+  <rect x="0" y="0" width="560" height="3" fill="#7b4fac"/>
+
+  <defs><clipPath id="clip-avatar"><rect x="20" y="22" width="56" height="56" rx="28"/></clipPath></defs>
+  <image x="20" y="22" width="56" height="56" clip-path="url(#clip-avatar)" href="data:image/jpeg;base64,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" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="20" y="22" width="56" height="56" rx="28" fill="none" stroke="#3f3f3d"/>
+
+  <text x="90" y="44" class="name">YanLieb</text>
+  <text x="90" y="62" class="sub">Yannick Liebnau</text>
+  <text x="90" y="78" class="sub">1 repo</text>
+
+  <g transform="translate(428, 22)">
+    <rect width="108" height="56" rx="6" fill="#decde7"/>
+    <text x="14" y="24" fill="#1d1d1b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6">ISSUES</text>
+    <text x="98" y="44" fill="#1d1d1b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" text-anchor="end">#1227</text>
+  </g>
+
+  <text x="24" y="118" class="row-l row-l--hi">Issues opened</text>
+  <line x1="140" y1="114" x2="520" y2="114" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="118" class="row-v row-v--hi" text-anchor="end">2</text>
+  <text x="24" y="140" class="row-l">PRs merged</text>
+  <line x1="140" y1="136" x2="520" y2="136" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="140" class="row-v" text-anchor="end">1</text>
+  <text x="24" y="162" class="row-l">PRs opened</text>
+  <line x1="140" y1="158" x2="520" y2="158" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="162" class="row-v" text-anchor="end">7</text>
+  <text x="24" y="184" class="row-l">Reviews</text>
+  <line x1="140" y1="180" x2="520" y2="180" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="184" class="row-v" text-anchor="end">0</text>
+
+  <g>
+    <clipPath id="clip-bar"><rect x="24" y="208" width="512" height="6" rx="3"/></clipPath>
+    <g clip-path="url(#clip-bar)"><rect x="24" y="208" width="512" height="6" fill="#7b4fac"/></g>
+    <text x="24" y="228" class="legend"><tspan fill="#7b4fac">■</tspan> core</text>
+  </g>
+
+  <text x="280" y="250" class="foot" text-anchor="middle">$ contributors.prestashop-project.org/contributor/YanLieb</text>
+</svg>
