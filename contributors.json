@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11968,
+        "contributions": 11982,
         "repositories": {
-            "PrestaShop": 4798,
+            "PrestaShop": 4805,
             "PrestaShop-modules": 31,
             "PrestaShop-webservice-lib": 4,
             "dashactivity": 20,
@@ -41,7 +41,7 @@
             "statssearch": 16,
             "statsstock": 15,
             "blockwishlist": 289,
-            "productcomments": 58,
+            "productcomments": 60,
             "pscleaner": 13,
             "autoupgrade": 116,
             "gsitemap": 34,
@@ -109,18 +109,18 @@
             "example_module_mailtheme": 4,
             "ADR": 12,
             "eslint-config": 3,
-            "nightly-board": 50,
+            "nightly-board": 52,
             "open-source": 38,
             "mjml-theme-converter": 1,
             "php-dev-tools": 4,
             "QANightlyResults": 440,
             "LocalizationFiles": 9,
-            "presthubot": 562,
+            "presthubot": 564,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1151,
+            "test-scenarios": 1152,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -143,9 +143,9 @@
         },
         "categories": {
             "core": {
-                "total": 4901,
+                "total": 4908,
                 "repositories": {
-                    "PrestaShop": 4798,
+                    "PrestaShop": 4805,
                     "prestashop-ui-kit": 50,
                     "TranslationToolsBundle": 9,
                     "LocalizationFiles": 9,
@@ -164,7 +164,7 @@
                 }
             },
             "documentation": {
-                "total": 1387,
+                "total": 1388,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -173,7 +173,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1151,
+                    "test-scenarios": 1152,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -190,7 +190,7 @@
                 }
             },
             "modules": {
-                "total": 2294,
+                "total": 2296,
                 "repositories": {
                     "PrestaShop-modules": 31,
                     "dashactivity": 20,
@@ -219,7 +219,7 @@
                     "statssearch": 16,
                     "statsstock": 15,
                     "blockwishlist": 289,
-                    "productcomments": 58,
+                    "productcomments": 60,
                     "pscleaner": 13,
                     "autoupgrade": 116,
                     "gsitemap": 34,
@@ -275,7 +275,7 @@
                 }
             },
             "tools": {
-                "total": 1576,
+                "total": 1580,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 51,
@@ -283,9 +283,9 @@
                     "docker-internal-images": 1,
                     "issuebot": 9,
                     "mjml-theme-converter": 1,
-                    "nightly-board": 50,
+                    "nightly-board": 52,
                     "PrestaShop-webservice-lib": 4,
-                    "presthubot": 562,
+                    "presthubot": 564,
                     "prestonbot": 10,
                     "QANightlyResults": 440,
                     "TopContributors": 175,
@@ -328,9 +328,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8495,
+        "contributions": 8510,
         "repositories": {
-            "PrestaShop": 6504,
+            "PrestaShop": 6516,
             "dashactivity": 4,
             "dashgoals": 4,
             "dashproducts": 7,
@@ -425,7 +425,7 @@
             "kanbanbot": 4,
             "zip-archives": 1,
             "bootstrap-compatibility-layer": 1,
-            "ps_apiresources": 368,
+            "ps_apiresources": 371,
             "CoreUpgradeBundle": 1,
             "CLIUpgrade": 1,
             "ui-testing-library": 47,
@@ -435,9 +435,9 @@
         },
         "categories": {
             "core": {
-                "total": 6601,
+                "total": 6613,
                 "repositories": {
-                    "PrestaShop": 6504,
+                    "PrestaShop": 6516,
                     "prestashop-ui-kit": 17,
                     "TranslationToolsBundle": 18,
                     "LocalizationFiles": 3,
@@ -472,7 +472,7 @@
                 }
             },
             "modules": {
-                "total": 940,
+                "total": 943,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -528,7 +528,7 @@
                     "ps_googleanalytics": 15,
                     "ps_themecusto": 9,
                     "psgdpr": 10,
-                    "ps_apiresources": 368,
+                    "ps_apiresources": 371,
                     "ps_distributionapiclient": 19,
                     "ps_fixturescreator": 13
                 }
@@ -1693,7 +1693,7 @@
         "location": "Bydgoszcz, Poland",
         "bio": "VP Technology & Community at @PrestaShop, working across technology, product, and the open-source ecosystem",
         "email_domain": "",
-        "contributions": 3962,
+        "contributions": 3963,
         "repositories": {
             "PrestaShop": 947,
             "PrestaShop-modules": 4,
@@ -1727,7 +1727,7 @@
             "productcomments": 24,
             "autoupgrade": 46,
             "gsitemap": 8,
-            "prestashop.github.io": 1001,
+            "prestashop.github.io": 1002,
             "StarterTheme": 3,
             "contactform": 10,
             "paymentexample": 7,
@@ -1951,9 +1951,9 @@
                 }
             },
             "blog": {
-                "total": 1001,
+                "total": 1002,
                 "repositories": {
-                    "prestashop.github.io": 1001
+                    "prestashop.github.io": 1002
                 }
             },
             "others": {
@@ -2154,9 +2154,9 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2594,
+        "contributions": 2606,
         "repositories": {
-            "PrestaShop": 1196,
+            "PrestaShop": 1208,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 13,
             "dashgoals": 3,
@@ -2242,9 +2242,9 @@
         },
         "categories": {
             "core": {
-                "total": 1205,
+                "total": 1217,
                 "repositories": {
-                    "PrestaShop": 1196,
+                    "PrestaShop": 1208,
                     "prestashop-ui-kit": 5,
                     "LocalizationFiles": 2,
                     "circuit-breaker": 2
@@ -2997,9 +2997,9 @@
         "location": null,
         "bio": "Founder of @wallabag. ",
         "email_domain": "",
-        "contributions": 1914,
+        "contributions": 1915,
         "repositories": {
-            "PrestaShop": 990,
+            "PrestaShop": 991,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 7,
             "dashgoals": 3,
@@ -3085,9 +3085,9 @@
         },
         "categories": {
             "core": {
-                "total": 1003,
+                "total": 1004,
                 "repositories": {
-                    "PrestaShop": 990,
+                    "PrestaShop": 991,
                     "prestashop-ui-kit": 1,
                     "LocalizationFiles": 8,
                     "php-dev-tools": 4
@@ -5150,7 +5150,7 @@
         "location": "Belgium",
         "bio": "D\u00e9veloppeur #PrestaShop",
         "email_domain": "prestaedit.com",
-        "contributions": 861,
+        "contributions": 862,
         "repositories": {
             "PrestaShop": 449,
             "PrestaShop-modules": 5,
@@ -5225,7 +5225,7 @@
             "ps-monitor-module-releases": 1,
             "kanbanbot": 1,
             "prestashop-flashlight": 1,
-            "ps_apiresources": 81,
+            "ps_apiresources": 82,
             "ui-testing-library": 7,
             "SeamlessUpgradeToolbox": 1
         },
@@ -5261,7 +5261,7 @@
                 }
             },
             "modules": {
-                "total": 192,
+                "total": 193,
                 "repositories": {
                     "PrestaShop-modules": 5,
                     "dashactivity": 1,
@@ -5315,7 +5315,7 @@
                     "ps_buybuttonlite": 1,
                     "ps_themecusto": 1,
                     "psgdpr": 4,
-                    "ps_apiresources": 81
+                    "ps_apiresources": 82
                 }
             },
             "tools": {
@@ -5792,9 +5792,9 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 762,
+        "contributions": 771,
         "repositories": {
-            "PrestaShop": 395,
+            "PrestaShop": 399,
             "dashactivity": 1,
             "dashgoals": 1,
             "dashproducts": 3,
@@ -5838,8 +5838,9 @@
             "ps_googleanalytics": 12,
             "psgdpr": 1,
             "ps_faviconnotificationbo": 4,
+            "nightly-board": 1,
             "open-source": 12,
-            "presthubot": 5,
+            "presthubot": 9,
             "example-modules": 4,
             ".github": 9,
             "hummingbird": 52,
@@ -5854,9 +5855,9 @@
         },
         "categories": {
             "core": {
-                "total": 398,
+                "total": 402,
                 "repositories": {
-                    "PrestaShop": 395,
+                    "PrestaShop": 399,
                     "prestashop-ui-kit": 3
                 }
             },
@@ -5924,11 +5925,12 @@
                 }
             },
             "tools": {
-                "total": 40,
+                "total": 45,
                 "repositories": {
                     "docker": 4,
                     "docker-internal-images": 2,
-                    "presthubot": 5,
+                    "nightly-board": 1,
+                    "presthubot": 9,
                     "ps-monitor-module-releases": 2,
                     "TopContributors": 26,
                     "kanbanbot": 1
@@ -6359,9 +6361,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 703,
+        "contributions": 704,
         "repositories": {
-            "PrestaShop": 320,
+            "PrestaShop": 321,
             "dashactivity": 4,
             "dashgoals": 4,
             "dashproducts": 1,
@@ -6432,9 +6434,9 @@
         },
         "categories": {
             "core": {
-                "total": 321,
+                "total": 322,
                 "repositories": {
-                    "PrestaShop": 320,
+                    "PrestaShop": 321,
                     "php-dev-tools": 1
                 }
             },
@@ -6692,9 +6694,9 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 611,
+        "contributions": 616,
         "repositories": {
-            "PrestaShop": 427,
+            "PrestaShop": 432,
             "dashactivity": 2,
             "statsforecast": 1,
             "statsstock": 1,
@@ -6720,9 +6722,9 @@
         },
         "categories": {
             "core": {
-                "total": 429,
+                "total": 434,
                 "repositories": {
-                    "PrestaShop": 427,
+                    "PrestaShop": 432,
                     "LocalizationFiles": 2
                 }
             },
@@ -11064,9 +11066,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 150,
+        "contributions": 151,
         "repositories": {
-            "PrestaShop": 73,
+            "PrestaShop": 74,
             "productcomments": 1,
             "prestashop-ui-kit": 1,
             "ps_linklist": 1,
@@ -11083,9 +11085,9 @@
         },
         "categories": {
             "core": {
-                "total": 74,
+                "total": 75,
                 "repositories": {
-                    "PrestaShop": 73,
+                    "PrestaShop": 74,
                     "prestashop-ui-kit": 1
                 }
             },
@@ -12374,6 +12376,90 @@
             }
         }
     },
+    "cnavarro-prestashop": {
+        "login": "cnavarro-prestashop",
+        "id": 127135637,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/127135637?v=4",
+        "html_url": "https:\/\/github.com\/cnavarro-prestashop",
+        "name": "Cyril Navarro",
+        "company": "@PrestaShopCorp ",
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 109,
+        "repositories": {
+            "PrestaShop": 53,
+            "dashgoals": 4,
+            "prestashop.github.io": 14,
+            "ps_mainmenu": 1,
+            "docs": 1,
+            "ps_wirepayment": 1,
+            "ADR": 1,
+            "nightly-board": 8,
+            ".github": 8,
+            "ga.tests.ui.pr": 2,
+            "kanbanbot": 12,
+            "ps_apiresources": 4
+        },
+        "categories": {
+            "core": {
+                "total": 53,
+                "repositories": {
+                    "PrestaShop": 53
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 2,
+                "repositories": {
+                    "docs": 1,
+                    "ADR": 1
+                }
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 10,
+                "repositories": {
+                    "dashgoals": 4,
+                    "ps_mainmenu": 1,
+                    "ps_wirepayment": 1,
+                    "ps_apiresources": 4
+                }
+            },
+            "tools": {
+                "total": 20,
+                "repositories": {
+                    "nightly-board": 8,
+                    "kanbanbot": 12
+                }
+            },
+            "tests": {
+                "total": 2,
+                "repositories": {
+                    "ga.tests.ui.pr": 2
+                }
+            },
+            "blog": {
+                "total": 14,
+                "repositories": {
+                    "prestashop.github.io": 14
+                }
+            },
+            "others": {
+                "total": 8,
+                "repositories": {
+                    ".github": 8
+                }
+            }
+        }
+    },
     "mbadrani": {
         "login": "mbadrani",
         "id": 29543279,
@@ -12700,88 +12786,6 @@
             "others": {
                 "total": 0,
                 "repositories": []
-            }
-        }
-    },
-    "cnavarro-prestashop": {
-        "login": "cnavarro-prestashop",
-        "id": 127135637,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/127135637?v=4",
-        "html_url": "https:\/\/github.com\/cnavarro-prestashop",
-        "name": "Cyril Navarro",
-        "company": "@PrestaShopCorp ",
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 100,
-        "repositories": {
-            "PrestaShop": 52,
-            "dashgoals": 4,
-            "prestashop.github.io": 14,
-            "ps_mainmenu": 1,
-            "docs": 1,
-            "ps_wirepayment": 1,
-            "ADR": 1,
-            ".github": 8,
-            "ga.tests.ui.pr": 2,
-            "kanbanbot": 12,
-            "ps_apiresources": 4
-        },
-        "categories": {
-            "core": {
-                "total": 52,
-                "repositories": {
-                    "PrestaShop": 52
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 2,
-                "repositories": {
-                    "docs": 1,
-                    "ADR": 1
-                }
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 10,
-                "repositories": {
-                    "dashgoals": 4,
-                    "ps_mainmenu": 1,
-                    "ps_wirepayment": 1,
-                    "ps_apiresources": 4
-                }
-            },
-            "tools": {
-                "total": 12,
-                "repositories": {
-                    "kanbanbot": 12
-                }
-            },
-            "tests": {
-                "total": 2,
-                "repositories": {
-                    "ga.tests.ui.pr": 2
-                }
-            },
-            "blog": {
-                "total": 14,
-                "repositories": {
-                    "prestashop.github.io": 14
-                }
-            },
-            "others": {
-                "total": 8,
-                "repositories": {
-                    ".github": 8
-                }
             }
         }
     },
@@ -13516,6 +13520,79 @@
             }
         }
     },
+    "marsaldev": {
+        "login": "marsaldev",
+        "id": 48283112,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/48283112?v=4",
+        "html_url": "https:\/\/github.com\/marsaldev",
+        "name": "Marco Salvatore",
+        "company": "@PrestaShop ",
+        "blog": "https:\/\/www.linkedin.com\/in\/marsaldev\/",
+        "location": "Salerno\/Paris",
+        "bio": "Full stack developer - Alumni @ PrestaShop Open Source Project",
+        "email_domain": "",
+        "contributions": 67,
+        "repositories": {
+            "PrestaShop": 24,
+            "prestashop.github.io": 34,
+            "ps_socialfollow": 2,
+            "docs": 4,
+            "ps_emailalerts": 1,
+            "presthubot": 1,
+            "hummingbird": 1
+        },
+        "categories": {
+            "core": {
+                "total": 24,
+                "repositories": {
+                    "PrestaShop": 24
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 4,
+                "repositories": {
+                    "docs": 4
+                }
+            },
+            "themes": {
+                "total": 1,
+                "repositories": {
+                    "hummingbird": 1
+                }
+            },
+            "modules": {
+                "total": 3,
+                "repositories": {
+                    "ps_socialfollow": 2,
+                    "ps_emailalerts": 1
+                }
+            },
+            "tools": {
+                "total": 1,
+                "repositories": {
+                    "presthubot": 1
+                }
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 34,
+                "repositories": {
+                    "prestashop.github.io": 34
+                }
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "kermes": {
         "login": "kermes",
         "id": 7022112,
@@ -13574,79 +13651,6 @@
             "blog": {
                 "total": 0,
                 "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "marsaldev": {
-        "login": "marsaldev",
-        "id": 48283112,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/48283112?v=4",
-        "html_url": "https:\/\/github.com\/marsaldev",
-        "name": "Marco Salvatore",
-        "company": "@PrestaShop ",
-        "blog": "https:\/\/www.linkedin.com\/in\/marsaldev\/",
-        "location": "Salerno\/Paris",
-        "bio": "Full stack developer - Alumni @ PrestaShop Open Source Project",
-        "email_domain": "",
-        "contributions": 66,
-        "repositories": {
-            "PrestaShop": 24,
-            "prestashop.github.io": 33,
-            "ps_socialfollow": 2,
-            "docs": 4,
-            "ps_emailalerts": 1,
-            "presthubot": 1,
-            "hummingbird": 1
-        },
-        "categories": {
-            "core": {
-                "total": 24,
-                "repositories": {
-                    "PrestaShop": 24
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 4,
-                "repositories": {
-                    "docs": 4
-                }
-            },
-            "themes": {
-                "total": 1,
-                "repositories": {
-                    "hummingbird": 1
-                }
-            },
-            "modules": {
-                "total": 3,
-                "repositories": {
-                    "ps_socialfollow": 2,
-                    "ps_emailalerts": 1
-                }
-            },
-            "tools": {
-                "total": 1,
-                "repositories": {
-                    "presthubot": 1
-                }
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 33,
-                "repositories": {
-                    "prestashop.github.io": 33
-                }
             },
             "others": {
                 "total": 0,
@@ -52651,5 +52655,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-22 06:11:41"
+    "updatedAt": "2026-12-23 06:10:19"
 }
