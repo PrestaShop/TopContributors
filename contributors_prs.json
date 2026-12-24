@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11982,
+        "contributions": 11872,
         "repositories": {
-            "PrestaShop": 1230,
+            "PrestaShop": 1231,
             "PrestaShop-modules": 2,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 10,
@@ -113,7 +113,6 @@
             ".github": 3,
             "test-scenarios": 23,
             "hummingbird": 4,
-            "ga.tests.ui.pr": 38,
             "ps-project-metrics": 2,
             "classic-theme": 7,
             "ps_distributionapiclient": 2,
@@ -126,9 +125,9 @@
         },
         "categories": {
             "core": {
-                "total": 1244,
+                "total": 1245,
                 "byYear": {
-                    "2026": 118,
+                    "2026": 119,
                     "2025": 174,
                     "2024": 203,
                     "2023": 255,
@@ -138,7 +137,7 @@
                     "2019": 29
                 },
                 "repositories": {
-                    "PrestaShop": 1230,
+                    "PrestaShop": 1231,
                     "prestashop-ui-kit": 1,
                     "TranslationToolsBundle": 2,
                     "TranslationFiles": 3,
@@ -149,7 +148,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 118,
+                        "2026": 119,
                         "2025": 174,
                         "2024": 203,
                         "2023": 255,
@@ -840,26 +839,16 @@
                 }
             },
             "tests": {
-                "total": 411,
+                "total": 373,
                 "byYear": {
-                    "2026": 49,
-                    "2025": 172,
-                    "2024": 169,
-                    "2023": 18,
-                    "2022": 3
+                    "2026": 45,
+                    "2025": 168,
+                    "2024": 160
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 38,
                     "ui-testing-library": 373
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2026": 4,
-                        "2025": 4,
-                        "2024": 9,
-                        "2023": 18,
-                        "2022": 3
-                    },
                     "ui-testing-library": {
                         "2026": 45,
                         "2025": 168,
@@ -905,20 +894,20 @@
                 }
             }
         },
-        "mergedPullRequests": 2673,
+        "mergedPullRequests": 2636,
         "mergedPullRequestsByYear": {
-            "2026": 484,
-            "2025": 445,
-            "2024": 479,
-            "2023": 348,
-            "2022": 356,
+            "2026": 481,
+            "2025": 441,
+            "2024": 470,
+            "2023": 330,
+            "2022": 353,
             "2021": 309,
             "2020": 202,
             "2019": 50
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 118,
+                "2026": 119,
                 "2025": 174,
                 "2024": 203,
                 "2023": 255,
@@ -1417,13 +1406,6 @@
                 "2023": 1,
                 "2022": 1
             },
-            "ga.tests.ui.pr": {
-                "2026": 4,
-                "2025": 4,
-                "2024": 9,
-                "2023": 18,
-                "2022": 3
-            },
             "ps-project-metrics": {
                 "2022": 2
             },
@@ -1459,13 +1441,13 @@
                 "2026": 3
             }
         },
-        "reviews": 7635,
+        "reviews": 7594,
         "reviewsByYear": {
-            "2026": 1124,
-            "2025": 801,
-            "2024": 703,
-            "2023": 509,
-            "2022": 695,
+            "2026": 1122,
+            "2025": 796,
+            "2024": 687,
+            "2023": 494,
+            "2022": 692,
             "2021": 1617,
             "2020": 1970,
             "2019": 216
@@ -1481,13 +1463,13 @@
             "2020": 24,
             "2019": 4
         },
-        "pullRequestsOpened": 2813,
+        "pullRequestsOpened": 2786,
         "pullRequestsOpenedByYear": {
-            "2026": 537,
-            "2025": 465,
-            "2024": 492,
-            "2023": 342,
-            "2022": 379,
+            "2026": 550,
+            "2025": 461,
+            "2024": 484,
+            "2023": 317,
+            "2022": 376,
             "2021": 308,
             "2020": 234,
             "2019": 56
@@ -2723,12 +2705,12 @@
                 "2026": 3
             }
         },
-        "reviews": 4444,
+        "reviews": 4443,
         "reviewsByYear": {
             "2026": 23,
             "2025": 74,
             "2024": 212,
-            "2023": 471,
+            "2023": 470,
             "2022": 1023,
             "2021": 1012,
             "2020": 944,
@@ -2771,9 +2753,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8510,
+        "contributions": 8420,
         "repositories": {
-            "PrestaShop": 832,
+            "PrestaShop": 833,
             "dashactivity": 1,
             "dashgoals": 1,
             "dashproducts": 3,
@@ -2841,7 +2823,6 @@
             "ps-docs-theme": 1,
             "devdocs-site": 2,
             "distribution-api": 9,
-            "ga.tests.ui.pr": 37,
             "classic-theme": 9,
             "ps_distributionapiclient": 10,
             "native-modules": 1,
@@ -2851,13 +2832,13 @@
             "ps_apiresources": 77,
             "ui-testing-library": 28,
             "SeamlessUpgradeToolbox": 2,
-            "ui-tests-stats": 1
+            "ui-tests-stats": 2
         },
         "categories": {
             "core": {
-                "total": 869,
+                "total": 870,
                 "byYear": {
-                    "2026": 142,
+                    "2026": 143,
                     "2025": 125,
                     "2024": 132,
                     "2023": 75,
@@ -2868,7 +2849,7 @@
                     "2018": 52
                 },
                 "repositories": {
-                    "PrestaShop": 832,
+                    "PrestaShop": 833,
                     "prestashop-ui-kit": 10,
                     "TranslationToolsBundle": 4,
                     "TranslationFiles": 12,
@@ -2877,7 +2858,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 141,
+                        "2026": 142,
                         "2025": 123,
                         "2024": 120,
                         "2023": 70,
@@ -3305,26 +3286,16 @@
                 }
             },
             "tests": {
-                "total": 65,
+                "total": 28,
                 "byYear": {
-                    "2026": 21,
-                    "2025": 17,
-                    "2024": 20,
-                    "2023": 5,
-                    "2022": 2
+                    "2026": 6,
+                    "2025": 12,
+                    "2024": 10
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 37,
                     "ui-testing-library": 28
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2026": 15,
-                        "2025": 5,
-                        "2024": 10,
-                        "2023": 5,
-                        "2022": 2
-                    },
                     "ui-testing-library": {
                         "2026": 6,
                         "2025": 12,
@@ -3349,9 +3320,9 @@
                 }
             },
             "others": {
-                "total": 25,
+                "total": 26,
                 "byYear": {
-                    "2026": 21,
+                    "2026": 22,
                     "2025": 3,
                     "2023": 1
                 },
@@ -3359,7 +3330,7 @@
                     ".github": 14,
                     "distribution-api": 9,
                     "native-modules": 1,
-                    "ui-tests-stats": 1
+                    "ui-tests-stats": 2
                 },
                 "repositoriesByYear": {
                     ".github": {
@@ -3374,18 +3345,18 @@
                         "2026": 1
                     },
                     "ui-tests-stats": {
-                        "2026": 1
+                        "2026": 2
                     }
                 }
             }
         },
-        "mergedPullRequests": 1400,
+        "mergedPullRequests": 1365,
         "mergedPullRequestsByYear": {
-            "2026": 334,
-            "2025": 220,
-            "2024": 237,
-            "2023": 105,
-            "2022": 98,
+            "2026": 321,
+            "2025": 215,
+            "2024": 227,
+            "2023": 100,
+            "2022": 96,
             "2021": 78,
             "2020": 139,
             "2019": 122,
@@ -3393,7 +3364,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 141,
+                "2026": 142,
                 "2025": 123,
                 "2024": 120,
                 "2023": 70,
@@ -3661,13 +3632,6 @@
                 "2026": 8,
                 "2023": 1
             },
-            "ga.tests.ui.pr": {
-                "2026": 15,
-                "2025": 5,
-                "2024": 10,
-                "2023": 5,
-                "2022": 2
-            },
             "classic-theme": {
                 "2026": 5,
                 "2025": 3,
@@ -3709,15 +3673,15 @@
                 "2025": 1
             },
             "ui-tests-stats": {
-                "2026": 1
+                "2026": 2
             }
         },
-        "reviews": 3537,
+        "reviews": 3532,
         "reviewsByYear": {
-            "2026": 802,
+            "2026": 805,
             "2025": 326,
-            "2024": 363,
-            "2023": 459,
+            "2024": 359,
+            "2023": 455,
             "2022": 515,
             "2021": 327,
             "2020": 446,
@@ -3736,13 +3700,13 @@
             "2019": 19,
             "2018": 10
         },
-        "pullRequestsOpened": 1559,
+        "pullRequestsOpened": 1517,
         "pullRequestsOpenedByYear": {
-            "2026": 362,
-            "2025": 228,
-            "2024": 258,
-            "2023": 136,
-            "2022": 115,
+            "2026": 348,
+            "2025": 222,
+            "2024": 247,
+            "2023": 127,
+            "2022": 113,
             "2021": 91,
             "2020": 157,
             "2019": 136,
@@ -4720,9 +4684,9 @@
                 "2026": 5
             }
         },
-        "reviews": 2440,
+        "reviews": 2439,
         "reviewsByYear": {
-            "2026": 489,
+            "2026": 488,
             "2025": 399,
             "2024": 263,
             "2023": 1,
@@ -4774,7 +4738,7 @@
         "location": "Pardubice, Czech Republic",
         "bio": null,
         "email_domain": "",
-        "contributions": 2606,
+        "contributions": 2605,
         "repositories": {
             "PrestaShop": 426,
             "dashactivity": 4,
@@ -4852,7 +4816,6 @@
             "example-modules": 2,
             "hummingbird": 42,
             "distribution-api": 1,
-            "ga.tests.ui.pr": 1,
             "classic-theme": 15,
             "ps-monitor-module-releases": 5,
             "ui-testing-library": 3
@@ -5345,20 +5308,15 @@
                 }
             },
             "tests": {
-                "total": 4,
+                "total": 3,
                 "byYear": {
                     "2026": 2,
-                    "2025": 1,
-                    "2024": 1
+                    "2025": 1
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 1,
                     "ui-testing-library": 3
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 1
-                    },
                     "ui-testing-library": {
                         "2026": 2,
                         "2025": 1
@@ -5394,11 +5352,11 @@
                 }
             }
         },
-        "mergedPullRequests": 1004,
+        "mergedPullRequests": 1003,
         "mergedPullRequestsByYear": {
             "2026": 111,
             "2025": 142,
-            "2024": 193,
+            "2024": 192,
             "2023": 398,
             "2022": 72,
             "2021": 73,
@@ -5735,9 +5693,6 @@
             "distribution-api": {
                 "2024": 1
             },
-            "ga.tests.ui.pr": {
-                "2024": 1
-            },
             "classic-theme": {
                 "2026": 4,
                 "2024": 3,
@@ -5752,9 +5707,9 @@
                 "2025": 1
             }
         },
-        "reviews": 1576,
+        "reviews": 1577,
         "reviewsByYear": {
-            "2026": 450,
+            "2026": 451,
             "2025": 337,
             "2024": 310,
             "2023": 331,
@@ -5773,11 +5728,11 @@
             "2019": 60,
             "2018": 3
         },
-        "pullRequestsOpened": 1141,
+        "pullRequestsOpened": 1140,
         "pullRequestsOpenedByYear": {
             "2026": 137,
             "2025": 156,
-            "2024": 206,
+            "2024": 205,
             "2023": 435,
             "2022": 82,
             "2021": 98,
@@ -5796,7 +5751,7 @@
         "location": "Paris, France",
         "bio": "QA Automation Engineer",
         "email_domain": "gmail.com",
-        "contributions": 3602,
+        "contributions": 3601,
         "repositories": {
             "PrestaShop": 677,
             "autoupgrade": 47,
@@ -5968,13 +5923,13 @@
                 "2024": 56
             }
         },
-        "reviews": 1011,
+        "reviews": 992,
         "reviewsByYear": {
             "2026": 81,
             "2025": 69,
-            "2024": 443,
-            "2023": 281,
-            "2022": 57,
+            "2024": 435,
+            "2023": 273,
+            "2022": 54,
             "2021": 45,
             "2020": 30,
             "2019": 5
@@ -5988,12 +5943,12 @@
             "2021": 2,
             "2020": 6
         },
-        "pullRequestsOpened": 900,
+        "pullRequestsOpened": 899,
         "pullRequestsOpenedByYear": {
             "2026": 64,
             "2025": 53,
             "2024": 179,
-            "2023": 139,
+            "2023": 138,
             "2022": 132,
             "2021": 110,
             "2020": 170,
@@ -7405,7 +7360,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 490,
+        "contributions": 472,
         "repositories": {
             "PrestaShop": 579,
             "autoupgrade": 13,
@@ -7418,7 +7373,6 @@
             "QANightlyResults": 3,
             "presthubot": 3,
             ".github": 2,
-            "ga.tests.ui.pr": 10,
             "ws-client": 1,
             "ui-testing-library": 1
         },
@@ -7535,20 +7489,14 @@
                 }
             },
             "tests": {
-                "total": 11,
+                "total": 1,
                 "byYear": {
-                    "2024": 3,
-                    "2023": 8
+                    "2024": 1
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 10,
                     "ui-testing-library": 1
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 2,
-                        "2023": 8
-                    },
                     "ui-testing-library": {
                         "2024": 1
                     }
@@ -7588,10 +7536,10 @@
                 }
             }
         },
-        "mergedPullRequests": 631,
+        "mergedPullRequests": 621,
         "mergedPullRequestsByYear": {
-            "2024": 11,
-            "2023": 37,
+            "2024": 9,
+            "2023": 29,
             "2022": 34,
             "2021": 141,
             "2020": 288,
@@ -7643,10 +7591,6 @@
             ".github": {
                 "2022": 2
             },
-            "ga.tests.ui.pr": {
-                "2024": 2,
-                "2023": 8
-            },
             "ws-client": {
                 "2023": 1
             },
@@ -7654,27 +7598,27 @@
                 "2024": 1
             }
         },
-        "reviews": 1109,
+        "reviews": 1082,
         "reviewsByYear": {
-            "2024": 56,
-            "2023": 563,
-            "2022": 222,
+            "2024": 55,
+            "2023": 540,
+            "2022": 219,
             "2021": 151,
             "2020": 87,
             "2019": 30
         },
-        "issuesOpened": 44,
+        "issuesOpened": 41,
         "issuesOpenedByYear": {
-            "2022": 8,
+            "2022": 5,
             "2021": 21,
             "2020": 13,
             "2019": 2
         },
-        "pullRequestsOpened": 664,
+        "pullRequestsOpened": 654,
         "pullRequestsOpenedByYear": {
-            "2024": 9,
-            "2023": 43,
-            "2022": 40,
+            "2024": 8,
+            "2023": 35,
+            "2022": 39,
             "2021": 148,
             "2020": 296,
             "2019": 128
@@ -7691,7 +7635,7 @@
         "location": "Bydgoszcz, Poland",
         "bio": "VP Technology & Community at @PrestaShop, working across technology, product, and the open-source ecosystem",
         "email_domain": "",
-        "contributions": 3963,
+        "contributions": 3964,
         "repositories": {
             "PrestaShop": 178,
             "PrestaShop-modules": 3,
@@ -7738,7 +7682,6 @@
             "hummingbird": 3,
             "ps-docs-theme": 13,
             "devdocs-site": 8,
-            "ga.tests.ui.pr": 1,
             "ps-project-metrics": 1,
             "classic-theme": 4,
             "ps-monitor-module-releases": 1,
@@ -8103,18 +8046,10 @@
                 }
             },
             "tests": {
-                "total": 1,
-                "byYear": {
-                    "2024": 1
-                },
-                "repositories": {
-                    "ga.tests.ui.pr": 1
-                },
-                "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 1
-                    }
-                }
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
             },
             "blog": {
                 "total": 188,
@@ -8164,11 +8099,11 @@
                 }
             }
         },
-        "mergedPullRequests": 606,
+        "mergedPullRequests": 605,
         "mergedPullRequestsByYear": {
             "2026": 93,
             "2025": 82,
-            "2024": 62,
+            "2024": 61,
             "2023": 94,
             "2022": 103,
             "2021": 64,
@@ -8384,9 +8319,6 @@
                 "2025": 4,
                 "2022": 1
             },
-            "ga.tests.ui.pr": {
-                "2024": 1
-            },
             "ps-project-metrics": {
                 "2022": 1
             },
@@ -8411,12 +8343,12 @@
                 "2026": 2
             }
         },
-        "reviews": 3723,
+        "reviews": 3726,
         "reviewsByYear": {
-            "2026": 556,
+            "2026": 560,
             "2025": 428,
             "2024": 421,
-            "2023": 1040,
+            "2023": 1039,
             "2022": 867,
             "2021": 301,
             "2020": 71,
@@ -8438,11 +8370,11 @@
             "2018": 15,
             "2016": 6
         },
-        "pullRequestsOpened": 707,
+        "pullRequestsOpened": 706,
         "pullRequestsOpenedByYear": {
             "2026": 101,
             "2025": 88,
-            "2024": 68,
+            "2024": 67,
             "2023": 103,
             "2022": 110,
             "2021": 75,
@@ -10707,7 +10639,7 @@
         "location": "Paris, France",
         "bio": "Staff Engineer @Tabesto | ex-@PrestaShop | Free-time developer @Sonerezh ",
         "email_domain": "",
-        "contributions": 1476,
+        "contributions": 1473,
         "repositories": {
             "PrestaShop": 253,
             "dashactivity": 2,
@@ -10775,7 +10707,6 @@
             "phpstan-prestashop": 1,
             "contextual-help-api": 3,
             "distribution-api": 11,
-            "ga.tests.ui.pr": 3,
             "classic-theme": 3,
             "ps_distributionapiclient": 5
         },
@@ -11139,20 +11070,10 @@
                 }
             },
             "tests": {
-                "total": 3,
-                "byYear": {
-                    "2023": 2,
-                    "2022": 1
-                },
-                "repositories": {
-                    "ga.tests.ui.pr": 3
-                },
-                "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2023": 2,
-                        "2022": 1
-                    }
-                }
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
             },
             "blog": {
                 "total": 5,
@@ -11193,10 +11114,10 @@
                 }
             }
         },
-        "mergedPullRequests": 459,
+        "mergedPullRequests": 456,
         "mergedPullRequestsByYear": {
-            "2023": 21,
-            "2022": 159,
+            "2023": 19,
+            "2022": 158,
             "2021": 142,
             "2020": 111,
             "2019": 26
@@ -11433,10 +11354,6 @@
                 "2022": 6,
                 "2021": 1
             },
-            "ga.tests.ui.pr": {
-                "2023": 2,
-                "2022": 1
-            },
             "classic-theme": {
                 "2022": 3
             },
@@ -11444,10 +11361,10 @@
                 "2022": 5
             }
         },
-        "reviews": 1822,
+        "reviews": 1821,
         "reviewsByYear": {
             "2023": 28,
-            "2022": 595,
+            "2022": 594,
             "2021": 531,
             "2020": 657,
             "2019": 11
@@ -11459,10 +11376,10 @@
             "2021": 13,
             "2020": 7
         },
-        "pullRequestsOpened": 483,
+        "pullRequestsOpened": 480,
         "pullRequestsOpenedByYear": {
-            "2023": 20,
-            "2022": 171,
+            "2023": 18,
+            "2022": 170,
             "2021": 141,
             "2020": 121,
             "2019": 30
@@ -12179,12 +12096,12 @@
                 "2024": 16
             }
         },
-        "reviews": 734,
+        "reviews": 729,
         "reviewsByYear": {
-            "2026": 131,
+            "2026": 129,
             "2025": 104,
             "2024": 234,
-            "2023": 265
+            "2023": 262
         },
         "issuesOpened": 27,
         "issuesOpenedByYear": {
@@ -13428,7 +13345,7 @@
         "location": "Lille, France",
         "bio": null,
         "email_domain": "protonmail.com",
-        "contributions": 2363,
+        "contributions": 2361,
         "repositories": {
             "PrestaShop": 209,
             "PrestaShop-modules": 2,
@@ -13461,7 +13378,6 @@
             "hummingbird": 2,
             "devdocs-site": 1,
             "distribution-api": 2,
-            "ga.tests.ui.pr": 1,
             "classic-theme": 2,
             "ps_distributionapiclient": 2,
             "ps_fixturescreator": 3
@@ -13700,18 +13616,10 @@
                 }
             },
             "tests": {
-                "total": 1,
-                "byYear": {
-                    "2024": 1
-                },
-                "repositories": {
-                    "ga.tests.ui.pr": 1
-                },
-                "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 1
-                    }
-                }
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
             },
             "blog": {
                 "total": 5,
@@ -13748,11 +13656,11 @@
                 }
             }
         },
-        "mergedPullRequests": 310,
+        "mergedPullRequests": 309,
         "mergedPullRequestsByYear": {
             "2026": 4,
             "2025": 9,
-            "2024": 47,
+            "2024": 46,
             "2023": 58,
             "2022": 30,
             "2021": 51,
@@ -13878,9 +13786,6 @@
                 "2025": 1,
                 "2023": 1
             },
-            "ga.tests.ui.pr": {
-                "2024": 1
-            },
             "classic-theme": {
                 "2024": 1,
                 "2023": 1
@@ -13893,13 +13798,13 @@
                 "2023": 1
             }
         },
-        "reviews": 3258,
+        "reviews": 3252,
         "reviewsByYear": {
             "2026": 7,
             "2025": 31,
-            "2024": 258,
-            "2023": 614,
-            "2022": 712,
+            "2024": 256,
+            "2023": 611,
+            "2022": 711,
             "2021": 768,
             "2020": 732,
             "2019": 136
@@ -13915,11 +13820,11 @@
             "2020": 15,
             "2019": 11
         },
-        "pullRequestsOpened": 393,
+        "pullRequestsOpened": 392,
         "pullRequestsOpenedByYear": {
             "2026": 5,
             "2025": 11,
-            "2024": 65,
+            "2024": 64,
             "2023": 79,
             "2022": 50,
             "2021": 56,
@@ -14088,7 +13993,7 @@
         "location": null,
         "bio": "Founder of @wallabag. ",
         "email_domain": "",
-        "contributions": 1915,
+        "contributions": 1908,
         "repositories": {
             "PrestaShop": 189,
             "dashactivity": 2,
@@ -14111,7 +14016,6 @@
             "test-scenarios": 2,
             "hummingbird": 6,
             "distribution-api": 3,
-            "ga.tests.ui.pr": 5,
             "classic-theme": 3,
             "ps_distributionapiclient": 2,
             "native-modules": 1,
@@ -14312,22 +14216,14 @@
                 }
             },
             "tests": {
-                "total": 11,
+                "total": 6,
                 "byYear": {
-                    "2026": 8,
-                    "2024": 2,
-                    "2023": 1
+                    "2026": 6
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 5,
                     "ui-testing-library": 6
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2026": 2,
-                        "2024": 2,
-                        "2023": 1
-                    },
                     "ui-testing-library": {
                         "2026": 6
                     }
@@ -14376,12 +14272,12 @@
                 }
             }
         },
-        "mergedPullRequests": 291,
+        "mergedPullRequests": 286,
         "mergedPullRequestsByYear": {
-            "2026": 91,
+            "2026": 89,
             "2025": 67,
-            "2024": 62,
-            "2023": 50,
+            "2024": 60,
+            "2023": 49,
             "2022": 20,
             "2017": 1
         },
@@ -14464,11 +14360,6 @@
                 "2026": 2,
                 "2023": 1
             },
-            "ga.tests.ui.pr": {
-                "2026": 2,
-                "2024": 2,
-                "2023": 1
-            },
             "classic-theme": {
                 "2023": 3
             },
@@ -14502,12 +14393,12 @@
                 "2026": 6
             }
         },
-        "reviews": 2459,
+        "reviews": 2450,
         "reviewsByYear": {
-            "2026": 555,
+            "2026": 554,
             "2025": 581,
-            "2024": 482,
-            "2023": 653,
+            "2024": 478,
+            "2023": 649,
             "2022": 188
         },
         "issuesOpened": 25,
@@ -14518,12 +14409,12 @@
             "2023": 2,
             "2022": 9
         },
-        "pullRequestsOpened": 383,
+        "pullRequestsOpened": 378,
         "pullRequestsOpenedByYear": {
-            "2026": 124,
+            "2026": 122,
             "2025": 85,
-            "2024": 76,
-            "2023": 65,
+            "2024": 74,
+            "2023": 64,
             "2022": 32,
             "2017": 1
         }
@@ -15339,7 +15230,7 @@
         "email_domain": "codencode.it",
         "contributions": 616,
         "repositories": {
-            "PrestaShop": 194,
+            "PrestaShop": 195,
             "dashactivity": 1,
             "autoupgrade": 8,
             "prestashop.github.io": 1,
@@ -15363,21 +15254,21 @@
         },
         "categories": {
             "core": {
-                "total": 196,
+                "total": 197,
                 "byYear": {
-                    "2026": 108,
+                    "2026": 109,
                     "2025": 67,
                     "2024": 13,
                     "2023": 7,
                     "2019": 1
                 },
                 "repositories": {
-                    "PrestaShop": 194,
+                    "PrestaShop": 195,
                     "LocalizationFiles": 2
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 107,
+                        "2026": 108,
                         "2025": 66,
                         "2024": 13,
                         "2023": 7,
@@ -15554,9 +15445,9 @@
                 "repositoriesByYear": []
             }
         },
-        "mergedPullRequests": 271,
+        "mergedPullRequests": 272,
         "mergedPullRequestsByYear": {
-            "2026": 150,
+            "2026": 151,
             "2025": 93,
             "2024": 18,
             "2023": 7,
@@ -15565,7 +15456,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 107,
+                "2026": 108,
                 "2025": 66,
                 "2024": 13,
                 "2023": 7,
@@ -15646,9 +15537,9 @@
                 "2025": 9
             }
         },
-        "reviews": 736,
+        "reviews": 737,
         "reviewsByYear": {
-            "2026": 442,
+            "2026": 443,
             "2025": 293,
             "2023": 1
         },
@@ -16669,11 +16560,11 @@
                 "2024": 1
             }
         },
-        "reviews": 1568,
+        "reviews": 1565,
         "reviewsByYear": {
-            "2026": 176,
-            "2025": 439,
-            "2024": 417,
+            "2026": 175,
+            "2025": 438,
+            "2024": 416,
             "2023": 536
         },
         "issuesOpened": 19,
@@ -16683,12 +16574,12 @@
             "2024": 11,
             "2023": 5
         },
-        "pullRequestsOpened": 286,
+        "pullRequestsOpened": 285,
         "pullRequestsOpenedByYear": {
             "2026": 33,
             "2025": 100,
             "2024": 85,
-            "2023": 68
+            "2023": 67
         }
     },
     "mattgoud": {
@@ -16755,11 +16646,10 @@
             ".github": 6,
             "hummingbird": 7,
             "distribution-api": 2,
-            "ga.tests.ui.pr": 1,
             "classic-theme": 3,
             "ps_distributionapiclient": 9,
             "ps-monitor-module-releases": 2,
-            "kanbanbot": 1,
+            "kanbanbot": 2,
             "zip-archives": 1,
             "ps_apiresources": 11,
             "ui-testing-library": 14
@@ -17011,9 +16901,9 @@
                 }
             },
             "tools": {
-                "total": 13,
+                "total": 14,
                 "byYear": {
-                    "2026": 9,
+                    "2026": 10,
                     "2025": 4
                 },
                 "repositories": {
@@ -17023,7 +16913,7 @@
                     "nightly-board": 1,
                     "presthubot": 5,
                     "ps-monitor-module-releases": 2,
-                    "kanbanbot": 1
+                    "kanbanbot": 2
                 },
                 "repositoriesByYear": {
                     "docker": {
@@ -17045,23 +16935,19 @@
                         "2026": 2
                     },
                     "kanbanbot": {
-                        "2026": 1
+                        "2026": 2
                     }
                 }
             },
             "tests": {
-                "total": 15,
+                "total": 14,
                 "byYear": {
-                    "2026": 15
+                    "2026": 14
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 1,
                     "ui-testing-library": 14
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2026": 1
-                    },
                     "ui-testing-library": {
                         "2026": 14
                     }
@@ -17263,9 +17149,6 @@
                 "2026": 1,
                 "2025": 1
             },
-            "ga.tests.ui.pr": {
-                "2026": 1
-            },
             "classic-theme": {
                 "2025": 2,
                 "2024": 1
@@ -17277,7 +17160,7 @@
                 "2026": 2
             },
             "kanbanbot": {
-                "2026": 1
+                "2026": 2
             },
             "zip-archives": {
                 "2025": 1
@@ -17290,15 +17173,15 @@
                 "2026": 14
             }
         },
-        "reviews": 639,
+        "reviews": 637,
         "reviewsByYear": {
-            "2026": 570,
+            "2026": 568,
             "2025": 60,
             "2024": 9
         },
-        "issuesOpened": 174,
+        "issuesOpened": 175,
         "issuesOpenedByYear": {
-            "2026": 151,
+            "2026": 152,
             "2025": 15,
             "2024": 8
         },
@@ -18248,236 +18131,6 @@
             "2016": 127
         }
     },
-    "LouiseBonnard": {
-        "login": "LouiseBonnard",
-        "id": 32565890,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/32565890?v=4",
-        "html_url": "https:\/\/github.com\/LouiseBonnard",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 683,
-        "repositories": {
-            "PrestaShop": 34,
-            "prestafraud": 1,
-            "prestashop.github.io": 125,
-            "docs": 1,
-            "ps_emailalerts": 1,
-            "TopTranslators": 5,
-            "ps_crossselling": 1,
-            "prestashop-specs": 27,
-            "LocalizationFiles": 1
-        },
-        "categories": {
-            "core": {
-                "total": 35,
-                "byYear": {
-                    "2020": 8,
-                    "2019": 23,
-                    "2018": 4
-                },
-                "repositories": {
-                    "PrestaShop": 34,
-                    "LocalizationFiles": 1
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2020": 7,
-                        "2019": 23,
-                        "2018": 4
-                    },
-                    "LocalizationFiles": {
-                        "2020": 1
-                    }
-                }
-            },
-            "specs": {
-                "total": 27,
-                "byYear": {
-                    "2022": 1,
-                    "2021": 8,
-                    "2020": 18
-                },
-                "repositories": {
-                    "prestashop-specs": 27
-                },
-                "repositoriesByYear": {
-                    "prestashop-specs": {
-                        "2022": 1,
-                        "2021": 8,
-                        "2020": 18
-                    }
-                }
-            },
-            "documentation": {
-                "total": 1,
-                "byYear": {
-                    "2020": 1
-                },
-                "repositories": {
-                    "docs": 1
-                },
-                "repositoriesByYear": {
-                    "docs": {
-                        "2020": 1
-                    }
-                }
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 3,
-                "byYear": {
-                    "2020": 1,
-                    "2019": 2
-                },
-                "repositories": {
-                    "prestafraud": 1,
-                    "ps_emailalerts": 1,
-                    "ps_crossselling": 1
-                },
-                "repositoriesByYear": {
-                    "prestafraud": {
-                        "2019": 1
-                    },
-                    "ps_emailalerts": {
-                        "2019": 1
-                    },
-                    "ps_crossselling": {
-                        "2020": 1
-                    }
-                }
-            },
-            "tools": {
-                "total": 5,
-                "byYear": {
-                    "2023": 1,
-                    "2020": 1,
-                    "2017": 3
-                },
-                "repositories": {
-                    "TopTranslators": 5
-                },
-                "repositoriesByYear": {
-                    "TopTranslators": {
-                        "2023": 1,
-                        "2020": 1,
-                        "2017": 3
-                    }
-                }
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 125,
-                "byYear": {
-                    "2020": 20,
-                    "2019": 21,
-                    "2018": 57,
-                    "2017": 27
-                },
-                "repositories": {
-                    "prestashop.github.io": 125
-                },
-                "repositoriesByYear": {
-                    "prestashop.github.io": {
-                        "2020": 20,
-                        "2019": 21,
-                        "2018": 57,
-                        "2017": 27
-                    }
-                }
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 196,
-        "mergedPullRequestsByYear": {
-            "2023": 1,
-            "2022": 1,
-            "2021": 8,
-            "2020": 49,
-            "2019": 46,
-            "2018": 61,
-            "2017": 30
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2020": 7,
-                "2019": 23,
-                "2018": 4
-            },
-            "prestafraud": {
-                "2019": 1
-            },
-            "prestashop.github.io": {
-                "2020": 20,
-                "2019": 21,
-                "2018": 57,
-                "2017": 27
-            },
-            "docs": {
-                "2020": 1
-            },
-            "ps_emailalerts": {
-                "2019": 1
-            },
-            "TopTranslators": {
-                "2023": 1,
-                "2020": 1,
-                "2017": 3
-            },
-            "ps_crossselling": {
-                "2020": 1
-            },
-            "prestashop-specs": {
-                "2022": 1,
-                "2021": 8,
-                "2020": 18
-            },
-            "LocalizationFiles": {
-                "2020": 1
-            }
-        },
-        "reviews": 357,
-        "reviewsByYear": {
-            "2021": 13,
-            "2020": 143,
-            "2019": 123,
-            "2018": 72,
-            "2017": 6
-        },
-        "issuesOpened": 61,
-        "issuesOpenedByYear": {
-            "2021": 3,
-            "2020": 29,
-            "2019": 25,
-            "2018": 4
-        },
-        "pullRequestsOpened": 207,
-        "pullRequestsOpenedByYear": {
-            "2021": 4,
-            "2020": 55,
-            "2019": 49,
-            "2018": 66,
-            "2017": 33
-        }
-    },
     "jf-viguier": {
         "login": "jf-viguier",
         "id": 16720275,
@@ -18491,7 +18144,7 @@
         "email_domain": "",
         "contributions": 490,
         "repositories": {
-            "PrestaShop": 78,
+            "PrestaShop": 79,
             "PrestaShop-webservice-lib": 1,
             "dashproducts": 1,
             "statsbestcustomers": 2,
@@ -18528,9 +18181,9 @@
         },
         "categories": {
             "core": {
-                "total": 80,
+                "total": 81,
                 "byYear": {
-                    "2026": 16,
+                    "2026": 17,
                     "2025": 6,
                     "2024": 4,
                     "2023": 5,
@@ -18541,12 +18194,12 @@
                     "2018": 3
                 },
                 "repositories": {
-                    "PrestaShop": 78,
+                    "PrestaShop": 79,
                     "php-ps-info": 2
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 16,
+                        "2026": 17,
                         "2025": 6,
                         "2024": 4,
                         "2023": 5,
@@ -18795,9 +18448,9 @@
                 "repositoriesByYear": []
             }
         },
-        "mergedPullRequests": 196,
+        "mergedPullRequests": 197,
         "mergedPullRequestsByYear": {
-            "2026": 41,
+            "2026": 42,
             "2025": 14,
             "2024": 12,
             "2023": 10,
@@ -18809,7 +18462,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 16,
+                "2026": 17,
                 "2025": 6,
                 "2024": 4,
                 "2023": 5,
@@ -18940,9 +18593,9 @@
                 "2026": 2
             }
         },
-        "reviews": 231,
+        "reviews": 234,
         "reviewsByYear": {
-            "2026": 179,
+            "2026": 182,
             "2025": 16,
             "2024": 11,
             "2023": 8,
@@ -18963,9 +18616,9 @@
             "2019": 16,
             "2018": 4
         },
-        "pullRequestsOpened": 238,
+        "pullRequestsOpened": 240,
         "pullRequestsOpenedByYear": {
-            "2026": 51,
+            "2026": 53,
             "2025": 20,
             "2024": 14,
             "2023": 12,
@@ -18974,6 +18627,236 @@
             "2020": 19,
             "2019": 14,
             "2018": 4
+        }
+    },
+    "LouiseBonnard": {
+        "login": "LouiseBonnard",
+        "id": 32565890,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/32565890?v=4",
+        "html_url": "https:\/\/github.com\/LouiseBonnard",
+        "name": null,
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 683,
+        "repositories": {
+            "PrestaShop": 34,
+            "prestafraud": 1,
+            "prestashop.github.io": 125,
+            "docs": 1,
+            "ps_emailalerts": 1,
+            "TopTranslators": 5,
+            "ps_crossselling": 1,
+            "prestashop-specs": 27,
+            "LocalizationFiles": 1
+        },
+        "categories": {
+            "core": {
+                "total": 35,
+                "byYear": {
+                    "2020": 8,
+                    "2019": 23,
+                    "2018": 4
+                },
+                "repositories": {
+                    "PrestaShop": 34,
+                    "LocalizationFiles": 1
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2020": 7,
+                        "2019": 23,
+                        "2018": 4
+                    },
+                    "LocalizationFiles": {
+                        "2020": 1
+                    }
+                }
+            },
+            "specs": {
+                "total": 27,
+                "byYear": {
+                    "2022": 1,
+                    "2021": 8,
+                    "2020": 18
+                },
+                "repositories": {
+                    "prestashop-specs": 27
+                },
+                "repositoriesByYear": {
+                    "prestashop-specs": {
+                        "2022": 1,
+                        "2021": 8,
+                        "2020": 18
+                    }
+                }
+            },
+            "documentation": {
+                "total": 1,
+                "byYear": {
+                    "2020": 1
+                },
+                "repositories": {
+                    "docs": 1
+                },
+                "repositoriesByYear": {
+                    "docs": {
+                        "2020": 1
+                    }
+                }
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 3,
+                "byYear": {
+                    "2020": 1,
+                    "2019": 2
+                },
+                "repositories": {
+                    "prestafraud": 1,
+                    "ps_emailalerts": 1,
+                    "ps_crossselling": 1
+                },
+                "repositoriesByYear": {
+                    "prestafraud": {
+                        "2019": 1
+                    },
+                    "ps_emailalerts": {
+                        "2019": 1
+                    },
+                    "ps_crossselling": {
+                        "2020": 1
+                    }
+                }
+            },
+            "tools": {
+                "total": 5,
+                "byYear": {
+                    "2023": 1,
+                    "2020": 1,
+                    "2017": 3
+                },
+                "repositories": {
+                    "TopTranslators": 5
+                },
+                "repositoriesByYear": {
+                    "TopTranslators": {
+                        "2023": 1,
+                        "2020": 1,
+                        "2017": 3
+                    }
+                }
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 125,
+                "byYear": {
+                    "2020": 20,
+                    "2019": 21,
+                    "2018": 57,
+                    "2017": 27
+                },
+                "repositories": {
+                    "prestashop.github.io": 125
+                },
+                "repositoriesByYear": {
+                    "prestashop.github.io": {
+                        "2020": 20,
+                        "2019": 21,
+                        "2018": 57,
+                        "2017": 27
+                    }
+                }
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 196,
+        "mergedPullRequestsByYear": {
+            "2023": 1,
+            "2022": 1,
+            "2021": 8,
+            "2020": 49,
+            "2019": 46,
+            "2018": 61,
+            "2017": 30
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2020": 7,
+                "2019": 23,
+                "2018": 4
+            },
+            "prestafraud": {
+                "2019": 1
+            },
+            "prestashop.github.io": {
+                "2020": 20,
+                "2019": 21,
+                "2018": 57,
+                "2017": 27
+            },
+            "docs": {
+                "2020": 1
+            },
+            "ps_emailalerts": {
+                "2019": 1
+            },
+            "TopTranslators": {
+                "2023": 1,
+                "2020": 1,
+                "2017": 3
+            },
+            "ps_crossselling": {
+                "2020": 1
+            },
+            "prestashop-specs": {
+                "2022": 1,
+                "2021": 8,
+                "2020": 18
+            },
+            "LocalizationFiles": {
+                "2020": 1
+            }
+        },
+        "reviews": 357,
+        "reviewsByYear": {
+            "2021": 13,
+            "2020": 143,
+            "2019": 123,
+            "2018": 72,
+            "2017": 6
+        },
+        "issuesOpened": 61,
+        "issuesOpenedByYear": {
+            "2021": 3,
+            "2020": 29,
+            "2019": 25,
+            "2018": 4
+        },
+        "pullRequestsOpened": 207,
+        "pullRequestsOpenedByYear": {
+            "2021": 4,
+            "2020": 55,
+            "2019": 49,
+            "2018": 66,
+            "2017": 33
         }
     },
     "sarjon": {
@@ -21469,7 +21352,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 250,
+        "contributions": 248,
         "repositories": {
             "PrestaShop": 109,
             "blockwishlist": 1,
@@ -21488,7 +21371,6 @@
             "test-scenarios": 1,
             "ps-docs-theme": 1,
             "distribution-api": 2,
-            "ga.tests.ui.pr": 1,
             "kanbanbot": 1,
             "ps_apiresources": 13,
             "ui-testing-library": 1
@@ -21633,19 +21515,14 @@
                 }
             },
             "tests": {
-                "total": 2,
+                "total": 1,
                 "byYear": {
-                    "2026": 1,
-                    "2024": 1
+                    "2026": 1
                 },
                 "repositories": {
-                    "ga.tests.ui.pr": 1,
                     "ui-testing-library": 1
                 },
                 "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 1
-                    },
                     "ui-testing-library": {
                         "2026": 1
                     }
@@ -21680,11 +21557,11 @@
                 }
             }
         },
-        "mergedPullRequests": 159,
+        "mergedPullRequests": 158,
         "mergedPullRequestsByYear": {
             "2026": 23,
             "2025": 65,
-            "2024": 44,
+            "2024": 43,
             "2023": 27
         },
         "repositoriesByYear": {
@@ -21747,9 +21624,6 @@
                 "2026": 1,
                 "2023": 1
             },
-            "ga.tests.ui.pr": {
-                "2024": 1
-            },
             "kanbanbot": {
                 "2024": 1
             },
@@ -21763,12 +21637,12 @@
                 "2026": 1
             }
         },
-        "reviews": 886,
+        "reviews": 882,
         "reviewsByYear": {
             "2026": 139,
-            "2025": 214,
-            "2024": 229,
-            "2023": 304
+            "2025": 213,
+            "2024": 228,
+            "2023": 302
         },
         "issuesOpened": 19,
         "issuesOpenedByYear": {
@@ -21776,11 +21650,11 @@
             "2024": 5,
             "2023": 1
         },
-        "pullRequestsOpened": 191,
+        "pullRequestsOpened": 190,
         "pullRequestsOpenedByYear": {
             "2026": 28,
             "2025": 76,
-            "2024": 49,
+            "2024": 48,
             "2023": 38
         }
     },
@@ -25310,7 +25184,7 @@
         "location": null,
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 466,
+        "contributions": 465,
         "repositories": {
             "PrestaShop": 65,
             "dashproducts": 1,
@@ -25521,12 +25395,12 @@
                 "2023": 1
             }
         },
-        "reviews": 615,
+        "reviews": 609,
         "reviewsByYear": {
             "2025": 2,
             "2024": 41,
-            "2023": 469,
-            "2022": 103
+            "2023": 464,
+            "2022": 102
         },
         "issuesOpened": 8,
         "issuesOpenedByYear": {
@@ -25550,7 +25424,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 704,
+        "contributions": 703,
         "repositories": {
             "PrestaShop": 17,
             "dashactivity": 1,
@@ -25588,7 +25462,6 @@
             ".github": 2,
             "hummingbird": 1,
             "distribution-api": 1,
-            "ga.tests.ui.pr": 1,
             "zip-archives": 1,
             "ps_onepagecheckout": 2
         },
@@ -25804,18 +25677,10 @@
                 }
             },
             "tests": {
-                "total": 1,
-                "byYear": {
-                    "2024": 1
-                },
-                "repositories": {
-                    "ga.tests.ui.pr": 1
-                },
-                "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2024": 1
-                    }
-                }
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
             },
             "blog": {
                 "total": 4,
@@ -25855,11 +25720,11 @@
                 }
             }
         },
-        "mergedPullRequests": 87,
+        "mergedPullRequests": 86,
         "mergedPullRequestsByYear": {
             "2026": 34,
             "2025": 47,
-            "2024": 6
+            "2024": 5
         },
         "repositoriesByYear": {
             "PrestaShop": {
@@ -25981,9 +25846,6 @@
             "distribution-api": {
                 "2025": 1
             },
-            "ga.tests.ui.pr": {
-                "2024": 1
-            },
             "zip-archives": {
                 "2025": 1
             },
@@ -25991,9 +25853,9 @@
                 "2026": 2
             }
         },
-        "reviews": 460,
+        "reviews": 459,
         "reviewsByYear": {
-            "2026": 283,
+            "2026": 282,
             "2025": 160,
             "2024": 17
         },
@@ -26003,11 +25865,11 @@
             "2025": 8,
             "2024": 1
         },
-        "pullRequestsOpened": 104,
+        "pullRequestsOpened": 103,
         "pullRequestsOpenedByYear": {
             "2026": 38,
             "2025": 53,
-            "2024": 13
+            "2024": 12
         }
     },
     "cdesiles": {
@@ -30016,7 +29878,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 109,
+        "contributions": 107,
         "repositories": {
             "PrestaShop": 17,
             "dashgoals": 3,
@@ -30233,9 +30095,9 @@
                 "2026": 3
             }
         },
-        "reviews": 291,
+        "reviews": 287,
         "reviewsByYear": {
-            "2026": 284,
+            "2026": 280,
             "2025": 7
         },
         "issuesOpened": 87,
@@ -30848,206 +30710,6 @@
             "2021": 17
         }
     },
-    "khouloudbelguith": {
-        "login": "khouloudbelguith",
-        "id": 16067358,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/16067358?v=4",
-        "html_url": "https:\/\/github.com\/khouloudbelguith",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 23,
-        "repositories": {
-            "PrestaShop": 32,
-            "dashproducts": 1,
-            "autoupgrade": 1,
-            "ps_sharebuttons": 2,
-            "ps_mainmenu": 1,
-            "ps_wirepayment": 1,
-            "ps_shoppingcart": 1,
-            "ga.tests.ui.pr": 1,
-            "classic-theme": 2
-        },
-        "categories": {
-            "core": {
-                "total": 32,
-                "byYear": {
-                    "2022": 15,
-                    "2021": 2,
-                    "2019": 5,
-                    "2018": 10
-                },
-                "repositories": {
-                    "PrestaShop": 32
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2022": 15,
-                        "2021": 2,
-                        "2019": 5,
-                        "2018": 10
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 2,
-                "byYear": {
-                    "2022": 2
-                },
-                "repositories": {
-                    "classic-theme": 2
-                },
-                "repositoriesByYear": {
-                    "classic-theme": {
-                        "2022": 2
-                    }
-                }
-            },
-            "modules": {
-                "total": 7,
-                "byYear": {
-                    "2022": 1,
-                    "2021": 1,
-                    "2020": 5
-                },
-                "repositories": {
-                    "dashproducts": 1,
-                    "autoupgrade": 1,
-                    "ps_sharebuttons": 2,
-                    "ps_mainmenu": 1,
-                    "ps_wirepayment": 1,
-                    "ps_shoppingcart": 1
-                },
-                "repositoriesByYear": {
-                    "dashproducts": {
-                        "2021": 1
-                    },
-                    "autoupgrade": {
-                        "2022": 1
-                    },
-                    "ps_sharebuttons": {
-                        "2020": 2
-                    },
-                    "ps_mainmenu": {
-                        "2020": 1
-                    },
-                    "ps_wirepayment": {
-                        "2020": 1
-                    },
-                    "ps_shoppingcart": {
-                        "2020": 1
-                    }
-                }
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 1,
-                "byYear": {
-                    "2022": 1
-                },
-                "repositories": {
-                    "ga.tests.ui.pr": 1
-                },
-                "repositoriesByYear": {
-                    "ga.tests.ui.pr": {
-                        "2022": 1
-                    }
-                }
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 42,
-        "mergedPullRequestsByYear": {
-            "2022": 19,
-            "2021": 3,
-            "2020": 5,
-            "2019": 5,
-            "2018": 10
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2022": 15,
-                "2021": 2,
-                "2019": 5,
-                "2018": 10
-            },
-            "dashproducts": {
-                "2021": 1
-            },
-            "autoupgrade": {
-                "2022": 1
-            },
-            "ps_sharebuttons": {
-                "2020": 2
-            },
-            "ps_mainmenu": {
-                "2020": 1
-            },
-            "ps_wirepayment": {
-                "2020": 1
-            },
-            "ps_shoppingcart": {
-                "2020": 1
-            },
-            "ga.tests.ui.pr": {
-                "2022": 1
-            },
-            "classic-theme": {
-                "2022": 2
-            }
-        },
-        "reviews": 134,
-        "reviewsByYear": {
-            "2022": 134
-        },
-        "issuesOpened": 680,
-        "issuesOpenedByYear": {
-            "2022": 150,
-            "2021": 198,
-            "2020": 183,
-            "2019": 75,
-            "2018": 74
-        },
-        "pullRequestsOpened": 51,
-        "pullRequestsOpenedByYear": {
-            "2022": 19,
-            "2021": 5,
-            "2020": 7,
-            "2019": 6,
-            "2018": 14
-        }
-    },
     "Poulinhoo": {
         "login": "Poulinhoo",
         "id": 22856724,
@@ -31227,6 +30889,194 @@
             "2024": 8,
             "2022": 1,
             "2020": 2
+        }
+    },
+    "khouloudbelguith": {
+        "login": "khouloudbelguith",
+        "id": 16067358,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/16067358?v=4",
+        "html_url": "https:\/\/github.com\/khouloudbelguith",
+        "name": null,
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 23,
+        "repositories": {
+            "PrestaShop": 32,
+            "dashproducts": 1,
+            "autoupgrade": 1,
+            "ps_sharebuttons": 2,
+            "ps_mainmenu": 1,
+            "ps_wirepayment": 1,
+            "ps_shoppingcart": 1,
+            "classic-theme": 2
+        },
+        "categories": {
+            "core": {
+                "total": 32,
+                "byYear": {
+                    "2022": 15,
+                    "2021": 2,
+                    "2019": 5,
+                    "2018": 10
+                },
+                "repositories": {
+                    "PrestaShop": 32
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2022": 15,
+                        "2021": 2,
+                        "2019": 5,
+                        "2018": 10
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "themes": {
+                "total": 2,
+                "byYear": {
+                    "2022": 2
+                },
+                "repositories": {
+                    "classic-theme": 2
+                },
+                "repositoriesByYear": {
+                    "classic-theme": {
+                        "2022": 2
+                    }
+                }
+            },
+            "modules": {
+                "total": 7,
+                "byYear": {
+                    "2022": 1,
+                    "2021": 1,
+                    "2020": 5
+                },
+                "repositories": {
+                    "dashproducts": 1,
+                    "autoupgrade": 1,
+                    "ps_sharebuttons": 2,
+                    "ps_mainmenu": 1,
+                    "ps_wirepayment": 1,
+                    "ps_shoppingcart": 1
+                },
+                "repositoriesByYear": {
+                    "dashproducts": {
+                        "2021": 1
+                    },
+                    "autoupgrade": {
+                        "2022": 1
+                    },
+                    "ps_sharebuttons": {
+                        "2020": 2
+                    },
+                    "ps_mainmenu": {
+                        "2020": 1
+                    },
+                    "ps_wirepayment": {
+                        "2020": 1
+                    },
+                    "ps_shoppingcart": {
+                        "2020": 1
+                    }
+                }
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 41,
+        "mergedPullRequestsByYear": {
+            "2022": 18,
+            "2021": 3,
+            "2020": 5,
+            "2019": 5,
+            "2018": 10
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2022": 15,
+                "2021": 2,
+                "2019": 5,
+                "2018": 10
+            },
+            "dashproducts": {
+                "2021": 1
+            },
+            "autoupgrade": {
+                "2022": 1
+            },
+            "ps_sharebuttons": {
+                "2020": 2
+            },
+            "ps_mainmenu": {
+                "2020": 1
+            },
+            "ps_wirepayment": {
+                "2020": 1
+            },
+            "ps_shoppingcart": {
+                "2020": 1
+            },
+            "classic-theme": {
+                "2022": 2
+            }
+        },
+        "reviews": 134,
+        "reviewsByYear": {
+            "2022": 134
+        },
+        "issuesOpened": 680,
+        "issuesOpenedByYear": {
+            "2022": 150,
+            "2021": 198,
+            "2020": 183,
+            "2019": 75,
+            "2018": 74
+        },
+        "pullRequestsOpened": 50,
+        "pullRequestsOpenedByYear": {
+            "2022": 18,
+            "2021": 5,
+            "2020": 7,
+            "2019": 6,
+            "2018": 14
         }
     },
     "TMMeilleur": {
@@ -31833,7 +31683,7 @@
         "email_domain": "",
         "contributions": 179,
         "repositories": {
-            "PrestaShop": 27,
+            "PrestaShop": 28,
             "dashtrends": 1,
             "ps_linklist": 2,
             "ps_mainmenu": 3,
@@ -31841,17 +31691,17 @@
         },
         "categories": {
             "core": {
-                "total": 27,
+                "total": 28,
                 "byYear": {
-                    "2026": 26,
+                    "2026": 27,
                     "2023": 1
                 },
                 "repositories": {
-                    "PrestaShop": 27
+                    "PrestaShop": 28
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 26,
+                        "2026": 27,
                         "2023": 1
                     }
                 }
@@ -31927,14 +31777,14 @@
                 "repositoriesByYear": []
             }
         },
-        "mergedPullRequests": 36,
+        "mergedPullRequests": 37,
         "mergedPullRequestsByYear": {
-            "2026": 33,
+            "2026": 34,
             "2023": 3
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 26,
+                "2026": 27,
                 "2023": 1
             },
             "dashtrends": {
@@ -31951,18 +31801,18 @@
                 "2023": 1
             }
         },
-        "reviews": 471,
+        "reviews": 476,
         "reviewsByYear": {
-            "2026": 471
+            "2026": 476
         },
         "issuesOpened": 6,
         "issuesOpenedByYear": {
             "2026": 4,
             "2023": 2
         },
-        "pullRequestsOpened": 122,
+        "pullRequestsOpened": 119,
         "pullRequestsOpenedByYear": {
-            "2026": 118,
+            "2026": 115,
             "2023": 4
         }
     },
@@ -34389,9 +34239,9 @@
                 "2023": 1
             }
         },
-        "reviews": 244,
+        "reviews": 245,
         "reviewsByYear": {
-            "2026": 49,
+            "2026": 50,
             "2025": 16,
             "2024": 33,
             "2023": 106,
@@ -34900,11 +34750,11 @@
                 "2023": 1
             }
         },
-        "reviews": 202,
+        "reviews": 201,
         "reviewsByYear": {
             "2024": 1,
             "2023": 180,
-            "2022": 21
+            "2022": 20
         },
         "issuesOpened": 1,
         "issuesOpenedByYear": {
@@ -46699,132 +46549,6 @@
             "2015": 1
         }
     },
-    "samy": {
-        "login": "samy",
-        "id": 1282106,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1282106?v=4",
-        "html_url": "https:\/\/github.com\/samy",
-        "name": "Samy Rabih",
-        "company": null,
-        "blog": "http:\/\/lahaut.info",
-        "location": "Lyon",
-        "bio": null,
-        "email_domain": "lahaut.info",
-        "contributions": 12,
-        "repositories": {
-            "PrestaShop": 8,
-            "PrestaShop-modules": 2
-        },
-        "categories": {
-            "core": {
-                "total": 8,
-                "byYear": {
-                    "2015": 1,
-                    "2014": 2,
-                    "2013": 5
-                },
-                "repositories": {
-                    "PrestaShop": 8
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2015": 1,
-                        "2014": 2,
-                        "2013": 5
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 2,
-                "byYear": {
-                    "2013": 1,
-                    "2012": 1
-                },
-                "repositories": {
-                    "PrestaShop-modules": 2
-                },
-                "repositoriesByYear": {
-                    "PrestaShop-modules": {
-                        "2013": 1,
-                        "2012": 1
-                    }
-                }
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 10,
-        "mergedPullRequestsByYear": {
-            "2015": 1,
-            "2014": 2,
-            "2013": 6,
-            "2012": 1
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2015": 1,
-                "2014": 2,
-                "2013": 5
-            },
-            "PrestaShop-modules": {
-                "2013": 1,
-                "2012": 1
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 1,
-        "issuesOpenedByYear": {
-            "2013": 1
-        },
-        "pullRequestsOpened": 24,
-        "pullRequestsOpenedByYear": {
-            "2015": 1,
-            "2014": 2,
-            "2013": 20,
-            "2012": 1
-        }
-    },
     "joseantgv": {
         "login": "joseantgv",
         "id": 5071263,
@@ -46950,6 +46674,132 @@
             "2015": 3,
             "2014": 8,
             "2013": 7
+        }
+    },
+    "samy": {
+        "login": "samy",
+        "id": 1282106,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1282106?v=4",
+        "html_url": "https:\/\/github.com\/samy",
+        "name": "Samy Rabih",
+        "company": null,
+        "blog": "http:\/\/lahaut.info",
+        "location": "Lyon",
+        "bio": null,
+        "email_domain": "lahaut.info",
+        "contributions": 12,
+        "repositories": {
+            "PrestaShop": 8,
+            "PrestaShop-modules": 2
+        },
+        "categories": {
+            "core": {
+                "total": 8,
+                "byYear": {
+                    "2015": 1,
+                    "2014": 2,
+                    "2013": 5
+                },
+                "repositories": {
+                    "PrestaShop": 8
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2015": 1,
+                        "2014": 2,
+                        "2013": 5
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 2,
+                "byYear": {
+                    "2013": 1,
+                    "2012": 1
+                },
+                "repositories": {
+                    "PrestaShop-modules": 2
+                },
+                "repositoriesByYear": {
+                    "PrestaShop-modules": {
+                        "2013": 1,
+                        "2012": 1
+                    }
+                }
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 10,
+        "mergedPullRequestsByYear": {
+            "2015": 1,
+            "2014": 2,
+            "2013": 6,
+            "2012": 1
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2015": 1,
+                "2014": 2,
+                "2013": 5
+            },
+            "PrestaShop-modules": {
+                "2013": 1,
+                "2012": 1
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 1,
+        "issuesOpenedByYear": {
+            "2013": 1
+        },
+        "pullRequestsOpened": 24,
+        "pullRequestsOpenedByYear": {
+            "2015": 1,
+            "2014": 2,
+            "2013": 20,
+            "2012": 1
         }
     },
     "pfortune": {
@@ -49760,9 +49610,9 @@
                 "2026": 2
             }
         },
-        "reviews": 47,
+        "reviews": 48,
         "reviewsByYear": {
-            "2026": 42,
+            "2026": 43,
             "2025": 5
         },
         "issuesOpened": 11,
@@ -50595,9 +50445,9 @@
             "2021": 2,
             "2020": 1
         },
-        "pullRequestsOpened": 11,
+        "pullRequestsOpened": 12,
         "pullRequestsOpenedByYear": {
-            "2026": 8,
+            "2026": 9,
             "2024": 1,
             "2022": 1,
             "2020": 1
@@ -51160,6 +51010,116 @@
         "pullRequestsOpenedByYear": {
             "2014": 1,
             "2013": 13
+        }
+    },
+    "ChillCode": {
+        "login": "ChillCode",
+        "id": 9787055,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
+        "html_url": "https:\/\/github.com\/ChillCode",
+        "name": "Chillcode",
+        "company": "Chillcode",
+        "blog": "https:\/\/github.com\/ChillCode",
+        "location": null,
+        "bio": "chillcode@protonmail.ch",
+        "email_domain": "",
+        "contributions": 18,
+        "repositories": {
+            "PrestaShop": 7
+        },
+        "categories": {
+            "core": {
+                "total": 7,
+                "byYear": {
+                    "2026": 4,
+                    "2025": 3
+                },
+                "repositories": {
+                    "PrestaShop": 7
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2026": 4,
+                        "2025": 3
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 7,
+        "mergedPullRequestsByYear": {
+            "2026": 4,
+            "2025": 3
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2026": 4,
+                "2025": 3
+            }
+        },
+        "reviews": 12,
+        "reviewsByYear": {
+            "2026": 9,
+            "2025": 3
+        },
+        "issuesOpened": 8,
+        "issuesOpenedByYear": {
+            "2026": 1,
+            "2025": 4,
+            "2023": 2,
+            "2022": 1
+        },
+        "pullRequestsOpened": 28,
+        "pullRequestsOpenedByYear": {
+            "2026": 13,
+            "2025": 15
         }
     },
     "doekia": {
@@ -53424,116 +53384,6 @@
         "pullRequestsOpenedByYear": {
             "2014": 7,
             "2013": 1
-        }
-    },
-    "ChillCode": {
-        "login": "ChillCode",
-        "id": 9787055,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
-        "html_url": "https:\/\/github.com\/ChillCode",
-        "name": "Chillcode",
-        "company": "Chillcode",
-        "blog": "https:\/\/github.com\/ChillCode",
-        "location": null,
-        "bio": "chillcode@protonmail.ch",
-        "email_domain": "",
-        "contributions": 18,
-        "repositories": {
-            "PrestaShop": 6
-        },
-        "categories": {
-            "core": {
-                "total": 6,
-                "byYear": {
-                    "2026": 3,
-                    "2025": 3
-                },
-                "repositories": {
-                    "PrestaShop": 6
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2026": 3,
-                        "2025": 3
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 6,
-        "mergedPullRequestsByYear": {
-            "2026": 3,
-            "2025": 3
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2026": 3,
-                "2025": 3
-            }
-        },
-        "reviews": 11,
-        "reviewsByYear": {
-            "2026": 8,
-            "2025": 3
-        },
-        "issuesOpened": 8,
-        "issuesOpenedByYear": {
-            "2026": 1,
-            "2025": 4,
-            "2023": 2,
-            "2022": 1
-        },
-        "pullRequestsOpened": 28,
-        "pullRequestsOpenedByYear": {
-            "2026": 13,
-            "2025": 15
         }
     },
     "levyn": {
@@ -63031,6 +62881,117 @@
             "2018": 3
         }
     },
+    "pbalcerzak": {
+        "login": "pbalcerzak",
+        "id": 110385652,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
+        "html_url": "https:\/\/github.com\/pbalcerzak",
+        "name": null,
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 47,
+        "repositories": {
+            "PrestaShop": 2,
+            "ps_apiresources": 1
+        },
+        "categories": {
+            "core": {
+                "total": 2,
+                "byYear": {
+                    "2026": 2
+                },
+                "repositories": {
+                    "PrestaShop": 2
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2026": 2
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 1,
+                "byYear": {
+                    "2026": 1
+                },
+                "repositories": {
+                    "ps_apiresources": 1
+                },
+                "repositoriesByYear": {
+                    "ps_apiresources": {
+                        "2026": 1
+                    }
+                }
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 3,
+        "mergedPullRequestsByYear": {
+            "2026": 3
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2026": 2
+            },
+            "ps_apiresources": {
+                "2026": 1
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 2,
+        "issuesOpenedByYear": {
+            "2026": 2
+        },
+        "pullRequestsOpened": 5,
+        "pullRequestsOpenedByYear": {
+            "2026": 5
+        }
+    },
     "jmcollin": {
         "login": "jmcollin",
         "id": 3930246,
@@ -63468,6 +63429,103 @@
             "2017": 1
         }
     },
+    "julvernois": {
+        "login": "julvernois",
+        "id": 12191627,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/12191627?v=4",
+        "html_url": "https:\/\/github.com\/julvernois",
+        "name": null,
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 9,
+        "repositories": {
+            "PrestaShop": 3
+        },
+        "categories": {
+            "core": {
+                "total": 3,
+                "byYear": {
+                    "2015": 3
+                },
+                "repositories": {
+                    "PrestaShop": 3
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2015": 3
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 3,
+        "mergedPullRequestsByYear": {
+            "2015": 3
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2015": 3
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 0,
+        "issuesOpenedByYear": [],
+        "pullRequestsOpened": 3,
+        "pullRequestsOpenedByYear": {
+            "2015": 3
+        }
+    },
     "BlackKerio": {
         "login": "BlackKerio",
         "id": 45964032,
@@ -63565,103 +63623,6 @@
         "pullRequestsOpened": 6,
         "pullRequestsOpenedByYear": {
             "2019": 6
-        }
-    },
-    "julvernois": {
-        "login": "julvernois",
-        "id": 12191627,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/12191627?v=4",
-        "html_url": "https:\/\/github.com\/julvernois",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 9,
-        "repositories": {
-            "PrestaShop": 3
-        },
-        "categories": {
-            "core": {
-                "total": 3,
-                "byYear": {
-                    "2015": 3
-                },
-                "repositories": {
-                    "PrestaShop": 3
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2015": 3
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 3,
-        "mergedPullRequestsByYear": {
-            "2015": 3
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2015": 3
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 0,
-        "issuesOpenedByYear": [],
-        "pullRequestsOpened": 3,
-        "pullRequestsOpenedByYear": {
-            "2015": 3
         }
     },
     "mrkalchemy": {
@@ -66143,7 +66104,7 @@
         "company": "@Boxydev",
         "blog": "https:\/\/matthieumota.fr",
         "location": "Hulluch, Lille, France",
-        "bio": "Web Developer at @boxydev",
+        "bio": "Developer at @boxydev",
         "email_domain": "gmail.com",
         "contributions": 2,
         "repositories": {
@@ -69112,117 +69073,6 @@
             "2023": 3
         }
     },
-    "pbalcerzak": {
-        "login": "pbalcerzak",
-        "id": 110385652,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
-        "html_url": "https:\/\/github.com\/pbalcerzak",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 20,
-        "repositories": {
-            "PrestaShop": 1,
-            "ps_apiresources": 1
-        },
-        "categories": {
-            "core": {
-                "total": 1,
-                "byYear": {
-                    "2026": 1
-                },
-                "repositories": {
-                    "PrestaShop": 1
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2026": 1
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 1,
-                "byYear": {
-                    "2026": 1
-                },
-                "repositories": {
-                    "ps_apiresources": 1
-                },
-                "repositoriesByYear": {
-                    "ps_apiresources": {
-                        "2026": 1
-                    }
-                }
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 2,
-        "mergedPullRequestsByYear": {
-            "2026": 2
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2026": 1
-            },
-            "ps_apiresources": {
-                "2026": 1
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 2,
-        "issuesOpenedByYear": {
-            "2026": 2
-        },
-        "pullRequestsOpened": 5,
-        "pullRequestsOpenedByYear": {
-            "2026": 5
-        }
-    },
     "mkdgs": {
         "login": "mkdgs",
         "id": 404502,
@@ -69959,6 +69809,118 @@
         "pullRequestsOpened": 8,
         "pullRequestsOpenedByYear": {
             "2019": 8
+        }
+    },
+    "YanLieb": {
+        "login": "YanLieb",
+        "id": 96905639,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/96905639?v=4",
+        "html_url": "https:\/\/github.com\/YanLieb",
+        "name": "Yannick Liebnau",
+        "company": "Mintfull Agency",
+        "blog": "https:\/\/yannickliebnau.com",
+        "location": "Lyon (FR)",
+        "bio": "Web Developer\r\nWordPress \/ PrestaShop\r\nJavaScript \/ TypeScript  \r\nNode.js \/ React \/ Next.js",
+        "email_domain": "",
+        "contributions": 8,
+        "repositories": {
+            "PrestaShop": 1,
+            "docs": 1
+        },
+        "categories": {
+            "core": {
+                "total": 1,
+                "byYear": {
+                    "2026": 1
+                },
+                "repositories": {
+                    "PrestaShop": 1
+                },
+                "repositoriesByYear": {
+                    "PrestaShop": {
+                        "2026": 1
+                    }
+                }
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 1,
+                "byYear": {
+                    "2026": 1
+                },
+                "repositories": {
+                    "docs": 1
+                },
+                "repositoriesByYear": {
+                    "docs": {
+                        "2026": 1
+                    }
+                }
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 2,
+        "mergedPullRequestsByYear": {
+            "2026": 2
+        },
+        "repositoriesByYear": {
+            "PrestaShop": {
+                "2026": 1
+            },
+            "docs": {
+                "2026": 1
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 2,
+        "issuesOpenedByYear": {
+            "2026": 1,
+            "2024": 1
+        },
+        "pullRequestsOpened": 7,
+        "pullRequestsOpenedByYear": {
+            "2026": 7
         }
     },
     "Uhor": {
@@ -74073,16 +74035,16 @@
             "2018": 2
         }
     },
-    "MaximeMichaud": {
-        "login": "MaximeMichaud",
-        "id": 14856114,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/14856114?v=4",
-        "html_url": "https:\/\/github.com\/MaximeMichaud",
-        "name": "Maxime Michaud",
-        "company": null,
+    "jak78": {
+        "login": "jak78",
+        "id": 351773,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/351773?v=4",
+        "html_url": "https:\/\/github.com\/jak78",
+        "name": "Julien Jakubowski",
+        "company": "Decathlon",
         "blog": "",
-        "location": "Qu\u00e9bec, Canada",
-        "bio": "DevOps but SysAdmin in \u2764\ufe0f  \r\n                      \r\n\r\n",
+        "location": "Lille, France",
+        "bio": "Staff Software Engineer @Decathlon",
         "email_domain": "",
         "contributions": 2,
         "repositories": {
@@ -74163,20 +74125,23 @@
         },
         "reviews": 0,
         "reviewsByYear": [],
-        "issuesOpened": 0,
-        "issuesOpenedByYear": [],
-        "pullRequestsOpened": 2,
+        "issuesOpened": 4,
+        "issuesOpenedByYear": {
+            "2024": 1,
+            "2021": 3
+        },
+        "pullRequestsOpened": 5,
         "pullRequestsOpenedByYear": {
-            "2021": 2
+            "2021": 5
         }
     },
-    "maxiR8": {
-        "login": "maxiR8",
-        "id": 2578810,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2578810?v=4",
-        "html_url": "https:\/\/github.com\/maxiR8",
-        "name": "Max Dmytrenko",
-        "company": "DropAdverts",
+    "Lynxu": {
+        "login": "Lynxu",
+        "id": 20416128,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/20416128?v=4",
+        "html_url": "https:\/\/github.com\/Lynxu",
+        "name": null,
+        "company": null,
         "blog": "",
         "location": null,
         "bio": null,
@@ -74373,113 +74338,13 @@
             "2020": 2
         }
     },
-    "jak78": {
-        "login": "jak78",
-        "id": 351773,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/351773?v=4",
-        "html_url": "https:\/\/github.com\/jak78",
-        "name": "Julien Jakubowski",
-        "company": "Decathlon",
-        "blog": "",
-        "location": "Lille, France",
-        "bio": "Staff Software Engineer @Decathlon",
-        "email_domain": "",
-        "contributions": 2,
-        "repositories": {
-            "docs": 2
-        },
-        "categories": {
-            "core": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 2,
-                "byYear": {
-                    "2021": 2
-                },
-                "repositories": {
-                    "docs": 2
-                },
-                "repositoriesByYear": {
-                    "docs": {
-                        "2021": 2
-                    }
-                }
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 2,
-        "mergedPullRequestsByYear": {
-            "2021": 2
-        },
-        "repositoriesByYear": {
-            "docs": {
-                "2021": 2
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 4,
-        "issuesOpenedByYear": {
-            "2024": 1,
-            "2021": 3
-        },
-        "pullRequestsOpened": 5,
-        "pullRequestsOpenedByYear": {
-            "2021": 5
-        }
-    },
-    "Lynxu": {
-        "login": "Lynxu",
-        "id": 20416128,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/20416128?v=4",
-        "html_url": "https:\/\/github.com\/Lynxu",
-        "name": null,
-        "company": null,
+    "maxiR8": {
+        "login": "maxiR8",
+        "id": 2578810,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2578810?v=4",
+        "html_url": "https:\/\/github.com\/maxiR8",
+        "name": "Max Dmytrenko",
+        "company": "DropAdverts",
         "blog": "",
         "location": null,
         "bio": null,
@@ -74568,6 +74433,103 @@
         "pullRequestsOpened": 2,
         "pullRequestsOpenedByYear": {
             "2018": 2
+        }
+    },
+    "MaximeMichaud": {
+        "login": "MaximeMichaud",
+        "id": 14856114,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/14856114?v=4",
+        "html_url": "https:\/\/github.com\/MaximeMichaud",
+        "name": "Maxime Michaud",
+        "company": null,
+        "blog": "",
+        "location": "Qu\u00e9bec, Canada",
+        "bio": "DevOps but SysAdmin in \u2764\ufe0f  \r\n                      \r\n\r\n",
+        "email_domain": "",
+        "contributions": 2,
+        "repositories": {
+            "docs": 2
+        },
+        "categories": {
+            "core": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 2,
+                "byYear": {
+                    "2021": 2
+                },
+                "repositories": {
+                    "docs": 2
+                },
+                "repositoriesByYear": {
+                    "docs": {
+                        "2021": 2
+                    }
+                }
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 2,
+        "mergedPullRequestsByYear": {
+            "2021": 2
+        },
+        "repositoriesByYear": {
+            "docs": {
+                "2021": 2
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 0,
+        "issuesOpenedByYear": [],
+        "pullRequestsOpened": 2,
+        "pullRequestsOpenedByYear": {
+            "2021": 2
         }
     },
     "devantoine": {
@@ -80384,106 +80346,6 @@
             "2017": 1
         }
     },
-    "YanLieb": {
-        "login": "YanLieb",
-        "id": 96905639,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/96905639?v=4",
-        "html_url": "https:\/\/github.com\/YanLieb",
-        "name": "Yannick Liebnau",
-        "company": "Mintfull Agency",
-        "blog": "https:\/\/yannickliebnau.com",
-        "location": "Lyon (FR)",
-        "bio": "Web Developer\r\nWordPress \/ PrestaShop\r\nJavaScript \/ TypeScript  \r\nNode.js \/ React \/ Next.js",
-        "email_domain": "",
-        "contributions": 8,
-        "repositories": {
-            "PrestaShop": 1
-        },
-        "categories": {
-            "core": {
-                "total": 1,
-                "byYear": {
-                    "2026": 1
-                },
-                "repositories": {
-                    "PrestaShop": 1
-                },
-                "repositoriesByYear": {
-                    "PrestaShop": {
-                        "2026": 1
-                    }
-                }
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 1,
-        "mergedPullRequestsByYear": {
-            "2026": 1
-        },
-        "repositoriesByYear": {
-            "PrestaShop": {
-                "2026": 1
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 2,
-        "issuesOpenedByYear": {
-            "2026": 1,
-            "2024": 1
-        },
-        "pullRequestsOpened": 7,
-        "pullRequestsOpenedByYear": {
-            "2026": 7
-        }
-    },
     "sashashura": {
         "login": "sashashura",
         "id": 93376818,
@@ -82157,9 +82019,9 @@
         "issuesOpenedByYear": {
             "2026": 3
         },
-        "pullRequestsOpened": 6,
+        "pullRequestsOpened": 8,
         "pullRequestsOpenedByYear": {
-            "2026": 6
+            "2026": 8
         }
     },
     "cegoncalves": {
@@ -93440,6 +93302,103 @@
             "2021": 1
         }
     },
+    "yildizib": {
+        "login": "yildizib",
+        "id": 93131,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/93131?v=4",
+        "html_url": "https:\/\/github.com\/yildizib",
+        "name": "\u0130brahim YILDIZ",
+        "company": null,
+        "blog": "https:\/\/yildizib.github.io",
+        "location": "UAE, T\u00fcrkiye",
+        "bio": "Principal Architect & Consultant. I like solving hard problems and learning things properly. 20+ yrs Java\/Spring\/Microservices.",
+        "email_domain": "gmail.com",
+        "contributions": 1,
+        "repositories": {
+            "docs": 1
+        },
+        "categories": {
+            "core": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 1,
+                "byYear": {
+                    "2021": 1
+                },
+                "repositories": {
+                    "docs": 1
+                },
+                "repositoriesByYear": {
+                    "docs": {
+                        "2021": 1
+                    }
+                }
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 1,
+        "mergedPullRequestsByYear": {
+            "2021": 1
+        },
+        "repositoriesByYear": {
+            "docs": {
+                "2021": 1
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 0,
+        "issuesOpenedByYear": [],
+        "pullRequestsOpened": 1,
+        "pullRequestsOpenedByYear": {
+            "2021": 1
+        }
+    },
     "smoucka": {
         "login": "smoucka",
         "id": 4282644,
@@ -94118,103 +94077,6 @@
         "issuesOpenedByYear": {
             "2021": 1
         },
-        "pullRequestsOpened": 1,
-        "pullRequestsOpenedByYear": {
-            "2021": 1
-        }
-    },
-    "yildizib": {
-        "login": "yildizib",
-        "id": 93131,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/93131?v=4",
-        "html_url": "https:\/\/github.com\/yildizib",
-        "name": "\u0130brahim YILDIZ",
-        "company": null,
-        "blog": "https:\/\/yildizib.github.io",
-        "location": "UAE, T\u00fcrkiye",
-        "bio": "Principal Architect & Consultant. I like solving hard problems and learning things properly. 20+ yrs Java\/Spring\/Microservices.",
-        "email_domain": "gmail.com",
-        "contributions": 1,
-        "repositories": {
-            "docs": 1
-        },
-        "categories": {
-            "core": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 1,
-                "byYear": {
-                    "2021": 1
-                },
-                "repositories": {
-                    "docs": 1
-                },
-                "repositoriesByYear": {
-                    "docs": {
-                        "2021": 1
-                    }
-                }
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 1,
-        "mergedPullRequestsByYear": {
-            "2021": 1
-        },
-        "repositoriesByYear": {
-            "docs": {
-                "2021": 1
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 0,
-        "issuesOpenedByYear": [],
         "pullRequestsOpened": 1,
         "pullRequestsOpenedByYear": {
             "2021": 1
@@ -95977,103 +95839,6 @@
         "pullRequestsOpened": 1,
         "pullRequestsOpenedByYear": {
             "2019": 1
-        }
-    },
-    "Paddimir": {
-        "login": "Paddimir",
-        "id": 9449749,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9449749?v=4",
-        "html_url": "https:\/\/github.com\/Paddimir",
-        "name": "Patrik Kopeck\u00fd",
-        "company": null,
-        "blog": "",
-        "location": "Czech Republic",
-        "bio": "I read docs and write code. Sometimes, I even enjoy it.",
-        "email_domain": "",
-        "contributions": 1,
-        "repositories": {
-            "docs": 1
-        },
-        "categories": {
-            "core": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "specs": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "documentation": {
-                "total": 1,
-                "byYear": {
-                    "2021": 1
-                },
-                "repositories": {
-                    "docs": 1
-                },
-                "repositoriesByYear": {
-                    "docs": {
-                        "2021": 1
-                    }
-                }
-            },
-            "themes": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "modules": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tools": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "tests": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "blog": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            },
-            "others": {
-                "total": 0,
-                "byYear": [],
-                "repositories": [],
-                "repositoriesByYear": []
-            }
-        },
-        "mergedPullRequests": 1,
-        "mergedPullRequestsByYear": {
-            "2021": 1
-        },
-        "repositoriesByYear": {
-            "docs": {
-                "2021": 1
-            }
-        },
-        "reviews": 0,
-        "reviewsByYear": [],
-        "issuesOpened": 0,
-        "issuesOpenedByYear": [],
-        "pullRequestsOpened": 1,
-        "pullRequestsOpenedByYear": {
-            "2021": 1
         }
     },
     "willywongi": {
@@ -97841,6 +97606,103 @@
         "pullRequestsOpened": 1,
         "pullRequestsOpenedByYear": {
             "2018": 1
+        }
+    },
+    "Paddimir": {
+        "login": "Paddimir",
+        "id": 9449749,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9449749?v=4",
+        "html_url": "https:\/\/github.com\/Paddimir",
+        "name": "Patrik Kopeck\u00fd",
+        "company": null,
+        "blog": "",
+        "location": "Czech Republic",
+        "bio": "I read docs and write code. Sometimes, I even enjoy it.",
+        "email_domain": "",
+        "contributions": 1,
+        "repositories": {
+            "docs": 1
+        },
+        "categories": {
+            "core": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "specs": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "documentation": {
+                "total": 1,
+                "byYear": {
+                    "2021": 1
+                },
+                "repositories": {
+                    "docs": 1
+                },
+                "repositoriesByYear": {
+                    "docs": {
+                        "2021": 1
+                    }
+                }
+            },
+            "themes": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "modules": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tools": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "tests": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "blog": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            },
+            "others": {
+                "total": 0,
+                "byYear": [],
+                "repositories": [],
+                "repositoriesByYear": []
+            }
+        },
+        "mergedPullRequests": 1,
+        "mergedPullRequestsByYear": {
+            "2021": 1
+        },
+        "repositoriesByYear": {
+            "docs": {
+                "2021": 1
+            }
+        },
+        "reviews": 0,
+        "reviewsByYear": [],
+        "issuesOpened": 0,
+        "issuesOpenedByYear": [],
+        "pullRequestsOpened": 1,
+        "pullRequestsOpenedByYear": {
+            "2021": 1
         }
     },
     "npankaj365": {
@@ -105134,5 +104996,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-23T06:30:30+00:00"
+    "updatedAt": "2026-12-24T06:32:24+00:00"
 }

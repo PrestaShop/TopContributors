@@ -45,7 +45,7 @@
 
   <g>
     <clipPath id="clip-bar"><rect x="24" y="208" width="512" height="6" rx="3"/></clipPath>
-    <g clip-path="url(#clip-bar)"><rect x="24" y="208" width="347" height="6" fill="#7b4fac"/><rect x="371" y="208" width="66" height="6" fill="#59af70"/><rect x="437" y="208" width="50" height="6" fill="#ffb000"/><rect x="487" y="208" width="50" height="6" fill="#5c92aa"/></g>
+    <g clip-path="url(#clip-bar)"><rect x="24" y="208" width="352" height="6" fill="#7b4fac"/><rect x="376" y="208" width="64" height="6" fill="#59af70"/><rect x="440" y="208" width="48" height="6" fill="#ffb000"/><rect x="488" y="208" width="48" height="6" fill="#5c92aa"/></g>
     <text x="24" y="228" class="legend"><tspan fill="#7b4fac">■</tspan> PrestaShop  <tspan fill="#59af70">■</tspan> ui-testing-library  <tspan fill="#ffb000">■</tspan> statsbestcustomers  <tspan fill="#5c92aa">■</tspan> statsbestmanufacturers</text>
   </g>
 
