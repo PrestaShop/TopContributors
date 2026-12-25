@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11872,
+        "contributions": 11874,
         "repositories": {
-            "PrestaShop": 4807,
+            "PrestaShop": 4808,
             "PrestaShop-modules": 31,
             "PrestaShop-webservice-lib": 4,
             "dashactivity": 20,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1153,
+            "test-scenarios": 1154,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -142,9 +142,9 @@
         },
         "categories": {
             "core": {
-                "total": 4910,
+                "total": 4911,
                 "repositories": {
-                    "PrestaShop": 4807,
+                    "PrestaShop": 4808,
                     "prestashop-ui-kit": 50,
                     "TranslationToolsBundle": 9,
                     "LocalizationFiles": 9,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1389,
+                "total": 1390,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1153,
+                    "test-scenarios": 1154,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -326,9 +326,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8420,
+        "contributions": 8422,
         "repositories": {
-            "PrestaShop": 6518,
+            "PrestaShop": 6519,
             "dashactivity": 4,
             "dashgoals": 4,
             "dashproducts": 7,
@@ -422,7 +422,7 @@
             "kanbanbot": 5,
             "zip-archives": 1,
             "bootstrap-compatibility-layer": 1,
-            "ps_apiresources": 371,
+            "ps_apiresources": 372,
             "CoreUpgradeBundle": 1,
             "CLIUpgrade": 1,
             "ui-testing-library": 47,
@@ -432,9 +432,9 @@
         },
         "categories": {
             "core": {
-                "total": 6615,
+                "total": 6616,
                 "repositories": {
-                    "PrestaShop": 6518,
+                    "PrestaShop": 6519,
                     "prestashop-ui-kit": 17,
                     "TranslationToolsBundle": 18,
                     "LocalizationFiles": 3,
@@ -469,7 +469,7 @@
                 }
             },
             "modules": {
-                "total": 943,
+                "total": 944,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -525,7 +525,7 @@
                     "ps_googleanalytics": 15,
                     "ps_themecusto": 9,
                     "psgdpr": 10,
-                    "ps_apiresources": 371,
+                    "ps_apiresources": 372,
                     "ps_distributionapiclient": 19,
                     "ps_fixturescreator": 13
                 }
@@ -8935,74 +8935,6 @@
             }
         }
     },
-    "tomlev": {
-        "login": "tomlev",
-        "id": 7364936,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/7364936?v=4",
-        "html_url": "https:\/\/github.com\/tomlev",
-        "name": "Thomas LEVIANDIER",
-        "company": "Cadulis",
-        "blog": "http:\/\/thomas.leviandier.fr",
-        "location": "Mantes la jolie, France",
-        "bio": "Freelancer @bixev, @PrestaShop @Deezer @Cadulis @LivingObjects @cadulis ",
-        "email_domain": "",
-        "contributions": 321,
-        "repositories": {
-            "PrestaShop": 301,
-            "docs": 1,
-            "ps_emailgenerator": 2,
-            "performance-project": 9,
-            "classic-theme": 8
-        },
-        "categories": {
-            "core": {
-                "total": 301,
-                "repositories": {
-                    "PrestaShop": 301
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 1,
-                "repositories": {
-                    "docs": 1
-                }
-            },
-            "themes": {
-                "total": 8,
-                "repositories": {
-                    "classic-theme": 8
-                }
-            },
-            "modules": {
-                "total": 2,
-                "repositories": {
-                    "ps_emailgenerator": 2
-                }
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 9,
-                "repositories": {
-                    "performance-project": 9
-                }
-            }
-        }
-    },
     "Poulinhoo": {
         "login": "Poulinhoo",
         "id": 22856724,
@@ -9122,6 +9054,74 @@
             "others": {
                 "total": 0,
                 "repositories": []
+            }
+        }
+    },
+    "tomlev": {
+        "login": "tomlev",
+        "id": 7364936,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/7364936?v=4",
+        "html_url": "https:\/\/github.com\/tomlev",
+        "name": "Thomas LEVIANDIER",
+        "company": "Cadulis",
+        "blog": "http:\/\/thomas.leviandier.fr",
+        "location": "Mantes la jolie, France",
+        "bio": "Freelancer @bixev, @PrestaShop @Deezer @Cadulis @LivingObjects @cadulis ",
+        "email_domain": "",
+        "contributions": 279,
+        "repositories": {
+            "PrestaShop": 259,
+            "docs": 1,
+            "ps_emailgenerator": 2,
+            "performance-project": 9,
+            "classic-theme": 8
+        },
+        "categories": {
+            "core": {
+                "total": 259,
+                "repositories": {
+                    "PrestaShop": 259
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 1,
+                "repositories": {
+                    "docs": 1
+                }
+            },
+            "themes": {
+                "total": 8,
+                "repositories": {
+                    "classic-theme": 8
+                }
+            },
+            "modules": {
+                "total": 2,
+                "repositories": {
+                    "ps_emailgenerator": 2
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 9,
+                "repositories": {
+                    "performance-project": 9
+                }
             }
         }
     },
@@ -10252,9 +10252,9 @@
         "location": "France",
         "bio": null,
         "email_domain": "",
-        "contributions": 179,
+        "contributions": 180,
         "repositories": {
-            "PrestaShop": 52,
+            "PrestaShop": 53,
             "dashtrends": 1,
             "statsbestcustomers": 2,
             "statsbestmanufacturers": 2,
@@ -10307,9 +10307,9 @@
         },
         "categories": {
             "core": {
-                "total": 52,
+                "total": 53,
                 "repositories": {
-                    "PrestaShop": 52
+                    "PrestaShop": 53
                 }
             },
             "specs": {
@@ -14900,6 +14900,65 @@
             }
         }
     },
+    "pbalcerzak": {
+        "login": "pbalcerzak",
+        "id": 110385652,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
+        "html_url": "https:\/\/github.com\/pbalcerzak",
+        "name": null,
+        "company": null,
+        "blog": "",
+        "location": null,
+        "bio": null,
+        "email_domain": "",
+        "contributions": 49,
+        "repositories": {
+            "PrestaShop": 46,
+            "ps_apiresources": 3
+        },
+        "categories": {
+            "core": {
+                "total": 46,
+                "repositories": {
+                    "PrestaShop": 46
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 3,
+                "repositories": {
+                    "ps_apiresources": 3
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "fabienvallon": {
         "login": "fabienvallon",
         "id": 93661074,
@@ -15000,65 +15059,6 @@
                 "repositories": {
                     "ps_facetedsearch": 37,
                     "ps_googleanalytics": 2
-                }
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "pbalcerzak": {
-        "login": "pbalcerzak",
-        "id": 110385652,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/110385652?v=4",
-        "html_url": "https:\/\/github.com\/pbalcerzak",
-        "name": null,
-        "company": null,
-        "blog": "",
-        "location": null,
-        "bio": null,
-        "email_domain": "",
-        "contributions": 47,
-        "repositories": {
-            "PrestaShop": 46,
-            "ps_apiresources": 1
-        },
-        "categories": {
-            "core": {
-                "total": 46,
-                "repositories": {
-                    "PrestaShop": 46
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 1,
-                "repositories": {
-                    "ps_apiresources": 1
                 }
             },
             "tools": {
@@ -43276,9 +43276,9 @@
         "html_url": "https:\/\/github.com\/yildizib",
         "name": "\u0130brahim YILDIZ",
         "company": null,
-        "blog": "https:\/\/yildizib.github.io",
-        "location": "UAE, T\u00fcrkiye",
-        "bio": "Principal Architect & Consultant. I like solving hard problems and learning things properly. 20+ yrs Java\/Spring\/Microservices.",
+        "blog": "https:\/\/ibrahimyildiz.dev",
+        "location": "Ayd\u0131n, T\u00fcrkiye \u00b7 Dubai, UAE",
+        "bio": "Hands-on Software Engineer & Architect. Java, Spring Boot, microservices, AI code review. Building tools that verify the work of AI agents.",
         "email_domain": "gmail.com",
         "contributions": 1,
         "repositories": {
@@ -52677,5 +52677,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-24 06:12:26"
+    "updatedAt": "2026-12-25 06:10:38"
 }

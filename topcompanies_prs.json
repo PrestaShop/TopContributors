@@ -1,14 +1,14 @@
 {
-    "updatedAt": "2026-12-24T06:32:24+00:00",
+    "updatedAt": "2026-12-25T06:30:02+00:00",
     "community": {
         "name": "Open Source Community",
         "slug": "open-source-community",
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7528,
+        "merged_pull_requests": 7531,
         "merged_pull_requests_by_version": {
-            "9.3": 33,
+            "9.3": 35,
             "9.2": 100,
             "9.1": 31,
             "9.0": 117,
@@ -27,7 +27,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 342,
+            "2026": 345,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -43,10 +43,10 @@
             "2013": 525,
             "2012": 32
         },
-        "pull_requests_percent": 25.15,
-        "contributions": 27928,
+        "pull_requests_percent": 25.16,
+        "contributions": 27932,
         "contributions_by_version": {
-            "9.3": 46,
+            "9.3": 48,
             "9.2": 211,
             "9.1": 55,
             "9.0": 864,
@@ -65,7 +65,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 741,
+            "2026": 745,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -83,7 +83,7 @@
         },
         "contributions_percent": 21.35,
         "repositories": {
-            "PrestaShop": 4963,
+            "PrestaShop": 4965,
             "PrestaShop-modules": 257,
             "PrestaShop-webservice-lib": 33,
             "PrestaShop-norm-validator": 2,
@@ -215,13 +215,13 @@
             "zip-archives": 1,
             "prestashop-flashlight": 13,
             "ws-client": 10,
-            "ps_apiresources": 7,
+            "ps_apiresources": 8,
             "ui-testing-library": 17,
             "ps_onepagecheckout": 16
         },
         "repositories_by_year": {
             "PrestaShop": {
-                "2026": 152,
+                "2026": 154,
                 "2025": 35,
                 "2024": 44,
                 "2023": 155,
@@ -1004,7 +1004,7 @@
                 "2024": 10
             },
             "ps_apiresources": {
-                "2026": 6,
+                "2026": 7,
                 "2024": 1
             },
             "ui-testing-library": {
