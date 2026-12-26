@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11874,
+        "contributions": 11879,
         "repositories": {
-            "PrestaShop": 4808,
+            "PrestaShop": 4812,
             "PrestaShop-modules": 31,
             "PrestaShop-webservice-lib": 4,
             "dashactivity": 20,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1154,
+            "test-scenarios": 1155,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -142,9 +142,9 @@
         },
         "categories": {
             "core": {
-                "total": 4911,
+                "total": 4915,
                 "repositories": {
-                    "PrestaShop": 4808,
+                    "PrestaShop": 4812,
                     "prestashop-ui-kit": 50,
                     "TranslationToolsBundle": 9,
                     "LocalizationFiles": 9,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1390,
+                "total": 1391,
                 "repositories": {
                     "docs": 144,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1154,
+                    "test-scenarios": 1155,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -326,9 +326,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8422,
+        "contributions": 8425,
         "repositories": {
-            "PrestaShop": 6519,
+            "PrestaShop": 6522,
             "dashactivity": 4,
             "dashgoals": 4,
             "dashproducts": 7,
@@ -432,9 +432,9 @@
         },
         "categories": {
             "core": {
-                "total": 6616,
+                "total": 6619,
                 "repositories": {
-                    "PrestaShop": 6519,
+                    "PrestaShop": 6522,
                     "prestashop-ui-kit": 17,
                     "TranslationToolsBundle": 18,
                     "LocalizationFiles": 3,
@@ -6671,9 +6671,9 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 616,
+        "contributions": 620,
         "repositories": {
-            "PrestaShop": 432,
+            "PrestaShop": 436,
             "dashactivity": 2,
             "statsforecast": 1,
             "statsstock": 1,
@@ -6699,9 +6699,9 @@
         },
         "categories": {
             "core": {
-                "total": 434,
+                "total": 438,
                 "repositories": {
-                    "PrestaShop": 432,
+                    "PrestaShop": 436,
                     "LocalizationFiles": 2
                 }
             },
@@ -7088,9 +7088,9 @@
         "location": "Toulouse \/ France",
         "bio": "e-commerce, dev, founder of Creabilis Agency",
         "email_domain": "",
-        "contributions": 490,
+        "contributions": 491,
         "repositories": {
-            "PrestaShop": 246,
+            "PrestaShop": 247,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 4,
             "dashgoals": 4,
@@ -7141,9 +7141,9 @@
         },
         "categories": {
             "core": {
-                "total": 248,
+                "total": 249,
                 "repositories": {
-                    "PrestaShop": 246,
+                    "PrestaShop": 247,
                     "php-ps-info": 2
                 }
             },
@@ -10154,6 +10154,161 @@
             }
         }
     },
+    "LameuleFR": {
+        "login": "LameuleFR",
+        "id": 57117669,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
+        "html_url": "https:\/\/github.com\/LameuleFR",
+        "name": "Benjamin Bendaoui",
+        "company": null,
+        "blog": "",
+        "location": "France",
+        "bio": null,
+        "email_domain": "",
+        "contributions": 183,
+        "repositories": {
+            "PrestaShop": 56,
+            "dashtrends": 1,
+            "statsbestcustomers": 2,
+            "statsbestmanufacturers": 2,
+            "statsbestsuppliers": 2,
+            "statsbestvouchers": 2,
+            "statscarrier": 3,
+            "statscatalog": 3,
+            "statscheckup": 3,
+            "statsdata": 3,
+            "statsforecast": 2,
+            "statsnewsletter": 2,
+            "statspersonalinfos": 3,
+            "statsproduct": 3,
+            "statsregistrations": 3,
+            "statssales": 3,
+            "statssearch": 2,
+            "statsstock": 3,
+            "blockwishlist": 2,
+            "blockreassurance": 1,
+            "ps_sharebuttons": 3,
+            "ps_socialfollow": 2,
+            "ps_linklist": 8,
+            "ps_customtext": 2,
+            "ps_contactinfo": 1,
+            "ps_emailsubscription": 2,
+            "ps_featuredproducts": 2,
+            "ps_imageslider": 1,
+            "ps_mainmenu": 11,
+            "ps_customersignin": 2,
+            "ps_wirepayment": 1,
+            "ps_shoppingcart": 2,
+            "ps_currencyselector": 1,
+            "ps_languageselector": 3,
+            "ps_facetedsearch": 13,
+            "ps_customeraccountlinks": 2,
+            "ps_searchbar": 2,
+            "ps_emailalerts": 2,
+            "ps_newproducts": 2,
+            "ps_specials": 2,
+            "ps_supplierlist": 2,
+            "ps_dataprivacy": 3,
+            "ps_cashondelivery": 1,
+            "ps_viewedproduct": 1,
+            "ps_googleanalytics": 2,
+            "ps_themecusto": 2,
+            "psgdpr": 1,
+            "ps_faviconnotificationbo": 2,
+            "ps_distributionapiclient": 1,
+            "ps_onepagecheckout": 3
+        },
+        "categories": {
+            "core": {
+                "total": 56,
+                "repositories": {
+                    "PrestaShop": 56
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 127,
+                "repositories": {
+                    "dashtrends": 1,
+                    "statsbestcustomers": 2,
+                    "statsbestmanufacturers": 2,
+                    "statsbestsuppliers": 2,
+                    "statsbestvouchers": 2,
+                    "statscarrier": 3,
+                    "statscatalog": 3,
+                    "statscheckup": 3,
+                    "statsdata": 3,
+                    "statsforecast": 2,
+                    "statsnewsletter": 2,
+                    "statspersonalinfos": 3,
+                    "statsproduct": 3,
+                    "statsregistrations": 3,
+                    "statssales": 3,
+                    "statssearch": 2,
+                    "statsstock": 3,
+                    "blockwishlist": 2,
+                    "blockreassurance": 1,
+                    "ps_sharebuttons": 3,
+                    "ps_socialfollow": 2,
+                    "ps_linklist": 8,
+                    "ps_customtext": 2,
+                    "ps_contactinfo": 1,
+                    "ps_emailsubscription": 2,
+                    "ps_featuredproducts": 2,
+                    "ps_imageslider": 1,
+                    "ps_mainmenu": 11,
+                    "ps_customersignin": 2,
+                    "ps_wirepayment": 1,
+                    "ps_shoppingcart": 2,
+                    "ps_currencyselector": 1,
+                    "ps_languageselector": 3,
+                    "ps_facetedsearch": 13,
+                    "ps_customeraccountlinks": 2,
+                    "ps_searchbar": 2,
+                    "ps_emailalerts": 2,
+                    "ps_newproducts": 2,
+                    "ps_specials": 2,
+                    "ps_supplierlist": 2,
+                    "ps_dataprivacy": 3,
+                    "ps_cashondelivery": 1,
+                    "ps_viewedproduct": 1,
+                    "ps_faviconnotificationbo": 2,
+                    "ps_googleanalytics": 2,
+                    "ps_themecusto": 2,
+                    "psgdpr": 1,
+                    "ps_distributionapiclient": 1,
+                    "ps_onepagecheckout": 3
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "tchauviere": {
         "login": "tchauviere",
         "id": 5026142,
@@ -10221,161 +10376,6 @@
                     "ps_mainmenu": 12,
                     "ps_categorytree": 1,
                     "ps_facetedsearch": 8
-                }
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "LameuleFR": {
-        "login": "LameuleFR",
-        "id": 57117669,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57117669?v=4",
-        "html_url": "https:\/\/github.com\/LameuleFR",
-        "name": "Benjamin Bendaoui",
-        "company": null,
-        "blog": "",
-        "location": "France",
-        "bio": null,
-        "email_domain": "",
-        "contributions": 180,
-        "repositories": {
-            "PrestaShop": 53,
-            "dashtrends": 1,
-            "statsbestcustomers": 2,
-            "statsbestmanufacturers": 2,
-            "statsbestsuppliers": 2,
-            "statsbestvouchers": 2,
-            "statscarrier": 3,
-            "statscatalog": 3,
-            "statscheckup": 3,
-            "statsdata": 3,
-            "statsforecast": 2,
-            "statsnewsletter": 2,
-            "statspersonalinfos": 3,
-            "statsproduct": 3,
-            "statsregistrations": 3,
-            "statssales": 3,
-            "statssearch": 2,
-            "statsstock": 3,
-            "blockwishlist": 2,
-            "blockreassurance": 1,
-            "ps_sharebuttons": 3,
-            "ps_socialfollow": 2,
-            "ps_linklist": 8,
-            "ps_customtext": 2,
-            "ps_contactinfo": 1,
-            "ps_emailsubscription": 2,
-            "ps_featuredproducts": 2,
-            "ps_imageslider": 1,
-            "ps_mainmenu": 11,
-            "ps_customersignin": 2,
-            "ps_wirepayment": 1,
-            "ps_shoppingcart": 2,
-            "ps_currencyselector": 1,
-            "ps_languageselector": 3,
-            "ps_facetedsearch": 13,
-            "ps_customeraccountlinks": 2,
-            "ps_searchbar": 2,
-            "ps_emailalerts": 2,
-            "ps_newproducts": 2,
-            "ps_specials": 2,
-            "ps_supplierlist": 2,
-            "ps_dataprivacy": 3,
-            "ps_cashondelivery": 1,
-            "ps_viewedproduct": 1,
-            "ps_googleanalytics": 2,
-            "ps_themecusto": 2,
-            "psgdpr": 1,
-            "ps_faviconnotificationbo": 2,
-            "ps_distributionapiclient": 1,
-            "ps_onepagecheckout": 3
-        },
-        "categories": {
-            "core": {
-                "total": 53,
-                "repositories": {
-                    "PrestaShop": 53
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 127,
-                "repositories": {
-                    "dashtrends": 1,
-                    "statsbestcustomers": 2,
-                    "statsbestmanufacturers": 2,
-                    "statsbestsuppliers": 2,
-                    "statsbestvouchers": 2,
-                    "statscarrier": 3,
-                    "statscatalog": 3,
-                    "statscheckup": 3,
-                    "statsdata": 3,
-                    "statsforecast": 2,
-                    "statsnewsletter": 2,
-                    "statspersonalinfos": 3,
-                    "statsproduct": 3,
-                    "statsregistrations": 3,
-                    "statssales": 3,
-                    "statssearch": 2,
-                    "statsstock": 3,
-                    "blockwishlist": 2,
-                    "blockreassurance": 1,
-                    "ps_sharebuttons": 3,
-                    "ps_socialfollow": 2,
-                    "ps_linklist": 8,
-                    "ps_customtext": 2,
-                    "ps_contactinfo": 1,
-                    "ps_emailsubscription": 2,
-                    "ps_featuredproducts": 2,
-                    "ps_imageslider": 1,
-                    "ps_mainmenu": 11,
-                    "ps_customersignin": 2,
-                    "ps_wirepayment": 1,
-                    "ps_shoppingcart": 2,
-                    "ps_currencyselector": 1,
-                    "ps_languageselector": 3,
-                    "ps_facetedsearch": 13,
-                    "ps_customeraccountlinks": 2,
-                    "ps_searchbar": 2,
-                    "ps_emailalerts": 2,
-                    "ps_newproducts": 2,
-                    "ps_specials": 2,
-                    "ps_supplierlist": 2,
-                    "ps_dataprivacy": 3,
-                    "ps_cashondelivery": 1,
-                    "ps_viewedproduct": 1,
-                    "ps_faviconnotificationbo": 2,
-                    "ps_googleanalytics": 2,
-                    "ps_themecusto": 2,
-                    "psgdpr": 1,
-                    "ps_distributionapiclient": 1,
-                    "ps_onepagecheckout": 3
                 }
             },
             "tools": {
@@ -18427,6 +18427,68 @@
             }
         }
     },
+    "nicohery": {
+        "login": "nicohery",
+        "id": 881477,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/881477?v=4",
+        "html_url": "https:\/\/github.com\/nicohery",
+        "name": "Nico H",
+        "company": null,
+        "blog": "",
+        "location": "FR",
+        "bio": null,
+        "email_domain": "",
+        "contributions": 27,
+        "repositories": {
+            "PrestaShop": 24,
+            "hummingbird": 1,
+            "ps_onepagecheckout": 2
+        },
+        "categories": {
+            "core": {
+                "total": 24,
+                "repositories": {
+                    "PrestaShop": 24
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 1,
+                "repositories": {
+                    "hummingbird": 1
+                }
+            },
+            "modules": {
+                "total": 2,
+                "repositories": {
+                    "ps_onepagecheckout": 2
+                }
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "123monsite-regis": {
         "login": "123monsite-regis",
         "id": 3170104,
@@ -18533,68 +18595,6 @@
                 "total": 1,
                 "repositories": {
                     "dashproducts": 1
-                }
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "nicohery": {
-        "login": "nicohery",
-        "id": 881477,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/881477?v=4",
-        "html_url": "https:\/\/github.com\/nicohery",
-        "name": "Nico H",
-        "company": null,
-        "blog": "",
-        "location": "FR",
-        "bio": null,
-        "email_domain": "",
-        "contributions": 26,
-        "repositories": {
-            "PrestaShop": 23,
-            "hummingbird": 1,
-            "ps_onepagecheckout": 2
-        },
-        "categories": {
-            "core": {
-                "total": 23,
-                "repositories": {
-                    "PrestaShop": 23
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 1,
-                "repositories": {
-                    "hummingbird": 1
-                }
-            },
-            "modules": {
-                "total": 2,
-                "repositories": {
-                    "ps_onepagecheckout": 2
                 }
             },
             "tools": {
@@ -19758,6 +19758,62 @@
             }
         }
     },
+    "ChillCode": {
+        "login": "ChillCode",
+        "id": 9787055,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
+        "html_url": "https:\/\/github.com\/ChillCode",
+        "name": "Chillcode",
+        "company": "Chillcode",
+        "blog": "https:\/\/github.com\/ChillCode",
+        "location": null,
+        "bio": "chillcode@protonmail.ch",
+        "email_domain": "",
+        "contributions": 19,
+        "repositories": {
+            "PrestaShop": 19
+        },
+        "categories": {
+            "core": {
+                "total": 19,
+                "repositories": {
+                    "PrestaShop": 19
+                }
+            },
+            "specs": {
+                "total": 0,
+                "repositories": []
+            },
+            "documentation": {
+                "total": 0,
+                "repositories": []
+            },
+            "themes": {
+                "total": 0,
+                "repositories": []
+            },
+            "modules": {
+                "total": 0,
+                "repositories": []
+            },
+            "tools": {
+                "total": 0,
+                "repositories": []
+            },
+            "tests": {
+                "total": 0,
+                "repositories": []
+            },
+            "blog": {
+                "total": 0,
+                "repositories": []
+            },
+            "others": {
+                "total": 0,
+                "repositories": []
+            }
+        }
+    },
     "vincentbz": {
         "login": "vincentbz",
         "id": 7567060,
@@ -19897,62 +19953,6 @@
         "blog": "",
         "location": null,
         "bio": null,
-        "email_domain": "",
-        "contributions": 18,
-        "repositories": {
-            "PrestaShop": 18
-        },
-        "categories": {
-            "core": {
-                "total": 18,
-                "repositories": {
-                    "PrestaShop": 18
-                }
-            },
-            "specs": {
-                "total": 0,
-                "repositories": []
-            },
-            "documentation": {
-                "total": 0,
-                "repositories": []
-            },
-            "themes": {
-                "total": 0,
-                "repositories": []
-            },
-            "modules": {
-                "total": 0,
-                "repositories": []
-            },
-            "tools": {
-                "total": 0,
-                "repositories": []
-            },
-            "tests": {
-                "total": 0,
-                "repositories": []
-            },
-            "blog": {
-                "total": 0,
-                "repositories": []
-            },
-            "others": {
-                "total": 0,
-                "repositories": []
-            }
-        }
-    },
-    "ChillCode": {
-        "login": "ChillCode",
-        "id": 9787055,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
-        "html_url": "https:\/\/github.com\/ChillCode",
-        "name": "Chillcode",
-        "company": "Chillcode",
-        "blog": "https:\/\/github.com\/ChillCode",
-        "location": null,
-        "bio": "chillcode@protonmail.ch",
         "email_domain": "",
         "contributions": 18,
         "repositories": {
@@ -20241,17 +20241,17 @@
             }
         }
     },
-    "aomaxime": {
-        "login": "aomaxime",
-        "id": 148320838,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/148320838?v=4",
-        "html_url": "https:\/\/github.com\/aomaxime",
-        "name": null,
-        "company": null,
+    "mkdgs": {
+        "login": "mkdgs",
+        "id": 404502,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/404502?v=4",
+        "html_url": "https:\/\/github.com\/mkdgs",
+        "name": "MD",
+        "company": "Mkdgs",
         "blog": "",
-        "location": null,
-        "bio": "Second account of @msczk ",
-        "email_domain": "",
+        "location": "france",
+        "bio": null,
+        "email_domain": "mkdgs.fr",
         "contributions": 17,
         "repositories": {
             "PrestaShop": 17
@@ -20297,17 +20297,17 @@
             }
         }
     },
-    "mkdgs": {
-        "login": "mkdgs",
-        "id": 404502,
-        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/404502?v=4",
-        "html_url": "https:\/\/github.com\/mkdgs",
-        "name": "MD",
-        "company": "Mkdgs",
+    "aomaxime": {
+        "login": "aomaxime",
+        "id": 148320838,
+        "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/148320838?v=4",
+        "html_url": "https:\/\/github.com\/aomaxime",
+        "name": null,
+        "company": null,
         "blog": "",
-        "location": "france",
-        "bio": null,
-        "email_domain": "mkdgs.fr",
+        "location": null,
+        "bio": "Second account of @msczk ",
+        "email_domain": "",
         "contributions": 17,
         "repositories": {
             "PrestaShop": 17
@@ -52677,5 +52677,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-25 06:10:38"
+    "updatedAt": "2026-12-26 06:09:35"
 }

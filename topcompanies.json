@@ -1064,7 +1064,7 @@
                 "2014": 391,
                 "2013": 24
             },
-            "pull_requests_percent": 63.67,
+            "pull_requests_percent": 63.66,
             "contributions": 92833,
             "contributions_by_version": {
                 "9.3": 1157,
@@ -1101,7 +1101,7 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 70.97,
+            "contributions_percent": 70.96,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
                 "PrestaShop": 9821,
@@ -4244,26 +4244,26 @@
             "rank": 4,
             "rank_contributions": 4,
             "rank_pull_requests": 8,
-            "merged_pull_requests": 170,
+            "merged_pull_requests": 171,
             "merged_pull_requests_by_version": {
-                "9.3": 10,
+                "9.3": 11,
                 "9.2": 12
             },
             "merged_pull_requests_by_year": {
-                "2026": 170
+                "2026": 171
             },
             "pull_requests_percent": 0.57,
-            "contributions": 845,
+            "contributions": 861,
             "contributions_by_version": {
-                "9.3": 12,
+                "9.3": 28,
                 "9.2": 20
             },
             "contributions_by_year": {
-                "2026": 845
+                "2026": 861
             },
-            "contributions_percent": 0.65,
+            "contributions_percent": 0.66,
             "repositories": {
-                "PrestaShop": 22,
+                "PrestaShop": 23,
                 "statsbestcustomers": 3,
                 "statsbestmanufacturers": 3,
                 "statsbestsuppliers": 3,
@@ -4325,7 +4325,7 @@
             },
             "repositories_by_year": {
                 "PrestaShop": {
-                    "2026": 22
+                    "2026": 23
                 },
                 "statsbestcustomers": {
                     "2026": 3
@@ -5165,7 +5165,7 @@
                 "2024": 1,
                 "2023": 1
             },
-            "pull_requests_percent": 0.73,
+            "pull_requests_percent": 0.72,
             "contributions": 272,
             "contributions_by_version": {
                 "9.3": 2,

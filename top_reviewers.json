@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-25T06:51:32+00:00",
+    "updatedAt": "2026-12-26T06:49:10+00:00",
     "items": [
         {
             "rank": 1,
@@ -296,9 +296,9 @@
             "name": "Paolo Cunti @codencode",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
             "html_url": "https:\/\/github.com\/Codencode",
-            "count": 740,
+            "count": 742,
             "countByYear": {
-                "2026": 446,
+                "2026": 448,
                 "2025": 293,
                 "2023": 1
             }
@@ -984,6 +984,18 @@
         },
         {
             "rank": 69,
+            "login": "coderabbitai",
+            "name": "coderabbitai",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
+            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
+            "count": 67,
+            "countByYear": {
+                "2026": 64,
+                "2025": 3
+            }
+        },
+        {
+            "rank": 70,
             "login": "tomlev",
             "name": "Thomas LEVIANDIER",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/7364936?v=4",
@@ -993,18 +1005,6 @@
                 "2019": 26,
                 "2018": 24,
                 "2017": 17
-            }
-        },
-        {
-            "rank": 70,
-            "login": "coderabbitai",
-            "name": "coderabbitai",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
-            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
-            "count": 66,
-            "countByYear": {
-                "2026": 63,
-                "2025": 3
             }
         },
         {

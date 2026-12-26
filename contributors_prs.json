@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11874,
+        "contributions": 11879,
         "repositories": {
-            "PrestaShop": 1231,
+            "PrestaShop": 1232,
             "PrestaShop-modules": 2,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 10,
@@ -125,9 +125,9 @@
         },
         "categories": {
             "core": {
-                "total": 1245,
+                "total": 1246,
                 "byYear": {
-                    "2026": 119,
+                    "2026": 120,
                     "2025": 174,
                     "2024": 203,
                     "2023": 255,
@@ -137,7 +137,7 @@
                     "2019": 29
                 },
                 "repositories": {
-                    "PrestaShop": 1231,
+                    "PrestaShop": 1232,
                     "prestashop-ui-kit": 1,
                     "TranslationToolsBundle": 2,
                     "TranslationFiles": 3,
@@ -148,7 +148,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 119,
+                        "2026": 120,
                         "2025": 174,
                         "2024": 203,
                         "2023": 255,
@@ -894,9 +894,9 @@
                 }
             }
         },
-        "mergedPullRequests": 2636,
+        "mergedPullRequests": 2637,
         "mergedPullRequestsByYear": {
-            "2026": 481,
+            "2026": 482,
             "2025": 441,
             "2024": 470,
             "2023": 330,
@@ -907,7 +907,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 119,
+                "2026": 120,
                 "2025": 174,
                 "2024": 203,
                 "2023": 255,
@@ -2753,7 +2753,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8422,
+        "contributions": 8425,
         "repositories": {
             "PrestaShop": 833,
             "dashactivity": 1,
@@ -15228,7 +15228,7 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 616,
+        "contributions": 620,
         "repositories": {
             "PrestaShop": 195,
             "dashactivity": 1,
@@ -15537,9 +15537,9 @@
                 "2025": 9
             }
         },
-        "reviews": 740,
+        "reviews": 742,
         "reviewsByYear": {
-            "2026": 446,
+            "2026": 448,
             "2025": 293,
             "2023": 1
         },
@@ -18142,7 +18142,7 @@
         "location": "Toulouse \/ France",
         "bio": "e-commerce, dev, founder of Creabilis Agency",
         "email_domain": "",
-        "contributions": 490,
+        "contributions": 491,
         "repositories": {
             "PrestaShop": 79,
             "PrestaShop-webservice-lib": 1,
@@ -31205,7 +31205,7 @@
         "location": "France",
         "bio": null,
         "email_domain": "",
-        "contributions": 180,
+        "contributions": 183,
         "repositories": {
             "PrestaShop": 29,
             "dashtrends": 1,
@@ -31334,9 +31334,9 @@
             "2026": 4,
             "2023": 2
         },
-        "pullRequestsOpened": 119,
+        "pullRequestsOpened": 121,
         "pullRequestsOpenedByYear": {
-            "2026": 115,
+            "2026": 117,
             "2023": 4
         }
     },
@@ -49505,7 +49505,7 @@
         "location": "FR",
         "bio": null,
         "email_domain": "",
-        "contributions": 26,
+        "contributions": 27,
         "repositories": {
             "PrestaShop": 5,
             "hummingbird": 1,
@@ -51023,7 +51023,7 @@
         "location": null,
         "bio": "chillcode@protonmail.ch",
         "email_domain": "",
-        "contributions": 18,
+        "contributions": 19,
         "repositories": {
             "PrestaShop": 7
         },
@@ -104996,5 +104996,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-25T06:30:02+00:00"
+    "updatedAt": "2026-12-26T06:27:40+00:00"
 }
