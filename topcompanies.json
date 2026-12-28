@@ -5,9 +5,9 @@
         "rank": 0,
         "rank_contributions": 0,
         "rank_pull_requests": 0,
-        "merged_pull_requests": 7531,
+        "merged_pull_requests": 7534,
         "merged_pull_requests_by_version": {
-            "9.3": 35,
+            "9.3": 36,
             "9.2": 100,
             "9.1": 31,
             "9.0": 117,
@@ -26,7 +26,7 @@
             "1.6.1": 273
         },
         "merged_pull_requests_by_year": {
-            "2026": 345,
+            "2026": 348,
             "2025": 97,
             "2024": 154,
             "2023": 447,
@@ -43,9 +43,9 @@
             "2012": 32
         },
         "pull_requests_percent": 25.16,
-        "contributions": 27932,
+        "contributions": 27936,
         "contributions_by_version": {
-            "9.3": 48,
+            "9.3": 49,
             "9.2": 211,
             "9.1": 55,
             "9.0": 864,
@@ -64,7 +64,7 @@
             "1.6.1": 337
         },
         "contributions_by_year": {
-            "2026": 745,
+            "2026": 749,
             "2025": 210,
             "2024": 395,
             "2023": 1955,
@@ -82,7 +82,7 @@
         },
         "contributions_percent": 21.35,
         "repositories": {
-            "PrestaShop": 4965,
+            "PrestaShop": 4967,
             "PrestaShop-modules": 257,
             "PrestaShop-webservice-lib": 33,
             "PrestaShop-norm-validator": 2,
@@ -139,7 +139,7 @@
             "ps_customersignin": 7,
             "ps_categorytree": 11,
             "ps_legalcompliance": 28,
-            "docs": 591,
+            "docs": 592,
             "docker-ci": 1,
             "PSFunctionalTests": 33,
             "azure-template-basic": 1,
@@ -220,7 +220,7 @@
         },
         "repositories_by_year": {
             "PrestaShop": {
-                "2026": 154,
+                "2026": 156,
                 "2025": 35,
                 "2024": 44,
                 "2023": 155,
@@ -619,7 +619,7 @@
                 "2016": 12
             },
             "docs": {
-                "2026": 27,
+                "2026": 28,
                 "2025": 23,
                 "2024": 27,
                 "2023": 39,
@@ -1064,7 +1064,7 @@
                 "2014": 391,
                 "2013": 24
             },
-            "pull_requests_percent": 63.66,
+            "pull_requests_percent": 63.65,
             "contributions": 92833,
             "contributions_by_version": {
                 "9.3": 1157,
@@ -1101,7 +1101,7 @@
                 "2014": 786,
                 "2013": 36
             },
-            "contributions_percent": 70.96,
+            "contributions_percent": 70.95,
             "repositories": {
                 "PrestaShop-backward_compatibility": 1,
                 "PrestaShop": 9821,
@@ -4244,22 +4244,22 @@
             "rank": 4,
             "rank_contributions": 4,
             "rank_pull_requests": 8,
-            "merged_pull_requests": 171,
+            "merged_pull_requests": 176,
             "merged_pull_requests_by_version": {
                 "9.3": 11,
                 "9.2": 12
             },
             "merged_pull_requests_by_year": {
-                "2026": 171
+                "2026": 176
             },
-            "pull_requests_percent": 0.57,
-            "contributions": 861,
+            "pull_requests_percent": 0.59,
+            "contributions": 866,
             "contributions_by_version": {
                 "9.3": 28,
                 "9.2": 20
             },
             "contributions_by_year": {
-                "2026": 861
+                "2026": 866
             },
             "contributions_percent": 0.66,
             "repositories": {
@@ -4293,7 +4293,7 @@
                 "ps_imageslider": 2,
                 "ps_mainmenu": 3,
                 "ps_customersignin": 3,
-                "docs": 1,
+                "docs": 6,
                 "ps_wirepayment": 2,
                 "ps_shoppingcart": 3,
                 "ps_currencyselector": 1,
@@ -4415,7 +4415,7 @@
                     "2026": 3
                 },
                 "docs": {
-                    "2026": 1
+                    "2026": 6
                 },
                 "ps_wirepayment": {
                     "2026": 2
@@ -7336,6 +7336,44 @@
             "employees": []
         },
         {
+            "name": "ZM40",
+            "slug": "zm40",
+            "rank": 29,
+            "rank_contributions": 29,
+            "rank_pull_requests": 26,
+            "merged_pull_requests": 2,
+            "merged_pull_requests_by_version": [],
+            "merged_pull_requests_by_year": {
+                "2026": 2
+            },
+            "pull_requests_percent": 0.01,
+            "contributions": 7,
+            "contributions_by_version": [],
+            "contributions_by_year": {
+                "2026": 7
+            },
+            "contributions_percent": 0.01,
+            "repositories": {
+                "docs": 1,
+                "ps_onepagecheckout": 1
+            },
+            "repositories_by_year": {
+                "docs": {
+                    "2026": 1
+                },
+                "ps_onepagecheckout": {
+                    "2026": 1
+                }
+            },
+            "avatar_url": "",
+            "html_url": "",
+            "github_url": null,
+            "contributors": [
+                "NicoVmax"
+            ],
+            "employees": []
+        },
+        {
             "name": "Bakhouche Akram",
             "slug": "bakhouche-akram",
             "rank": 30,
@@ -7442,40 +7480,6 @@
             "github_url": null,
             "contributors": [
                 "web-cooking-factory"
-            ],
-            "employees": []
-        },
-        {
-            "name": "ZM40",
-            "slug": "zm40",
-            "rank": 30,
-            "rank_contributions": 30,
-            "rank_pull_requests": 27,
-            "merged_pull_requests": 1,
-            "merged_pull_requests_by_version": [],
-            "merged_pull_requests_by_year": {
-                "2026": 1
-            },
-            "pull_requests_percent": 0,
-            "contributions": 6,
-            "contributions_by_version": [],
-            "contributions_by_year": {
-                "2026": 6
-            },
-            "contributions_percent": 0,
-            "repositories": {
-                "ps_onepagecheckout": 1
-            },
-            "repositories_by_year": {
-                "ps_onepagecheckout": {
-                    "2026": 1
-                }
-            },
-            "avatar_url": "",
-            "html_url": "",
-            "github_url": null,
-            "contributors": [
-                "NicoVmax"
             ],
             "employees": []
         },
