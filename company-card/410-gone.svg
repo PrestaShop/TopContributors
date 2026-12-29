@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" role="img" aria-label="PrestaShop Top Company: 410 Gone">
+  <title>PrestaShop Top Company — 410 Gone</title>
+  <style>
+    .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .name { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffffff; }
+    .sub { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #bbbbbb; }
+    .tag { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #decde7; }
+    .val { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #decde7; }
+    .row-l { font: 400 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #dddddd; }
+    .row-l--hi { fill: #decde7; }
+    .row-v { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffffff; }
+    .row-v--hi { fill: #decde7; }
+    .legend { font: 400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #bbbbbb; }
+    .foot { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5e5e5e; }
+  </style>
+  <rect width="560" height="260" rx="10" fill="#1d1d1b" stroke="#3f3f3d"/>
+  <rect x="0" y="0" width="560" height="3" fill="#7b4fac"/>
+
+  <defs><clipPath id="clip-avatar"><rect x="20" y="22" width="56" height="56" rx="28"/></clipPath></defs>
+  <image x="20" y="22" width="56" height="56" clip-path="url(#clip-avatar)" href="data:image/jpeg;base64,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" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="20" y="22" width="56" height="56" rx="28" fill="none" stroke="#3f3f3d"/>
+
+  <text x="90" y="44" class="name">410 Gone</text>
+  <text x="90" y="62" class="sub">1 contributor · 2 repos</text>
+  <text x="90" y="78" class="sub">www.410-gone.fr</text>
+
+  <g transform="translate(428, 22)">
+    <rect width="108" height="56" rx="6" fill="#decde7"/>
+    <text x="14" y="24" fill="#1d1d1b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6">RANK</text>
+    <text x="98" y="44" fill="#1d1d1b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" text-anchor="end">#25</text>
+  </g>
+
+  <text x="24" y="118" class="row-l">PRs merged</text>
+  <line x1="140" y1="114" x2="520" y2="114" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="118" class="row-v" text-anchor="end">3</text>
+  <text x="24" y="140" class="row-l">Commits</text>
+  <line x1="140" y1="136" x2="520" y2="136" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="140" class="row-v" text-anchor="end">3</text>
+  <text x="24" y="162" class="row-l">Share of all PRs</text>
+  <line x1="140" y1="158" x2="520" y2="158" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="162" class="row-v" text-anchor="end">0.01%</text>
+  <text x="24" y="184" class="row-l">Years active</text>
+  <line x1="140" y1="180" x2="520" y2="180" stroke="#3f3f3d" stroke-width="1" stroke-dasharray="1 4"/>
+  <text x="536" y="184" class="row-v" text-anchor="end">1</text>
+
+  <g>
+    <clipPath id="clip-bar"><rect x="24" y="208" width="512" height="6" rx="3"/></clipPath>
+    <g clip-path="url(#clip-bar)"><rect x="24" y="208" width="341" height="6" fill="#7b4fac"/><rect x="365" y="208" width="171" height="6" fill="#59af70"/></g>
+    <text x="24" y="228" class="legend"><tspan fill="#7b4fac">■</tspan> docs  <tspan fill="#59af70">■</tspan> traces</text>
+  </g>
+
+  <text x="280" y="250" class="foot" text-anchor="middle">$ contributors.prestashop-project.org/company/410-gone</text>
+</svg>
