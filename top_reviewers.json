@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-29T06:54:36+00:00",
+    "updatedAt": "2026-12-30T06:53:35+00:00",
     "items": [
         {
             "rank": 1,
@@ -183,9 +183,9 @@
             "name": "Daniel Hlav\u00e1\u010dek",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 1597,
+            "count": 1598,
             "countByYear": {
-                "2026": 471,
+                "2026": 472,
                 "2025": 337,
                 "2024": 310,
                 "2023": 331,
@@ -955,6 +955,18 @@
         },
         {
             "rank": 67,
+            "login": "coderabbitai",
+            "name": "coderabbitai",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
+            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
+            "count": 73,
+            "countByYear": {
+                "2026": 70,
+                "2025": 3
+            }
+        },
+        {
+            "rank": 68,
             "login": "MatShir",
             "name": "Mateus",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/43613217?v=4",
@@ -967,18 +979,6 @@
                 "2021": 12,
                 "2020": 10,
                 "2019": 2
-            }
-        },
-        {
-            "rank": 68,
-            "login": "coderabbitai",
-            "name": "coderabbitai",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
-            "html_url": "https:\/\/github.com\/apps\/coderabbitai",
-            "count": 71,
-            "countByYear": {
-                "2026": 68,
-                "2025": 3
             }
         },
         {
@@ -1462,6 +1462,18 @@
         },
         {
             "rank": 107,
+            "login": "ChillCode",
+            "name": "Chillcode",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
+            "html_url": "https:\/\/github.com\/ChillCode",
+            "count": 13,
+            "countByYear": {
+                "2026": 10,
+                "2025": 3
+            }
+        },
+        {
+            "rank": 108,
             "login": "Sinepel",
             "name": "Constantin Boulanger",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/3178858?v=4",
@@ -1474,7 +1486,7 @@
             }
         },
         {
-            "rank": 108,
+            "rank": 109,
             "login": "kevin-carangeot",
             "name": "K\u00e9vin",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/109509097?v=4",
@@ -1485,7 +1497,7 @@
             }
         },
         {
-            "rank": 109,
+            "rank": 110,
             "login": "sam-pires",
             "name": "Samuel Pir\u00e8s",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/25405887?v=4",
@@ -1494,18 +1506,6 @@
             "countByYear": {
                 "2020": 11,
                 "2019": 2
-            }
-        },
-        {
-            "rank": 110,
-            "login": "ChillCode",
-            "name": "Chillcode",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9787055?v=4",
-            "html_url": "https:\/\/github.com\/ChillCode",
-            "count": 12,
-            "countByYear": {
-                "2026": 9,
-                "2025": 3
             }
         },
         {

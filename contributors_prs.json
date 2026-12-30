@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11911,
+        "contributions": 11912,
         "repositories": {
             "PrestaShop": 1232,
             "PrestaShop-modules": 2,
@@ -5709,9 +5709,9 @@
                 "2025": 1
             }
         },
-        "reviews": 1597,
+        "reviews": 1598,
         "reviewsByYear": {
-            "2026": 471,
+            "2026": 472,
             "2025": 337,
             "2024": 310,
             "2023": 331,
@@ -5730,9 +5730,9 @@
             "2019": 60,
             "2018": 3
         },
-        "pullRequestsOpened": 1140,
+        "pullRequestsOpened": 1142,
         "pullRequestsOpenedByYear": {
-            "2026": 137,
+            "2026": 139,
             "2025": 156,
             "2024": 205,
             "2023": 435,
@@ -18606,9 +18606,9 @@
             "2020": 5,
             "2019": 1
         },
-        "issuesOpened": 109,
+        "issuesOpened": 110,
         "issuesOpenedByYear": {
-            "2026": 6,
+            "2026": 7,
             "2025": 6,
             "2024": 8,
             "2023": 15,
@@ -26805,9 +26805,9 @@
             "2023": 2,
             "2022": 1
         },
-        "pullRequestsOpened": 103,
+        "pullRequestsOpened": 104,
         "pullRequestsOpenedByYear": {
-            "2026": 14,
+            "2026": 15,
             "2025": 27,
             "2024": 37,
             "2023": 24,
@@ -51106,9 +51106,9 @@
                 "2025": 3
             }
         },
-        "reviews": 12,
+        "reviews": 13,
         "reviewsByYear": {
-            "2026": 9,
+            "2026": 10,
             "2025": 3
         },
         "issuesOpened": 8,
@@ -105013,5 +105013,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-29T06:30:56+00:00"
+    "updatedAt": "2026-12-30T06:30:54+00:00"
 }
