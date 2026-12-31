@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-30T06:53:35+00:00",
+    "updatedAt": "2026-12-31T06:51:09+00:00",
     "items": [
         {
             "rank": 1,
@@ -7,9 +7,9 @@
             "name": "Progi1984",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1533248?v=4",
             "html_url": "https:\/\/github.com\/Progi1984",
-            "count": 7602,
+            "count": 7603,
             "countByYear": {
-                "2026": 1130,
+                "2026": 1131,
                 "2025": 796,
                 "2024": 687,
                 "2023": 494,
@@ -80,9 +80,9 @@
             "name": "Jonathan Lelievre",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13801017?v=4",
             "html_url": "https:\/\/github.com\/jolelievre",
-            "count": 3545,
+            "count": 3551,
             "countByYear": {
-                "2026": 818,
+                "2026": 824,
                 "2025": 326,
                 "2024": 359,
                 "2023": 455,
@@ -183,9 +183,9 @@
             "name": "Daniel Hlav\u00e1\u010dek",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 1598,
+            "count": 1603,
             "countByYear": {
-                "2026": 472,
+                "2026": 477,
                 "2025": 337,
                 "2024": 310,
                 "2023": 331,
@@ -296,9 +296,9 @@
             "name": "Paolo Cunti @codencode",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2463965?v=4",
             "html_url": "https:\/\/github.com\/Codencode",
-            "count": 752,
+            "count": 753,
             "countByYear": {
-                "2026": 458,
+                "2026": 459,
                 "2025": 293,
                 "2023": 1
             }
@@ -959,9 +959,9 @@
             "name": "coderabbitai",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/in\/347564?v=4",
             "html_url": "https:\/\/github.com\/apps\/coderabbitai",
-            "count": 73,
+            "count": 75,
             "countByYear": {
-                "2026": 70,
+                "2026": 72,
                 "2025": 3
             }
         },
@@ -4692,6 +4692,17 @@
             "count": 1,
             "countByYear": {
                 "2021": 1
+            }
+        },
+        {
+            "rank": 394,
+            "login": "zelarg",
+            "name": "Peter Sliacky",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/9821742?u=352ac1e78d3d64fb950b5159400c19a11340cff7&v=4",
+            "html_url": "https:\/\/github.com\/zelarg",
+            "count": 1,
+            "countByYear": {
+                "2026": 1
             }
         }
     ]

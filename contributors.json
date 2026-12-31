@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11912,
+        "contributions": 11913,
         "repositories": {
             "PrestaShop": 4812,
             "PrestaShop-modules": 31,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1158,
+            "test-scenarios": 1159,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1399,
+                "total": 1400,
                 "repositories": {
                     "docs": 149,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1158,
+                    "test-scenarios": 1159,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -326,7 +326,7 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8425,
+        "contributions": 8426,
         "repositories": {
             "PrestaShop": 6522,
             "dashactivity": 4,
@@ -344,7 +344,7 @@
             "statssearch": 5,
             "blockwishlist": 14,
             "productcomments": 87,
-            "autoupgrade": 66,
+            "autoupgrade": 67,
             "gsitemap": 4,
             "prestashop.github.io": 29,
             "docker": 107,
@@ -469,7 +469,7 @@
                 }
             },
             "modules": {
-                "total": 944,
+                "total": 945,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -486,7 +486,7 @@
                     "statssearch": 5,
                     "blockwishlist": 14,
                     "productcomments": 87,
-                    "autoupgrade": 66,
+                    "autoupgrade": 67,
                     "gsitemap": 4,
                     "contactform": 5,
                     "blockreassurance": 5,
@@ -2856,7 +2856,7 @@
         "company": "SolvoLabs",
         "blog": "https:\/\/dataforeveryone.medium.com\/",
         "location": "Bordeaux, France",
-        "bio": "Lead GenIA Developer",
+        "bio": "Principal Gen AI Engineer",
         "email_domain": "solvolabs.com",
         "contributions": 2037,
         "repositories": {
@@ -5132,7 +5132,7 @@
         "location": "Belgium",
         "bio": "D\u00e9veloppeur #PrestaShop",
         "email_domain": "prestaedit.com",
-        "contributions": 862,
+        "contributions": 864,
         "repositories": {
             "PrestaShop": 449,
             "PrestaShop-modules": 5,
@@ -5207,7 +5207,7 @@
             "ps-monitor-module-releases": 1,
             "kanbanbot": 1,
             "prestashop-flashlight": 1,
-            "ps_apiresources": 82,
+            "ps_apiresources": 84,
             "ui-testing-library": 7,
             "SeamlessUpgradeToolbox": 1
         },
@@ -5243,7 +5243,7 @@
                 }
             },
             "modules": {
-                "total": 193,
+                "total": 195,
                 "repositories": {
                     "PrestaShop-modules": 5,
                     "dashactivity": 1,
@@ -5297,7 +5297,7 @@
                     "ps_buybuttonlite": 1,
                     "ps_themecusto": 1,
                     "psgdpr": 4,
-                    "ps_apiresources": 82
+                    "ps_apiresources": 84
                 }
             },
             "tools": {
@@ -5774,7 +5774,7 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 771,
+        "contributions": 773,
         "repositories": {
             "PrestaShop": 399,
             "dashactivity": 1,
@@ -5788,7 +5788,7 @@
             "statssearch": 10,
             "blockwishlist": 2,
             "productcomments": 1,
-            "autoupgrade": 8,
+            "autoupgrade": 10,
             "gsitemap": 1,
             "docker": 4,
             "contactform": 1,
@@ -5862,7 +5862,7 @@
                 }
             },
             "modules": {
-                "total": 201,
+                "total": 203,
                 "repositories": {
                     "dashactivity": 1,
                     "dashgoals": 1,
@@ -5875,7 +5875,7 @@
                     "statssearch": 10,
                     "blockwishlist": 2,
                     "productcomments": 1,
-                    "autoupgrade": 8,
+                    "autoupgrade": 10,
                     "gsitemap": 1,
                     "contactform": 1,
                     "blockreassurance": 10,
@@ -52696,5 +52696,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-30 06:11:13"
+    "updatedAt": "2026-12-31 06:10:26"
 }
