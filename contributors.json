@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11913,
+        "contributions": 11921,
         "repositories": {
-            "PrestaShop": 4812,
+            "PrestaShop": 4815,
             "PrestaShop-modules": 31,
             "PrestaShop-webservice-lib": 4,
             "dashactivity": 20,
@@ -113,14 +113,14 @@
             "open-source": 38,
             "mjml-theme-converter": 1,
             "php-dev-tools": 4,
-            "QANightlyResults": 440,
+            "QANightlyResults": 443,
             "LocalizationFiles": 9,
             "presthubot": 564,
             "stylelint-config": 7,
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1159,
+            "test-scenarios": 1160,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -137,14 +137,14 @@
             "kanbanbot": 4,
             "ws-client": 25,
             "ps_apiresources": 17,
-            "ui-testing-library": 1393,
+            "ui-testing-library": 1394,
             "ps_onepagecheckout": 4
         },
         "categories": {
             "core": {
-                "total": 4915,
+                "total": 4918,
                 "repositories": {
-                    "PrestaShop": 4812,
+                    "PrestaShop": 4815,
                     "prestashop-ui-kit": 50,
                     "TranslationToolsBundle": 9,
                     "LocalizationFiles": 9,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1400,
+                "total": 1401,
                 "repositories": {
                     "docs": 149,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1159,
+                    "test-scenarios": 1160,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -274,7 +274,7 @@
                 }
             },
             "tools": {
-                "total": 1582,
+                "total": 1585,
                 "repositories": {
                     "core-weekly-generator": 6,
                     "docker": 51,
@@ -286,7 +286,7 @@
                     "PrestaShop-webservice-lib": 4,
                     "presthubot": 564,
                     "prestonbot": 10,
-                    "QANightlyResults": 440,
+                    "QANightlyResults": 443,
                     "TopContributors": 176,
                     "TopTranslators": 1,
                     "traces": 255,
@@ -295,9 +295,9 @@
                 }
             },
             "tests": {
-                "total": 1393,
+                "total": 1394,
                 "repositories": {
-                    "ui-testing-library": 1393
+                    "ui-testing-library": 1394
                 }
             },
             "blog": {
@@ -326,9 +326,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8426,
+        "contributions": 8447,
         "repositories": {
-            "PrestaShop": 6522,
+            "PrestaShop": 6539,
             "dashactivity": 4,
             "dashgoals": 4,
             "dashproducts": 7,
@@ -402,7 +402,7 @@
             "nightly-board": 1,
             "open-source": 9,
             "mjml-theme-converter": 38,
-            "QANightlyResults": 4,
+            "QANightlyResults": 5,
             "LocalizationFiles": 3,
             "presthubot": 5,
             "example-modules": 117,
@@ -422,7 +422,7 @@
             "kanbanbot": 5,
             "zip-archives": 1,
             "bootstrap-compatibility-layer": 1,
-            "ps_apiresources": 372,
+            "ps_apiresources": 375,
             "CoreUpgradeBundle": 1,
             "CLIUpgrade": 1,
             "ui-testing-library": 47,
@@ -432,9 +432,9 @@
         },
         "categories": {
             "core": {
-                "total": 6619,
+                "total": 6636,
                 "repositories": {
-                    "PrestaShop": 6522,
+                    "PrestaShop": 6539,
                     "prestashop-ui-kit": 17,
                     "TranslationToolsBundle": 18,
                     "LocalizationFiles": 3,
@@ -469,7 +469,7 @@
                 }
             },
             "modules": {
-                "total": 945,
+                "total": 948,
                 "repositories": {
                     "dashactivity": 4,
                     "dashgoals": 4,
@@ -525,13 +525,13 @@
                     "ps_googleanalytics": 15,
                     "ps_themecusto": 9,
                     "psgdpr": 10,
-                    "ps_apiresources": 372,
+                    "ps_apiresources": 375,
                     "ps_distributionapiclient": 19,
                     "ps_fixturescreator": 13
                 }
             },
             "tools": {
-                "total": 208,
+                "total": 209,
                 "repositories": {
                     "composer-script-handler": 1,
                     "autoload": 2,
@@ -545,7 +545,7 @@
                     "prestashop-shop-creator": 4,
                     "presthubot": 5,
                     "prestonbot": 14,
-                    "QANightlyResults": 4,
+                    "QANightlyResults": 5,
                     "TopContributors": 3,
                     "traces": 14,
                     "kanbanbot": 5,
@@ -589,9 +589,9 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5631,
+        "contributions": 5632,
         "repositories": {
-            "PrestaShop": 1888,
+            "PrestaShop": 1889,
             "PrestaShop-modules": 349,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 1,
@@ -696,9 +696,9 @@
         },
         "categories": {
             "core": {
-                "total": 1970,
+                "total": 1971,
                 "repositories": {
-                    "PrestaShop": 1888,
+                    "PrestaShop": 1889,
                     "prestashop-ui-kit": 6,
                     "TranslationToolsBundle": 5,
                     "eslint-config": 1,
@@ -5774,9 +5774,9 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 773,
+        "contributions": 774,
         "repositories": {
-            "PrestaShop": 399,
+            "PrestaShop": 400,
             "dashactivity": 1,
             "dashgoals": 1,
             "dashproducts": 3,
@@ -5836,9 +5836,9 @@
         },
         "categories": {
             "core": {
-                "total": 402,
+                "total": 403,
                 "repositories": {
-                    "PrestaShop": 399,
+                    "PrestaShop": 400,
                     "prestashop-ui-kit": 3
                 }
             },
@@ -6671,9 +6671,9 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 620,
+        "contributions": 621,
         "repositories": {
-            "PrestaShop": 436,
+            "PrestaShop": 437,
             "dashactivity": 2,
             "statsforecast": 1,
             "statsstock": 1,
@@ -6699,9 +6699,9 @@
         },
         "categories": {
             "core": {
-                "total": 438,
+                "total": 439,
                 "repositories": {
-                    "PrestaShop": 436,
+                    "PrestaShop": 437,
                     "LocalizationFiles": 2
                 }
             },
@@ -7020,9 +7020,9 @@
         "location": "Toulouse \/ France",
         "bio": "e-commerce, dev, founder of Creabilis Agency",
         "email_domain": "",
-        "contributions": 507,
+        "contributions": 508,
         "repositories": {
-            "PrestaShop": 247,
+            "PrestaShop": 248,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 4,
             "dashgoals": 4,
@@ -7081,9 +7081,9 @@
         },
         "categories": {
             "core": {
-                "total": 249,
+                "total": 250,
                 "repositories": {
-                    "PrestaShop": 247,
+                    "PrestaShop": 248,
                     "php-ps-info": 2
                 }
             },
@@ -52696,5 +52696,5 @@
             }
         }
     },
-    "updatedAt": "2026-12-31 06:10:26"
+    "updatedAt": "2027-01-01 06:10:52"
 }

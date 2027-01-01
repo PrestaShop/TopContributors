@@ -10,9 +10,9 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11913,
+        "contributions": 11921,
         "repositories": {
-            "PrestaShop": 1232,
+            "PrestaShop": 1233,
             "PrestaShop-modules": 2,
             "PrestaShop-webservice-lib": 1,
             "dashactivity": 10,
@@ -125,9 +125,9 @@
         },
         "categories": {
             "core": {
-                "total": 1246,
+                "total": 1247,
                 "byYear": {
-                    "2026": 120,
+                    "2026": 121,
                     "2025": 174,
                     "2024": 203,
                     "2023": 255,
@@ -137,7 +137,7 @@
                     "2019": 29
                 },
                 "repositories": {
-                    "PrestaShop": 1232,
+                    "PrestaShop": 1233,
                     "prestashop-ui-kit": 1,
                     "TranslationToolsBundle": 2,
                     "TranslationFiles": 3,
@@ -148,7 +148,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 120,
+                        "2026": 121,
                         "2025": 174,
                         "2024": 203,
                         "2023": 255,
@@ -895,9 +895,9 @@
                 }
             }
         },
-        "mergedPullRequests": 2658,
+        "mergedPullRequests": 2659,
         "mergedPullRequestsByYear": {
-            "2026": 503,
+            "2026": 504,
             "2025": 441,
             "2024": 470,
             "2023": 330,
@@ -908,7 +908,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 120,
+                "2026": 121,
                 "2025": 174,
                 "2024": 203,
                 "2023": 255,
@@ -1443,9 +1443,9 @@
                 "2026": 4
             }
         },
-        "reviews": 7603,
+        "reviews": 7614,
         "reviewsByYear": {
-            "2026": 1131,
+            "2026": 1142,
             "2025": 796,
             "2024": 687,
             "2023": 494,
@@ -1465,9 +1465,9 @@
             "2020": 24,
             "2019": 4
         },
-        "pullRequestsOpened": 2793,
+        "pullRequestsOpened": 2795,
         "pullRequestsOpenedByYear": {
-            "2026": 557,
+            "2026": 559,
             "2025": 461,
             "2024": 484,
             "2023": 317,
@@ -2707,9 +2707,9 @@
                 "2026": 3
             }
         },
-        "reviews": 4443,
+        "reviews": 4445,
         "reviewsByYear": {
-            "2026": 23,
+            "2026": 25,
             "2025": 74,
             "2024": 212,
             "2023": 470,
@@ -2755,9 +2755,9 @@
         "location": null,
         "bio": null,
         "email_domain": "",
-        "contributions": 8426,
+        "contributions": 8447,
         "repositories": {
-            "PrestaShop": 833,
+            "PrestaShop": 837,
             "dashactivity": 1,
             "dashgoals": 1,
             "dashproducts": 3,
@@ -2814,7 +2814,7 @@
             "ADR": 9,
             "open-source": 2,
             "mjml-theme-converter": 3,
-            "QANightlyResults": 3,
+            "QANightlyResults": 4,
             "LocalizationFiles": 1,
             "presthubot": 1,
             "example-modules": 29,
@@ -2831,16 +2831,16 @@
             "keycloak_connector_demo": 8,
             "ps_fixturescreator": 3,
             "kanbanbot": 1,
-            "ps_apiresources": 77,
+            "ps_apiresources": 80,
             "ui-testing-library": 28,
             "SeamlessUpgradeToolbox": 2,
             "ui-tests-stats": 2
         },
         "categories": {
             "core": {
-                "total": 870,
+                "total": 874,
                 "byYear": {
-                    "2026": 143,
+                    "2026": 147,
                     "2025": 125,
                     "2024": 132,
                     "2023": 75,
@@ -2851,7 +2851,7 @@
                     "2018": 52
                 },
                 "repositories": {
-                    "PrestaShop": 833,
+                    "PrestaShop": 837,
                     "prestashop-ui-kit": 10,
                     "TranslationToolsBundle": 4,
                     "TranslationFiles": 12,
@@ -2860,7 +2860,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 142,
+                        "2026": 146,
                         "2025": 123,
                         "2024": 120,
                         "2023": 70,
@@ -2997,9 +2997,9 @@
                 }
             },
             "modules": {
-                "total": 258,
+                "total": 261,
                 "byYear": {
-                    "2026": 111,
+                    "2026": 114,
                     "2025": 31,
                     "2024": 38,
                     "2023": 15,
@@ -3053,7 +3053,7 @@
                     "ps_qualityassurance": 1,
                     "ps_distributionapiclient": 10,
                     "ps_fixturescreator": 3,
-                    "ps_apiresources": 77
+                    "ps_apiresources": 80
                 },
                 "repositoriesByYear": {
                     "dashactivity": {
@@ -3211,7 +3211,7 @@
                         "2023": 2
                     },
                     "ps_apiresources": {
-                        "2026": 41,
+                        "2026": 44,
                         "2025": 16,
                         "2024": 15,
                         "2023": 5
@@ -3219,9 +3219,9 @@
                 }
             },
             "tools": {
-                "total": 47,
+                "total": 48,
                 "byYear": {
-                    "2026": 12,
+                    "2026": 13,
                     "2025": 10,
                     "2024": 14,
                     "2023": 4,
@@ -3238,7 +3238,7 @@
                     "TopContributors": 1,
                     "composer-script-handler": 1,
                     "mjml-theme-converter": 3,
-                    "QANightlyResults": 3,
+                    "QANightlyResults": 4,
                     "presthubot": 1,
                     "kanbanbot": 1,
                     "SeamlessUpgradeToolbox": 2
@@ -3273,7 +3273,7 @@
                         "2020": 1
                     },
                     "QANightlyResults": {
-                        "2026": 3
+                        "2026": 4
                     },
                     "presthubot": {
                         "2026": 1
@@ -3352,9 +3352,9 @@
                 }
             }
         },
-        "mergedPullRequests": 1365,
+        "mergedPullRequests": 1373,
         "mergedPullRequestsByYear": {
-            "2026": 321,
+            "2026": 329,
             "2025": 215,
             "2024": 227,
             "2023": 100,
@@ -3366,7 +3366,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 142,
+                "2026": 146,
                 "2025": 123,
                 "2024": 120,
                 "2023": 70,
@@ -3594,7 +3594,7 @@
                 "2020": 1
             },
             "QANightlyResults": {
-                "2026": 3
+                "2026": 4
             },
             "LocalizationFiles": {
                 "2025": 1
@@ -3660,7 +3660,7 @@
                 "2026": 1
             },
             "ps_apiresources": {
-                "2026": 41,
+                "2026": 44,
                 "2025": 16,
                 "2024": 15,
                 "2023": 5
@@ -3690,9 +3690,9 @@
             "2019": 226,
             "2018": 73
         },
-        "issuesOpened": 277,
+        "issuesOpened": 278,
         "issuesOpenedByYear": {
-            "2026": 43,
+            "2026": 44,
             "2025": 20,
             "2024": 43,
             "2023": 83,
@@ -3702,9 +3702,9 @@
             "2019": 19,
             "2018": 10
         },
-        "pullRequestsOpened": 1521,
+        "pullRequestsOpened": 1529,
         "pullRequestsOpenedByYear": {
-            "2026": 352,
+            "2026": 360,
             "2025": 222,
             "2024": 247,
             "2023": 127,
@@ -3726,9 +3726,9 @@
         "location": "London",
         "bio": null,
         "email_domain": "",
-        "contributions": 5631,
+        "contributions": 5632,
         "repositories": {
-            "PrestaShop": 415,
+            "PrestaShop": 416,
             "PrestaShop-modules": 14,
             "dashproducts": 2,
             "graphnvd3": 3,
@@ -3809,9 +3809,9 @@
         },
         "categories": {
             "core": {
-                "total": 451,
+                "total": 452,
                 "byYear": {
-                    "2026": 20,
+                    "2026": 21,
                     "2025": 7,
                     "2024": 3,
                     "2022": 3,
@@ -3824,7 +3824,7 @@
                     "2015": 3
                 },
                 "repositories": {
-                    "PrestaShop": 415,
+                    "PrestaShop": 416,
                     "prestashop-ui-kit": 4,
                     "TranslationToolsBundle": 3,
                     "eslint-config": 1,
@@ -3832,7 +3832,7 @@
                 },
                 "repositoriesByYear": {
                     "PrestaShop": {
-                        "2026": 19,
+                        "2026": 20,
                         "2025": 6,
                         "2022": 2,
                         "2021": 1,
@@ -4344,9 +4344,9 @@
                 }
             }
         },
-        "mergedPullRequests": 1264,
+        "mergedPullRequests": 1265,
         "mergedPullRequestsByYear": {
-            "2026": 143,
+            "2026": 144,
             "2025": 201,
             "2024": 69,
             "2023": 2,
@@ -4362,7 +4362,7 @@
         },
         "repositoriesByYear": {
             "PrestaShop": {
-                "2026": 19,
+                "2026": 20,
                 "2025": 6,
                 "2022": 2,
                 "2021": 1,
@@ -8345,9 +8345,9 @@
                 "2026": 2
             }
         },
-        "reviews": 3735,
+        "reviews": 3741,
         "reviewsByYear": {
-            "2026": 569,
+            "2026": 575,
             "2025": 428,
             "2024": 421,
             "2023": 1039,
@@ -15230,7 +15230,7 @@
         "location": "Via Giuseppe Saragat, 19 86170 Isernia - ITALIA",
         "bio": "Codencode \u00e8 un'agenzia di Branding, Comunicazione e Marketing.\r\nRealizziamo progetti di comunicazione visiva brand-oriented, web design e web marketing.",
         "email_domain": "codencode.it",
-        "contributions": 620,
+        "contributions": 621,
         "repositories": {
             "PrestaShop": 196,
             "dashactivity": 1,
@@ -16250,7 +16250,7 @@
         "location": "La Roche sur Yon",
         "bio": null,
         "email_domain": "prestashop.com",
-        "contributions": 773,
+        "contributions": 774,
         "repositories": {
             "PrestaShop": 98,
             "dashactivity": 1,
@@ -18144,7 +18144,7 @@
         "location": "Toulouse \/ France",
         "bio": "e-commerce, dev, founder of Creabilis Agency",
         "email_domain": "",
-        "contributions": 507,
+        "contributions": 508,
         "repositories": {
             "PrestaShop": 79,
             "PrestaShop-webservice-lib": 1,
@@ -31327,9 +31327,9 @@
                 "2023": 1
             }
         },
-        "reviews": 477,
+        "reviews": 478,
         "reviewsByYear": {
-            "2026": 477
+            "2026": 478
         },
         "issuesOpened": 6,
         "issuesOpenedByYear": {
@@ -105013,5 +105013,5 @@
             "2025": 1
         }
     },
-    "updatedAt": "2026-12-31T06:29:53+00:00"
+    "updatedAt": "2027-01-01T06:28:29+00:00"
 }
