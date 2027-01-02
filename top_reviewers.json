@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2027-01-01T06:49:34+00:00",
+    "updatedAt": "2027-01-02T06:48:47+00:00",
     "items": [
         {
             "rank": 1,
@@ -59,8 +59,9 @@
             "name": "Krystian Podemski",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2137763?v=4",
             "html_url": "https:\/\/github.com\/kpodemski",
-            "count": 3741,
+            "count": 3742,
             "countByYear": {
+                "2027": 1,
                 "2026": 575,
                 "2025": 428,
                 "2024": 421,
@@ -183,8 +184,9 @@
             "name": "Daniel Hlav\u00e1\u010dek",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/6097524?v=4",
             "html_url": "https:\/\/github.com\/Hlavtox",
-            "count": 1603,
+            "count": 1607,
             "countByYear": {
+                "2027": 4,
                 "2026": 477,
                 "2025": 337,
                 "2024": 310,

@@ -10,7 +10,7 @@
         "location": "Rennes, France",
         "bio": null,
         "email_domain": "gmail.com",
-        "contributions": 11921,
+        "contributions": 11922,
         "repositories": {
             "PrestaShop": 4815,
             "PrestaShop-modules": 31,
@@ -120,7 +120,7 @@
             "example-modules": 6,
             "ps_qualityassurance": 1,
             ".github": 8,
-            "test-scenarios": 1160,
+            "test-scenarios": 1161,
             "user-documentation-it": 2,
             "user-documentation-landing": 3,
             "user-documentation-en": 1,
@@ -163,7 +163,7 @@
                 }
             },
             "documentation": {
-                "total": 1401,
+                "total": 1402,
                 "repositories": {
                     "docs": 149,
                     "user-documentation-landing": 3,
@@ -172,7 +172,7 @@
                     "user-documentation-v8-en": 1,
                     "functional-documentation": 2,
                     "ADR": 12,
-                    "test-scenarios": 1160,
+                    "test-scenarios": 1161,
                     "example-modules": 6,
                     "open-source": 38,
                     "example_module_mailtheme": 4,
@@ -26954,7 +26954,7 @@
         "html_url": "https:\/\/github.com\/eshraw",
         "name": "Eshane",
         "company": null,
-        "blog": "",
+        "blog": "https:\/\/eshanerawat.dev\/",
         "location": "France",
         "bio": "Product person -\r\nClimbing, sewing and crafting stuff on the side",
         "email_domain": "",
@@ -52696,5 +52696,5 @@
             }
         }
     },
-    "updatedAt": "2027-01-01 06:10:52"
+    "updatedAt": "2027-01-02 06:09:17"
 }
